@@ -99,6 +99,7 @@ const page = () => {
               alt="Brownstone Restoration NYC"
               fill
               className="object-cover rounded-xl shadow-lg"
+              priority
               sizes="(max-width: 768px) 100vw, 50vw"
             />
           </div>

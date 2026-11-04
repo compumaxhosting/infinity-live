@@ -120,7 +120,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${inter.variable} ${bevietnam.variable}`}>
+    <html
+      lang="en"
+      className={`${inter.variable} ${bevietnam.variable}`}
+      suppressHydrationWarning
+    >
       <head>
         <meta
           name="google-site-verification"
@@ -133,7 +137,7 @@ export default function RootLayout({
         />
       </head>
 
-      <body>
+      <body suppressHydrationWarning>
         {children}
 
         {/* Google Analytics */}
