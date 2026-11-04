@@ -13,6 +13,10 @@ export function BlogsOverview() {
 
   const plans = [
     {
+      name: "How to Repair a Brownstone Facade: Common Problems, Restoration Methods and Expert Tips",
+      path: "/blog/how-to-repair-brownstone-facade",
+    },
+    {
       name: "Who Does Masonry Facade Restoration and Waterproofing in New York?",
       path: "/blog/masonry-facade-restoration-waterproofing-nyc",
     },

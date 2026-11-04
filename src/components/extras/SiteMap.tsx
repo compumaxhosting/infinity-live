@@ -213,6 +213,10 @@ const SiteMap = () => {
       name: "Blog - Who Does Masonry Facade Restoration and Waterproofing in New York?",
       url: "/blog/masonry-facade-restoration-waterproofing-nyc",
     },
+    {
+      name: "Blog - How to Repair a Brownstone Facade: Common Problems, Restoration Methods and Expert Tips",
+      url: "/blog/how-to-repair-brownstone-facade",
+    },
   ];
 
   return (

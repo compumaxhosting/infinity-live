@@ -1,5 +1,20 @@
 export const blogData = [
   {
+    id: -16,
+    author: "Imrul Hassan",
+    slug: "how-to-repair-brownstone-facade",
+    date: "November 4, 2026",
+    readTime: "9 min read",
+    title:
+      "How to Repair a Brownstone Facade: Common Problems, Restoration Methods and Expert Tips",
+    contentPreview:
+      "Knowing how to repair a brownstone facade is essential for maintaining the beauty, safety, and value of a historic property. Brownstone exteriors can deteriorate over time because of moisture penetration, temperature changes, aging mortar, and natural stone erosion.",
+    views: 0,
+    comments: 0,
+    liked: false,
+    image: "/blog/brownstone-facade-restoration.webp",
+  },
+  {
     id: -15,
     author: "Imrul Hassan",
     slug: "masonry-facade-restoration-waterproofing-nyc",

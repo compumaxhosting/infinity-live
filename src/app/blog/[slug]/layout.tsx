@@ -168,10 +168,191 @@ export default async function BlogLayout({ children, params }: LayoutProps) {
   const isWarningSignsBlog =
     resolvedParams.slug === "brownstone-facade-repair-brooklyn-warning-signs";
 
+  const isRepairGuideBlog =
+    resolvedParams.slug === "how-to-repair-brownstone-facade";
+
   const isMasonryBlog =
     resolvedParams.slug === "masonry-facade-restoration-waterproofing-nyc";
 
-  const schemaData = isMasonryBlog
+  const schemaData = isRepairGuideBlog
+    ? {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": `${BASE_URL}/blog/${blog.slug}#article`,
+            headline:
+              "How to Repair a Brownstone Facade: Common Problems, Restoration Methods and Expert Tips",
+            description:
+              "Learn how to repair brownstone facade damage, fix crumbling stone, prevent moisture problems, and restore historic NYC brownstone exteriors.",
+            mainEntityOfPage: {
+              "@type": "WebPage",
+              "@id": `${BASE_URL}/blog/${blog.slug}`,
+            },
+            image: {
+              "@type": "ImageObject",
+              url: imageUrl,
+            },
+            author: {
+              "@id": `${BASE_URL}/#organization`,
+            },
+            publisher: {
+              "@id": `${BASE_URL}/#organization`,
+            },
+            keywords: [
+              "How to repair brownstone facade",
+              "Brownstone facade repair",
+              "Brownstone wall repair",
+              "Brownstone exterior restoration",
+              "Repair crumbling brownstone",
+              "Brownstone facade restoration NYC",
+              "Brownstone masonry repair",
+            ],
+            articleSection: "Brownstone Restoration",
+            inLanguage: "en-US",
+          },
+          {
+            "@type": "Organization",
+            "@id": `${BASE_URL}/#organization`,
+            name: "Infinity Construction NYC",
+            url: `${BASE_URL}/`,
+            email: "Infinityconstructionnyc@gmail.com",
+            telephone: "+1-347-939-5779",
+            contactPoint: {
+              "@type": "ContactPoint",
+              telephone: "+1-347-939-5779",
+              email: "Infinityconstructionnyc@gmail.com",
+              contactType: "customer service",
+              areaServed: "New York City",
+            },
+            location: [
+              {
+                "@id": `${BASE_URL}/#brooklyn-location`,
+              },
+              {
+                "@id": `${BASE_URL}/#manhattan-location`,
+              },
+            ],
+          },
+          {
+            "@type": "HomeAndConstructionBusiness",
+            "@id": `${BASE_URL}/#brooklyn-location`,
+            name: "Infinity Construction NYC - Brooklyn",
+            url: `${BASE_URL}/`,
+            telephone: "+1-347-939-5779",
+            email: "Infinityconstructionnyc@gmail.com",
+            address: {
+              "@type": "PostalAddress",
+              streetAddress: "1809 Albany Ave",
+              addressLocality: "Brooklyn",
+              addressRegion: "NY",
+              postalCode: "11210",
+              addressCountry: "US",
+            },
+            parentOrganization: {
+              "@id": `${BASE_URL}/#organization`,
+            },
+            areaServed: {
+              "@type": "City",
+              name: "Brooklyn",
+            },
+          },
+          {
+            "@type": "HomeAndConstructionBusiness",
+            "@id": `${BASE_URL}/#manhattan-location`,
+            name: "Infinity Construction NYC - Manhattan",
+            url: `${BASE_URL}/`,
+            telephone: "+1-347-939-5779",
+            email: "Infinityconstructionnyc@gmail.com",
+            address: {
+              "@type": "PostalAddress",
+              streetAddress: "152 E 118th St S1",
+              addressLocality: "New York",
+              addressRegion: "NY",
+              postalCode: "10035",
+              addressCountry: "US",
+            },
+            parentOrganization: {
+              "@id": `${BASE_URL}/#organization`,
+            },
+            areaServed: {
+              "@type": "City",
+              name: "Manhattan",
+            },
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": `${BASE_URL}/blog/${blog.slug}#breadcrumb`,
+            itemListElement: [
+              {
+                "@type": "ListItem",
+                position: 1,
+                name: "Home",
+                item: `${BASE_URL}/`,
+              },
+              {
+                "@type": "ListItem",
+                position: 2,
+                name: "Blog",
+                item: `${BASE_URL}/blog`,
+              },
+              {
+                "@type": "ListItem",
+                position: 3,
+                name: "How to Repair Brownstone Facade",
+                item: `${BASE_URL}/blog/${blog.slug}`,
+              },
+            ],
+          },
+          {
+            "@type": "FAQPage",
+            "@id": `${BASE_URL}/blog/${blog.slug}#faq`,
+            mainEntity: [
+              {
+                "@type": "Question",
+                name: "How do I know if my brownstone facade needs repair?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "Look for peeling or flaking stone, visible cracks, loose masonry, missing mortar, and water stains. Interior dampness near exterior walls can also indicate moisture penetration. If stone appears loose or threatens pedestrians, arrange an immediate professional assessment and appropriate protective measures.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Can crumbling brownstone be repaired?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "Yes. Depending on the damage, specialists can remove deteriorated material and restore the surface using compatible patching compounds, stone repairs, or localized resurfacing. Severely damaged sections may require replacement. The repair method should preserve sound original material wherever possible.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "How long does brownstone facade restoration take?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "Small repairs may take several days, while extensive facade restoration can require several weeks or longer. Project duration depends on building height, deterioration, decorative details, weather, access arrangements, and permit approvals.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Do I need a permit for brownstone facade restoration in NYC?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "Possibly. Properties in designated historic districts and individual landmarks may require approval from the NYC Landmarks Preservation Commission. Requirements depend on the proposed work. Owners should confirm applicable LPC and Department of Buildings requirements before proceeding.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Is brownstone resurfacing better than replacement?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "Not necessarily. Localized resurfacing can restore deteriorated surfaces while retaining the original material. Replacement may be appropriate when stone is extensively damaged or cannot be repaired. The decision should follow a professional assessment and applicable preservation requirements.",
+                },
+              },
+            ],
+          },
+        ],
+      }
+    : isMasonryBlog
     ? {
         "@context": "https://schema.org",
         "@graph": [
