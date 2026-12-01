@@ -66,11 +66,11 @@ export const BlogsData: Blog[] = [
 
     sections: [
       {
-        title: "Table of content",
+        title: "Table of contents",
         paragraph: (
           <>
             <nav
-              aria-label="Table of content"
+              aria-label="Table of contents"
               className="rounded-2xl border border-gray-200 bg-gray-50 p-5"
             >
               <ul className="grid gap-2 text-lg md:text-xl text-slate-800">
@@ -711,11 +711,11 @@ export const BlogsData: Blog[] = [
 
     sections: [
       {
-        title: "Table of content",
+        title: "Table of contents",
         paragraph: (
           <>
             <nav
-              aria-label="Table of content"
+              aria-label="Table of contents"
               className="rounded-2xl border border-gray-200 bg-gray-50 p-5"
             >
               <ul className="grid gap-2 text-lg md:text-xl text-slate-800">
@@ -1358,11 +1358,11 @@ export const BlogsData: Blog[] = [
 
     sections: [
       {
-        title: "Table of content",
+        title: "Table of contents",
         paragraph: (
           <>
             <nav
-              aria-label="Table of content"
+              aria-label="Table of contents"
               className="rounded-2xl border border-gray-200 bg-gray-50 p-5"
             >
               <ul className="grid gap-2 text-lg md:text-xl text-slate-800">
@@ -1956,11 +1956,11 @@ export const BlogsData: Blog[] = [
 
     sections: [
       {
-        title: "Table of content",
+        title: "Table of contents",
         paragraph: (
           <>
             <nav
-              aria-label="Table of content"
+              aria-label="Table of contents"
               className="rounded-2xl border border-gray-200 bg-gray-50 p-5"
             >
               <ul className="grid gap-2 text-lg md:text-xl text-slate-800">
@@ -2535,11 +2535,11 @@ export const BlogsData: Blog[] = [
 
     sections: [
       {
-        title: "Table of content",
+        title: "Table of contents",
         paragraph: (
           <>
             <nav
-              aria-label="Table of content"
+              aria-label="Table of contents"
               className="rounded-2xl border border-gray-200 bg-gray-50 p-5"
             >
               <ul className="grid gap-2 text-lg md:text-xl text-slate-800">
@@ -3637,11 +3637,11 @@ export const BlogsData: Blog[] = [
     metadescription: "Discover common brownstone facade problems in Brooklyn, NYC, plus expert repair, restoration, waterproofing, and masonry solutions.",
     sections: [
       {
-        title: "Table of content",
+        title: "Table of contents",
         paragraph: (
           <>
             <nav
-              aria-label="Table of content"
+              aria-label="Table of contents"
               className="rounded-2xl border border-gray-200 bg-gray-50 p-5"
             >
               <ul className="grid gap-2 text-lg md:text-xl text-slate-800">
@@ -4043,11 +4043,11 @@ export const BlogsData: Blog[] = [
     image: "/blog/stucco-repair-brooklyn-ny.webp",
     sections: [
       {
-        title: "Table of content",
+        title: "Table of contents",
         paragraph: (
           <>
             <nav
-              aria-label="Table of content"
+              aria-label="Table of contents"
               className="rounded-2xl border border-gray-200 bg-gray-50 p-5"
             >
               <ul className="grid gap-2 text-lg md:text-xl text-slate-800">

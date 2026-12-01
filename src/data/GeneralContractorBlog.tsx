@@ -51,10 +51,10 @@ export const generalContractorBlog: Blog = {
     "Looking for a general contractor in NYC? Explore construction, brownstone restoration, facade repair, masonry and exterior renovation services.",
   sections: [
     {
-      title: "Table of content",
+      title: "Table of contents",
       paragraph: (
         <nav
-          aria-label="Table of content"
+          aria-label="Table of contents"
           className="rounded-2xl border border-gray-200 bg-gray-50 p-5"
         >
           <ul className="grid gap-2 text-lg md:text-xl text-slate-800">
