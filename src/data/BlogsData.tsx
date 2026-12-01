@@ -2,6 +2,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
+import { generalContractorBlog } from "@/data/GeneralContractorBlog";
 
 export type BlogSection = {
   title: string;
@@ -20,6 +21,7 @@ export type Blog = {
 };
 
 export const BlogsData: Blog[] = [
+  generalContractorBlog,
   {
     keywords:
       "how to repair brownstone facade, brownstone facade repair, brownstone wall repair, brownstone exterior restoration, repair crumbling brownstone, brownstone facade restoration NYC, brownstone masonry repair, NYC brownstone restoration",
@@ -64,11 +66,11 @@ export const BlogsData: Blog[] = [
 
     sections: [
       {
-        title: "Table of Contents",
+        title: "Table of content",
         paragraph: (
           <>
             <nav
-              aria-label="Table of contents"
+              aria-label="Table of content"
               className="rounded-2xl border border-gray-200 bg-gray-50 p-5"
             >
               <ul className="grid gap-2 text-lg md:text-xl text-slate-800">
@@ -709,11 +711,11 @@ export const BlogsData: Blog[] = [
 
     sections: [
       {
-        title: "Table of Contents",
+        title: "Table of content",
         paragraph: (
           <>
             <nav
-              aria-label="Table of contents"
+              aria-label="Table of content"
               className="rounded-2xl border border-gray-200 bg-gray-50 p-5"
             >
               <ul className="grid gap-2 text-lg md:text-xl text-slate-800">
@@ -1356,11 +1358,11 @@ export const BlogsData: Blog[] = [
 
     sections: [
       {
-        title: "Table of Contents",
+        title: "Table of content",
         paragraph: (
           <>
             <nav
-              aria-label="Table of contents"
+              aria-label="Table of content"
               className="rounded-2xl border border-gray-200 bg-gray-50 p-5"
             >
               <ul className="grid gap-2 text-lg md:text-xl text-slate-800">
@@ -1954,11 +1956,11 @@ export const BlogsData: Blog[] = [
 
     sections: [
       {
-        title: "Table of Contents",
+        title: "Table of content",
         paragraph: (
           <>
             <nav
-              aria-label="Table of contents"
+              aria-label="Table of content"
               className="rounded-2xl border border-gray-200 bg-gray-50 p-5"
             >
               <ul className="grid gap-2 text-lg md:text-xl text-slate-800">
@@ -2533,11 +2535,11 @@ export const BlogsData: Blog[] = [
 
     sections: [
       {
-        title: "Table of Contents",
+        title: "Table of content",
         paragraph: (
           <>
             <nav
-              aria-label="Table of contents"
+              aria-label="Table of content"
               className="rounded-2xl border border-gray-200 bg-gray-50 p-5"
             >
               <ul className="grid gap-2 text-lg md:text-xl text-slate-800">
@@ -3635,11 +3637,11 @@ export const BlogsData: Blog[] = [
     metadescription: "Discover common brownstone facade problems in Brooklyn, NYC, plus expert repair, restoration, waterproofing, and masonry solutions.",
     sections: [
       {
-        title: "Table of Contents",
+        title: "Table of content",
         paragraph: (
           <>
             <nav
-              aria-label="Table of contents"
+              aria-label="Table of content"
               className="rounded-2xl border border-gray-200 bg-gray-50 p-5"
             >
               <ul className="grid gap-2 text-lg md:text-xl text-slate-800">
@@ -4041,11 +4043,11 @@ export const BlogsData: Blog[] = [
     image: "/blog/stucco-repair-brooklyn-ny.webp",
     sections: [
       {
-        title: "Table of Contents",
+        title: "Table of content",
         paragraph: (
           <>
             <nav
-              aria-label="Table of contents"
+              aria-label="Table of content"
               className="rounded-2xl border border-gray-200 bg-gray-50 p-5"
             >
               <ul className="grid gap-2 text-lg md:text-xl text-slate-800">

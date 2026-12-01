@@ -1,5 +1,20 @@
 export const blogData = [
   {
+    id: -17,
+    author: "Imrul Hassan",
+    slug: "general-contractor-in-nyc",
+    date: "December 1, 2026",
+    readTime: "12 min read",
+    title:
+      "How to Choose the Right General Contractor in NYC: A Guide to Construction and Restoration",
+    contentPreview:
+      "Finding the right general contractor in NYC is an important decision for any property owner planning construction, renovation, or exterior restoration.",
+    views: 0,
+    comments: 0,
+    liked: false,
+    image: "/blog/general-contractor-in-nyc.webp",
+  },
+  {
     id: -16,
     author: "Imrul Hassan",
     slug: "how-to-repair-brownstone-facade",

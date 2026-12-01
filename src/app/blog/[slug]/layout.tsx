@@ -46,6 +46,9 @@ export async function generateMetadata({
     resolvedParams.slug ===
     "brownstone-facade-repair-waterproofing-manhattan-guide-2026";
 
+  const isGeneralContractorBlog =
+    resolvedParams.slug === "general-contractor-in-nyc";
+
   const canonicalUrl = isTargetBlog
     ? "https://www.infinityconstructionnyc.com/blog/brownstone-facade-repair-waterproofing-manhattan-guide-2026"
     : `${BASE_URL}/blog/${blog.slug}`;
@@ -137,9 +140,12 @@ export async function generateMetadata({
 
     other: {
       "article:author": "Infinity Construction NYC",
-      "article:section": "Brownstone Restoration",
-      "article:tag":
-        "Brownstone Facade Repair, Facade Waterproofing, Brick Restoration, Manhattan, NYC Construction",
+      "article:section": isGeneralContractorBlog
+        ? "General Contracting"
+        : "Brownstone Restoration",
+      "article:tag": isGeneralContractorBlog
+        ? "General Contractor in NYC, Construction Services, Brownstone Restoration, Facade Restoration, Masonry"
+        : "Brownstone Facade Repair, Facade Waterproofing, Brick Restoration, Manhattan, NYC Construction",
     },
   };
 }
@@ -168,13 +174,98 @@ export default async function BlogLayout({ children, params }: LayoutProps) {
   const isWarningSignsBlog =
     resolvedParams.slug === "brownstone-facade-repair-brooklyn-warning-signs";
 
+  const isGeneralContractorBlog =
+    resolvedParams.slug === "general-contractor-in-nyc";
+
   const isRepairGuideBlog =
     resolvedParams.slug === "how-to-repair-brownstone-facade";
 
   const isMasonryBlog =
     resolvedParams.slug === "masonry-facade-restoration-waterproofing-nyc";
 
-  const schemaData = isRepairGuideBlog
+  const schemaData = isGeneralContractorBlog
+    ? {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": `${BASE_URL}/#organization`,
+            name: "Infinity Construction NYC",
+            url: `${BASE_URL}/`,
+            telephone: "+1-347-939-5779",
+            email: "Infinityconstructionnyc@gmail.com",
+            address: {
+              "@type": "PostalAddress",
+              streetAddress: "1809 Albany Ave",
+              addressLocality: "Brooklyn",
+              addressRegion: "NY",
+              postalCode: "11210",
+              addressCountry: "US",
+            },
+            areaServed: [
+              { "@type": "City", name: "Brooklyn" },
+              { "@type": "City", name: "Manhattan" },
+              { "@type": "AdministrativeArea", name: "Queens, New York" },
+              { "@type": "AdministrativeArea", name: "The Bronx, New York" },
+            ],
+            contactPoint: {
+              "@type": "ContactPoint",
+              telephone: "+1-347-939-5779",
+              contactType: "customer service",
+              areaServed: "US",
+            },
+          },
+          {
+            "@type": "Article",
+            "@id": `${BASE_URL}/blog/${blog.slug}#article`,
+            mainEntityOfPage: {
+              "@type": "WebPage",
+              "@id": `${BASE_URL}/blog/${blog.slug}`,
+            },
+            headline: blog.title,
+            description: safeDescription,
+            url: `${BASE_URL}/blog/${blog.slug}`,
+            image: imageUrl,
+            keywords: blog.keywords.split(",").map((keyword) => keyword.trim()),
+            articleSection: [
+              "General Contracting",
+              "Construction Services",
+              "Brownstone Restoration",
+              "Facade Restoration",
+              "Masonry",
+              "NYC Construction",
+            ],
+            inLanguage: "en-US",
+            author: { "@id": `${BASE_URL}/#organization` },
+            publisher: { "@id": `${BASE_URL}/#organization` },
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": `${BASE_URL}/blog/${blog.slug}#breadcrumb`,
+            itemListElement: [
+              {
+                "@type": "ListItem",
+                position: 1,
+                name: "Home",
+                item: `${BASE_URL}/`,
+              },
+              {
+                "@type": "ListItem",
+                position: 2,
+                name: "Blog",
+                item: `${BASE_URL}/blog`,
+              },
+              {
+                "@type": "ListItem",
+                position: 3,
+                name: "General Contractor in NYC",
+                item: `${BASE_URL}/blog/${blog.slug}`,
+              },
+            ],
+          },
+        ],
+      }
+    : isRepairGuideBlog
     ? {
         "@context": "https://schema.org",
         "@graph": [
