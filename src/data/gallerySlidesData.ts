@@ -62,4 +62,32 @@ export const slides = [
     description: "This is the description for Slide 7",
     image: "/img-11.webp",
   },
+  {
+    id: 10,
+    title:
+      "Elegant brownstone property with restored stone facade and front steps",
+    description: "This is the description for Slide 7",
+    image: "/img-12.webp",
+  },
+  {
+    id: 11,
+    title:
+      "Elegant brownstone property with restored stone facade and front steps",
+    description: "This is the description for Slide 7",
+    image: "/img-13.webp",
+  },
+  {
+    id: 12,
+    title:
+      "Elegant brownstone property with restored stone facade and front steps",
+    description: "This is the description for Slide 7",
+    image: "/img-14.webp",
+  },
+  {
+    id: 13,
+    title:
+      "Elegant brownstone property with restored stone facade and front steps",
+    description: "This is the description for Slide 7",
+    image: "/img-15.webp",
+  },
 ];

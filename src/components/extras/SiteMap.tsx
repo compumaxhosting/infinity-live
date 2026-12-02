@@ -205,6 +205,18 @@ const SiteMap = () => {
       name: "Blog - How Much Does Brownstone Facade Restoration Cost in NYC? 2026 Guide",
       url: "/blog/how-much-does-brownstone-facade-restoration-cost-in-nyc",
     },
+    {
+      name: "Blog - Brownstone Facade Repair in Brooklyn: 7 Warning Signs Your Building Needs Restoration",
+      url: "/blog/brownstone-facade-repair-brooklyn-warning-signs",
+    },
+    {
+      name: "Blog - Who Does Masonry Facade Restoration and Waterproofing in New York?",
+      url: "/blog/masonry-facade-restoration-waterproofing-nyc",
+    },
+    {
+      name: "Blog - How to Repair a Brownstone Facade: Common Problems, Restoration Methods and Expert Tips",
+      url: "/blog/how-to-repair-brownstone-facade",
+    },
   ];
 
   return (

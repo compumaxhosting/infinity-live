@@ -1,9 +1,69 @@
 export const blogData = [
   {
+    id: -17,
+    author: "Imrul Hassan",
+    slug: "general-contractor-in-nyc",
+    date: "December 1, 2026",
+    readTime: "12 min read",
+    title:
+      "How to Choose the Right General Contractor in NYC: A Guide to Construction and Restoration",
+    contentPreview:
+      "Finding the right general contractor in NYC is an important decision for any property owner planning construction, renovation, or exterior restoration.",
+    views: 0,
+    comments: 0,
+    liked: false,
+    image: "/blog/general-contractor-in-nyc.webp",
+  },
+  {
+    id: -16,
+    author: "Imrul Hassan",
+    slug: "how-to-repair-brownstone-facade",
+    date: "November 4, 2026",
+    readTime: "9 min read",
+    title:
+      "How to Repair a Brownstone Facade: Common Problems, Restoration Methods and Expert Tips",
+    contentPreview:
+      "Knowing how to repair a brownstone facade is essential for maintaining the beauty, safety, and value of a historic property. Brownstone exteriors can deteriorate over time because of moisture penetration, temperature changes, aging mortar, and natural stone erosion.",
+    views: 0,
+    comments: 0,
+    liked: false,
+    image: "/blog/brownstone-facade-restoration.webp",
+  },
+  {
+    id: -15,
+    author: "Imrul Hassan",
+    slug: "masonry-facade-restoration-waterproofing-nyc",
+    date: "October 28, 2026",
+    readTime: "8 min read",
+    title:
+      "Who Does Masonry Facade Restoration and Waterproofing in New York?",
+    contentPreview:
+      "Masonry facade restoration and waterproofing in New York are handled by qualified masonry restoration contractors who repair brickwork, repoint mortar joints, seal exterior surfaces, and address water infiltration.",
+    views: 0,
+    comments: 0,
+    liked: false,
+    image: "/blog/masonry-facade-restoration-waterproofing-nyc.webp",
+  },
+  {
+    id: -14,
+    author: "Imrul Hassan",
+    slug: "brownstone-facade-repair-brooklyn-warning-signs",
+    date: "October 27, 2026",
+    readTime: "8 min read",
+    title:
+      "Brownstone Facade Repair in Brooklyn: 7 Warning Signs Your Building Needs Restoration",
+    contentPreview:
+      "Brownstone facade repair in Brooklyn is essential when you notice crumbling stone, cracks, loose masonry, water stains, or deteriorating mortar on your building’s exterior. Addressing these problems early can help prevent costly structural damage, protect your property’s historic character, and maintain its long-term value.",
+    views: 0,
+    comments: 0,
+    liked: false,
+    image: "/blog/brownstone-facade-repair-brooklyn.webp",
+  },
+  {
     id: -13,
     author: "Imrul Hassan",
     slug: "how-much-does-brownstone-facade-restoration-cost-in-nyc",
-    date: "October 7, 2026",
+    date: "October 12, 2026",
     readTime: "9 min read",
     title:
       "How Much Does Brownstone Facade Restoration Cost in NYC? 2026 Guide for Brooklyn, Manhattan, Queens & The Bronx",
@@ -184,7 +244,7 @@ export const blogData = [
   {
     id: 0,
     author: "Imrul Hassan",
-    slug: "nyc-brownstone-issues-and-repairs  ",
+    slug: "nyc-brownstone-issues-and-repairs",
     date: "Dec 12, 2025",
     readTime: "10 min read",
     title: "What Are the Common Problems with Brownstones in NYC?",
