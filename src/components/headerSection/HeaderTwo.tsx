@@ -3,7 +3,6 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ModeToggle } from "../extras/ModeToggle";
 import SidebarMenu from "./SidebarMenu";
 import Navbar from "./Navbar";
 
@@ -77,8 +76,6 @@ const Header: React.FC = () => {
             <SidebarMenu aria-label="Mobile menu" />
           </div>
 
-          {/* Theme Toggle */}
-          <ModeToggle />
         </div>
       </div>
     </header>

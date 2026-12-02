@@ -3,7 +3,6 @@
 import Link from "next/link";
 import Image from "next/image";
 // import { Phone } from "lucide-react";
-import { ModeToggle } from "../extras/ModeToggle";
 import SidebarMenu from "./SidebarMenu";
 import NavbarSpecial from "./NavbarSpecial";
 
@@ -66,9 +65,6 @@ const HeaderSpecial: React.FC = () => {
           <div className="xl:hidden align-middle">
             <SidebarMenu />
           </div>
-
-          {/* Dark‑mode toggle */}
-          <ModeToggle />
         </div>
       </div>
     </header>
