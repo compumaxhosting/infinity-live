@@ -1,5 +1,19 @@
 export const blogData = [
   {
+    id: -18,
+    author: "Imrul Hassan",
+    slug: "brownstone-stoop-restoration-cost-brooklyn",
+    date: "December 12, 2026",
+    readTime: "12 min read",
+    title: "Brownstone Stoop Restoration Cost in Brooklyn: Repair or Rebuild?",
+    contentPreview:
+      "Discover brownstone stoop restoration costs in Brooklyn, including repair vs. rebuilding, factors affecting restoration costs, materials, historic preservation requirements, and how to choose the right restoration approach.",
+    views: 0,
+    comments: 0,
+    liked: false,
+    image: "/blog/blog/brownstone-stoop-restoration-cost.webp",
+  },
+  {
     id: -17,
     author: "Imrul Hassan",
     slug: "general-contractor-in-nyc",
@@ -35,8 +49,7 @@ export const blogData = [
     slug: "masonry-facade-restoration-waterproofing-nyc",
     date: "October 28, 2026",
     readTime: "8 min read",
-    title:
-      "Who Does Masonry Facade Restoration and Waterproofing in New York?",
+    title: "Who Does Masonry Facade Restoration and Waterproofing in New York?",
     contentPreview:
       "Masonry facade restoration and waterproofing in New York are handled by qualified masonry restoration contractors who repair brickwork, repoint mortar joints, seal exterior surfaces, and address water infiltration.",
     views: 0,
@@ -80,8 +93,7 @@ export const blogData = [
     slug: "how-to-choose-brownstone-restoration-contractor-nyc",
     date: "September 9, 2026",
     readTime: "10 min read",
-    title:
-      "How to Choose a Brownstone Restoration Contractor in NYC",
+    title: "How to Choose a Brownstone Restoration Contractor in NYC",
     contentPreview:
       "Learn how to choose a trusted brownstone restoration contractor in NYC for facade repair, historic restoration, waterproofing, masonry work, and preservation.",
     views: 0,
@@ -129,7 +141,8 @@ export const blogData = [
     views: 0,
     comments: 0,
     liked: false,
-    image: "/blog/brownstone-facade-repair-waterproofing-manhattan-guide-2026.webp",
+    image:
+      "/blog/brownstone-facade-repair-waterproofing-manhattan-guide-2026.webp",
   },
   {
     id: -8,

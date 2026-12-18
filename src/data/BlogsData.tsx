@@ -22,6 +22,970 @@ export type Blog = {
 
 export const BlogsData: Blog[] = [
   generalContractorBlog,
+
+  {
+    keywords:
+      "Brownstone Stoop Restoration Cost in Brooklyn, Brownstone Stoop Repair Brooklyn, Brownstone Stoop Restoration Brooklyn, Brownstone Step Repair Cost, Brownstone Stoop Rebuilding, Brooklyn Masonry Restoration, Historic Stoop Restoration NYC, Brownstone Restoration Contractor Brooklyn",
+
+    slug: "brownstone-stoop-restoration-cost-brooklyn",
+
+    metadescription:
+      "Discover brownstone stoop restoration costs in Brooklyn, including repair vs. rebuilding, cost factors, materials, permits, and professional restoration tips.",
+
+    title: "Brownstone Stoop Restoration Cost in Brooklyn: Repair or Rebuild?",
+
+    description: (
+      <>
+        <p>
+          Brownstone stoop restoration involves repairing or rebuilding exterior
+          stairs, landings, walls, and architectural details on traditional
+          Brooklyn brownstone properties. The restoration process may include
+          repairing cracked steps, resurfacing deteriorated brownstone,
+          replacing damaged stone, rebuilding masonry walls, and restoring
+          railings.
+        </p>
+      </>
+    ),
+
+    image: "/blog/blog/brownstone-stoop-restoration-cost.webp",
+
+    metatitle:
+      "Brownstone Stoop Restoration Cost in Brooklyn: Repair or Rebuild?",
+
+    sections: [
+      {
+        title: "Table of contents",
+        paragraph: (
+          <>
+            <nav
+              aria-label="Table of contents"
+              className="rounded-2xl border border-gray-200 bg-gray-50 p-5"
+            >
+              <ul className="grid gap-2 text-lg md:text-xl text-slate-800">
+                <li>
+                  <a
+                    href="#understanding-brownstone-stoop-restoration"
+                    className="text-primary hover:underline"
+                  >
+                    1. Understanding Brownstone Stoop Restoration
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    href="#how-much-does-brownstone-stoop-restoration-cost-in-brooklyn"
+                    className="text-primary hover:underline"
+                  >
+                    2. How Much Does Brownstone Stoop Restoration Cost in
+                    Brooklyn?
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    href="#what-factors-affect-brownstone-stoop-restoration-costs"
+                    className="text-primary hover:underline"
+                  >
+                    3. What Factors Affect Restoration Costs?
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    href="#brownstone-stoop-repair-vs-rebuilding-which-is-better"
+                    className="text-primary hover:underline"
+                  >
+                    4. Brownstone Stoop Repair vs. Rebuilding
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    href="#common-signs-your-brownstone-stoop-needs-restoration"
+                    className="text-primary hover:underline"
+                  >
+                    5. Common Signs Your Brownstone Stoop Needs Restoration
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    href="#materials-used-in-brownstone-stoop-restoration"
+                    className="text-primary hover:underline"
+                  >
+                    6. Materials Used in Brownstone Stoop Restoration
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    href="#historic-preservation-and-nyc-permit-requirements"
+                    className="text-primary hover:underline"
+                  >
+                    7. Historic Preservation and NYC Permit Requirements
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    href="#why-hire-a-professional-brownstone-restoration-contractor"
+                    className="text-primary hover:underline"
+                  >
+                    8. Why Hire a Professional Brownstone Restoration
+                    Contractor?
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    href="#frequently-asked-questions"
+                    className="text-primary hover:underline"
+                  >
+                    9. Frequently Asked Questions
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    href="#brownstone-stoop-restoration-by-infinity-construction-nyc"
+                    className="text-primary hover:underline"
+                  >
+                    10. Brownstone Stoop Restoration by Infinity Construction
+                    NYC
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    href="#conclusion"
+                    className="text-primary hover:underline"
+                  >
+                    11. Conclusion
+                  </a>
+                </li>
+              </ul>
+            </nav>
+          </>
+        ),
+      },
+
+      {
+        title: "",
+        paragraph: (
+          <>
+            <p className="mt-4">
+              For Brooklyn property owners, understanding the difference between
+              localized repairs and complete reconstruction helps determine the
+              appropriate restoration approach. Professional{" "}
+              <Link
+                href="/brownstone-stoop-renovation"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary hover:underline"
+              >
+                brownstone facade restoration
+              </Link>{" "}
+              and masonry services can also help preserve the architectural
+              character of historic properties while addressing deterioration
+              and safety concerns.
+            </p>
+          </>
+        ),
+      },
+
+      {
+        title: "Understanding Brownstone Stoop Restoration",
+        paragraph: (
+          <>
+            <p>
+              Brownstone stoop restoration involves repairing or rebuilding
+              exterior stairs, landings, walls, and architectural details on
+              traditional Brooklyn brownstone properties. The restoration
+              process may include repairing cracked steps, resurfacing
+              deteriorated brownstone, replacing damaged stone, rebuilding
+              masonry walls, and restoring railings.
+            </p>
+
+            <p className="mt-4">
+              Brooklyn neighborhoods such as Brooklyn Heights, Park Slope,
+              Bedford-Stuyvesant, Fort Greene, and Carroll Gardens feature
+              historic brownstone architecture that requires appropriate
+              maintenance and restoration techniques.
+            </p>
+
+            <p className="mt-4">
+              Over time, exposure to rain, snow, freezing temperatures,
+              moisture, and everyday foot traffic can weaken masonry surfaces
+              and structural components. Professional brownstone stoop
+              renovation and restoration can help preserve the property&apos;s
+              architectural character while addressing safety and deterioration
+              concerns.
+            </p>
+          </>
+        ),
+      },
+
+      {
+        title: "How Much Does Brownstone Stoop Restoration Cost in Brooklyn?",
+        paragraph: (
+          <>
+            <p>
+              The cost of brownstone stoop restoration in Brooklyn depends on
+              the extent of deterioration, stoop dimensions, materials, labor,
+              accessibility, and whether structural rebuilding is necessary.
+            </p>
+
+            <p className="mt-4">
+              There is no universal restoration price because a small surface
+              repair and a complete structural reconstruction involve very
+              different amounts of work.
+            </p>
+
+            <p className="mt-4 font-semibold text-gray-900">
+              For budgeting purposes, projects generally fall into three
+              categories:
+            </p>
+
+            <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-800">
+              <li>
+                <span className="font-medium">Minor repairs:</span> Localized
+                cracks, chipped stone, small patches, and limited mortar repairs
+                typically require less labor and material.
+              </li>
+
+              <li>
+                <span className="font-medium">Partial restoration:</span>{" "}
+                Multiple damaged steps, deteriorated treads, risers, masonry
+                sections, or railing components may require more extensive work.
+              </li>
+
+              <li>
+                <span className="font-medium">Complete rebuilding:</span>{" "}
+                Severely deteriorated stoops may require demolition of damaged
+                sections, structural reconstruction, replacement materials, and
+                restoration of architectural details.
+              </li>
+            </ul>
+
+            <p className="mt-4">
+              Major stoop rebuilding can represent a substantial investment,
+              potentially reaching tens of thousands of dollars depending on the
+              project.
+            </p>
+
+            <p className="mt-4 bg-amber-50 border-l-4 border-amber-500 p-4 text-amber-900 rounded-r-lg">
+              The most reliable way to determine your brownstone stoop
+              restoration cost is to obtain an on-site assessment and an
+              itemized estimate from a qualified masonry contractor.
+            </p>
+          </>
+        ),
+      },
+
+      {
+        title: "What Factors Affect Brownstone Stoop Restoration Costs?",
+        paragraph: (
+          <>
+            <p>
+              Several important factors influence the overall price of a
+              Brooklyn brownstone restoration project. Understanding these
+              considerations can help homeowners evaluate restoration estimates
+              and plan their projects.
+            </p>
+
+            <div className="mt-4 space-y-4">
+              <div>
+                <h4 className="text-lg font-bold text-gray-900">
+                  1. Extent of Structural Damage
+                </h4>
+
+                <p className="mt-1 text-slate-800">
+                  Minor surface deterioration is generally less complicated to
+                  repair than damaged supporting walls, unstable steps, or
+                  extensive masonry failure. If the underlying structure is
+                  compromised, the contractor may need to remove damaged
+                  sections and rebuild them before completing the visible
+                  restoration.
+                </p>
+              </div>
+
+              <div>
+                <h4 className="text-lg font-bold text-gray-900">
+                  2. Stoop Size and Design
+                </h4>
+
+                <p className="mt-1 text-slate-800">
+                  Larger stoops generally require more materials and labor.
+                  Decorative architectural details, curved steps, intricate
+                  railings, and custom stonework can also increase project
+                  complexity.
+                </p>
+              </div>
+
+              <div>
+                <h4 className="text-lg font-bold text-gray-900">
+                  3. Roofing, Drainage, and Water Damage
+                </h4>
+
+                <p className="mt-1 text-slate-800">
+                  Water infiltration can contribute to masonry deterioration,
+                  mortar failure, and damage beneath the stoop. If moisture is
+                  entering through surrounding walls or improperly managed
+                  drainage, those issues should be addressed as part of the
+                  restoration plan.
+                </p>
+              </div>
+
+              <div>
+                <h4 className="text-lg font-bold text-gray-900">
+                  4. Material Selection
+                </h4>
+
+                <p className="mt-1 text-slate-800">
+                  Natural stone, bluestone, cast stone, and compatible masonry
+                  repair materials have different costs and installation
+                  requirements. Matching the original appearance of a historic
+                  stoop may require additional preparation and skilled
+                  craftsmanship.
+                </p>
+              </div>
+
+              <div>
+                <h4 className="text-lg font-bold text-gray-900">
+                  5. Labor and Accessibility
+                </h4>
+
+                <p className="mt-1 text-slate-800">
+                  Narrow sidewalks, limited work areas, material transportation,
+                  protective scaffolding, and difficult site access can affect
+                  project expenses in Brooklyn&apos;s densely developed
+                  neighborhoods.
+                </p>
+              </div>
+
+              <div>
+                <h4 className="text-lg font-bold text-gray-900">
+                  6. Permits and Historic Preservation
+                </h4>
+
+                <p className="mt-1 text-slate-800">
+                  Properties within designated historic districts or
+                  individually landmarked buildings may require additional
+                  review before exterior restoration work begins. Planning for
+                  these requirements helps homeowners avoid unexpected delays.
+                </p>
+              </div>
+            </div>
+
+            <p className="mt-4">
+              Considering these factors before construction begins helps
+              property owners understand the scope of work and the potential
+              costs involved in restoring a historic brownstone stoop.
+            </p>
+          </>
+        ),
+      },
+
+      {
+        title: "Brownstone Stoop Repair vs. Rebuilding: Which Is Better?",
+        paragraph: (
+          <>
+            <p>
+              The best option depends on the actual condition of the existing
+              stoop. While localized damage may only require targeted repairs,
+              extensive deterioration or structural problems may make
+              reconstruction necessary.
+            </p>
+
+            <div className="mt-4 space-y-4">
+              <div>
+                <h4 className="text-lg font-bold text-gray-900">
+                  When Is Brownstone Stoop Repair the Better Choice?
+                </h4>
+
+                <p className="mt-1 text-slate-800">
+                  Repair is generally appropriate when the underlying structure
+                  remains stable and deterioration is limited to specific areas.
+                </p>
+
+                <p className="mt-4 font-semibold text-gray-900">
+                  Common repair situations include:
+                </p>
+
+                <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-800">
+                  <li>Small cracks in brownstone surfaces.</li>
+                  <li>Chipped or worn step edges.</li>
+                  <li>Localized surface deterioration.</li>
+                  <li>Minor mortar joint damage.</li>
+                  <li>Limited stone damage.</li>
+                  <li>Deteriorated surface coatings.</li>
+                </ul>
+
+                <p className="mt-4">
+                  Repairing these areas can preserve existing materials while
+                  improving the appearance and condition of the stoop.
+                </p>
+              </div>
+
+              <div>
+                <h4 className="text-lg font-bold text-gray-900">
+                  When Should You Rebuild a Brownstone Stoop?
+                </h4>
+
+                <p className="mt-1 text-slate-800">
+                  Rebuilding may be necessary when the damage affects the
+                  structural integrity of the stairs or supporting masonry.
+                </p>
+
+                <p className="mt-4 font-semibold text-gray-900">
+                  Warning signs include:
+                </p>
+
+                <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-800">
+                  <li>Severely cracked or unstable steps.</li>
+                  <li>Bowing or separating cheek walls.</li>
+                  <li>Significant settlement.</li>
+                  <li>Extensive masonry deterioration.</li>
+                  <li>Loose or failing structural components.</li>
+                  <li>Widespread water damage.</li>
+                </ul>
+
+                <p className="mt-4">
+                  A professional inspection can determine whether localized
+                  restoration is sufficient or whether rebuilding is necessary.
+                </p>
+              </div>
+            </div>
+
+            <p className="mt-4 font-semibold text-gray-900">
+              Brownstone Stoop Repair vs. Rebuilding Comparison
+            </p>
+
+            <div className="mt-4 overflow-x-auto">
+              <table className="w-full border-collapse border border-gray-300 text-left">
+                <thead>
+                  <tr className="bg-gray-100">
+                    <th className="border border-gray-300 p-3 font-semibold text-gray-900">
+                      Repair
+                    </th>
+
+                    <th className="border border-gray-300 p-3 font-semibold text-gray-900">
+                      Rebuilding
+                    </th>
+                  </tr>
+                </thead>
+
+                <tbody className="divide-y divide-gray-200">
+                  <tr>
+                    <td className="border border-gray-300 p-3 font-medium text-slate-800">
+                      Addresses localized damage
+                    </td>
+
+                    <td className="border border-gray-300 p-3 text-slate-700">
+                      Addresses extensive deterioration
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td className="border border-gray-300 p-3 font-medium text-slate-800">
+                      Preserves most existing structure
+                    </td>
+
+                    <td className="border border-gray-300 p-3 text-slate-700">
+                      Reconstructs damaged sections
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td className="border border-gray-300 p-3 font-medium text-slate-800">
+                      Usually requires less material
+                    </td>
+
+                    <td className="border border-gray-300 p-3 text-slate-700">
+                      Often requires more materials
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td className="border border-gray-300 p-3 font-medium text-slate-800">
+                      Suitable for stable stoops
+                    </td>
+
+                    <td className="border border-gray-300 p-3 text-slate-700">
+                      Suitable for structurally compromised stoops
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td className="border border-gray-300 p-3 font-medium text-slate-800">
+                      Typically less expensive
+                    </td>
+
+                    <td className="border border-gray-300 p-3 text-slate-700">
+                      Generally a larger investment
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p className="mt-4">
+              The objective should be to preserve as much original material as
+              practical without compromising safety or durability.
+            </p>
+          </>
+        ),
+      },
+
+      {
+        title: "Common Signs Your Brownstone Stoop Needs Restoration",
+        paragraph: (
+          <>
+            <p>
+              Recognizing deterioration early can help Brooklyn homeowners avoid
+              more extensive repairs. Regular inspections can identify
+              developing problems before they affect larger portions of the
+              stoop.
+            </p>
+
+            <p className="mt-4 font-semibold text-gray-900">
+              Look for these warning signs:
+            </p>
+
+            <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-800">
+              <li>
+                <span className="font-medium">Cracked steps:</span> Cracks may
+                allow moisture to penetrate masonry materials.
+              </li>
+
+              <li>
+                <span className="font-medium">Flaking brownstone:</span> Surface
+                deterioration can indicate weathering or moisture-related
+                damage.
+              </li>
+
+              <li>
+                <span className="font-medium">Loose mortar:</span> Missing or
+                deteriorated mortar can weaken masonry joints.
+              </li>
+
+              <li>
+                <span className="font-medium">Uneven stairs:</span> Settlement
+                or structural movement may create uneven walking surfaces.
+              </li>
+
+              <li>
+                <span className="font-medium">Damaged railings:</span> Loose or
+                deteriorated railings can create safety concerns.
+              </li>
+
+              <li>
+                <span className="font-medium">Water infiltration:</span>{" "}
+                Persistent moisture can accelerate masonry deterioration.
+              </li>
+            </ul>
+
+            <p className="mt-4 bg-amber-50 border-l-4 border-amber-500 p-4 text-amber-900 rounded-r-lg">
+              If you notice these conditions, arrange a professional evaluation
+              before attempting cosmetic repairs.
+            </p>
+          </>
+        ),
+      },
+
+      {
+        title: "Materials Used in Brownstone Stoop Restoration",
+        paragraph: (
+          <>
+            <p>
+              Selecting appropriate materials is essential for preserving the
+              appearance and performance of historic stoops. The right materials
+              depend on the original construction, the extent of deterioration,
+              and the requirements of the restoration project.
+            </p>
+
+            <div className="mt-4 space-y-4">
+              <div>
+                <h4 className="text-lg font-bold text-gray-900">
+                  Brownstone Repair Materials
+                </h4>
+
+                <p className="mt-1 text-slate-800">
+                  Compatible cementitious repair materials can be used to patch
+                  deteriorated surfaces and recreate missing architectural
+                  details when appropriate.
+                </p>
+              </div>
+
+              <div>
+                <h4 className="text-lg font-bold text-gray-900">Bluestone</h4>
+
+                <p className="mt-1 text-slate-800">
+                  Bluestone is commonly used for stair treads and landings
+                  because of its appearance and suitability for exterior
+                  applications.
+                </p>
+              </div>
+
+              <div>
+                <h4 className="text-lg font-bold text-gray-900">Cast Stone</h4>
+
+                <p className="mt-1 text-slate-800">
+                  Cast stone can provide an alternative for certain replacement
+                  components when selected and detailed appropriately for the
+                  original architecture.
+                </p>
+              </div>
+
+              <div>
+                <h4 className="text-lg font-bold text-gray-900">
+                  Mortar and Masonry Materials
+                </h4>
+
+                <p className="mt-1 text-slate-800">
+                  Compatible mortar is important for repairing joints and
+                  reconstructing masonry sections. Using inappropriate mortar
+                  can contribute to further deterioration of historic masonry.
+                </p>
+              </div>
+            </div>
+
+            <p className="mt-4">
+              Material selection should consider the existing stone, building
+              design, exposure conditions, and preservation requirements.
+            </p>
+          </>
+        ),
+      },
+
+      {
+        title: "Historic Preservation and NYC Permit Requirements",
+        paragraph: (
+          <>
+            <p>
+              Many Brooklyn brownstones are located within designated historic
+              districts or are individually landmarked. Before starting
+              restoration, homeowners should determine whether their property is
+              subject to review by the NYC Landmarks Preservation Commission
+              (LPC).
+            </p>
+
+            <p className="mt-4">
+              Depending on the property designation and proposed work, exterior
+              repairs, masonry resurfacing, stoop reconstruction, and
+              replacement of historic features may require approval.
+            </p>
+
+            <p className="mt-4 font-semibold text-gray-900">
+              The appropriate restoration approach should consider:
+            </p>
+
+            <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-800">
+              <li>Preservation of original architectural details.</li>
+              <li>Compatible replacement materials.</li>
+              <li>Historically appropriate finishes.</li>
+              <li>Existing stoop configuration.</li>
+              <li>Applicable LPC and Department of Buildings requirements.</li>
+            </ul>
+
+            <p className="mt-4">
+              Working with a contractor familiar with historic masonry
+              restoration can help property owners understand these project
+              considerations before construction begins.
+            </p>
+
+            <p className="mt-4 bg-blue-50 border-l-4 border-blue-500 p-4 text-blue-900 rounded-r-lg">
+              Check the applicable historic preservation and building
+              requirements for your property before starting exterior
+              restoration or reconstruction.
+            </p>
+          </>
+        ),
+      },
+
+      {
+        title: "Why Hire a Professional Brownstone Restoration Contractor?",
+        paragraph: (
+          <>
+            <p>
+              Brownstone stoops are important architectural features and
+              functional entryways. Poor repairs can affect their appearance,
+              stability, and ability to withstand weather exposure.
+            </p>
+
+            <p className="mt-4 font-semibold text-gray-900">
+              A professional restoration contractor can help with:
+            </p>
+
+            <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-800">
+              <li>Evaluating visible masonry deterioration.</li>
+              <li>Identifying repair and reconstruction requirements.</li>
+              <li>Selecting appropriate restoration materials.</li>
+              <li>Repairing damaged steps and masonry walls.</li>
+              <li>Restoring historic architectural details.</li>
+              <li>
+                Coordinating the work required for a complete exterior
+                restoration.
+              </li>
+            </ul>
+
+            <p className="mt-4">
+              If your property has additional masonry problems, consider related{" "}
+              <Link
+                href="/brownstone-facade-restoration"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary hover:underline"
+              >
+                brownstone facade restoration services
+              </Link>{" "}
+              in Brooklyn to address deteriorating exterior surfaces and
+              architectural features.
+            </p>
+
+            <p className="mt-4">
+              You can also explore{" "}
+              <Link
+                href="/services"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary hover:underline"
+              >
+                brownstone restoration services
+              </Link>{" "}
+              for additional property improvement requirements.
+            </p>
+          </>
+        ),
+      },
+
+      {
+        title: "Frequently Asked Questions",
+        paragraph: (
+          <>
+            <div className="mt-2 rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-sm">
+              <Accordion type="single" collapsible className="w-full">
+                <AccordionItem value="faq-1" className="px-6">
+                  <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline">
+                    1. How much does brownstone stoop restoration cost in
+                    Brooklyn?
+                  </AccordionTrigger>
+
+                  <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
+                    Brownstone stoop restoration costs vary depending on the
+                    size, material, structural condition, and extent of damage.
+                    Minor repairs generally require less investment than
+                    extensive masonry restoration or complete rebuilding.
+                    Historic preservation requirements and site accessibility
+                    can also affect the final price. An on-site inspection and
+                    detailed estimate are the best ways to establish an accurate
+                    project budget.
+                  </AccordionContent>
+                </AccordionItem>
+
+                <AccordionItem value="faq-2" className="px-6">
+                  <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline">
+                    2. Is it cheaper to repair or rebuild a brownstone stoop?
+                  </AccordionTrigger>
+
+                  <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
+                    Repair is generally less expensive when damage is limited to
+                    small cracks, chipped surfaces, or isolated masonry
+                    deterioration. Rebuilding costs more because it may involve
+                    demolition, structural reconstruction, replacement
+                    materials, and additional labor. However, repeated repairs
+                    may become less economical when the underlying structure is
+                    severely deteriorated.
+                  </AccordionContent>
+                </AccordionItem>
+
+                <AccordionItem value="faq-3" className="px-6">
+                  <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline">
+                    3. How long does brownstone stoop restoration take?
+                  </AccordionTrigger>
+
+                  <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
+                    The timeline depends on the size of the stoop, restoration
+                    method, material availability, weather, and permit
+                    requirements. Minor repairs may take considerably less time
+                    than complete reconstruction. Historic properties may also
+                    require additional approval before construction can begin.
+                  </AccordionContent>
+                </AccordionItem>
+
+                <AccordionItem value="faq-4" className="px-6">
+                  <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline">
+                    4. Can cracked brownstone steps be repaired without
+                    replacing them?
+                  </AccordionTrigger>
+
+                  <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
+                    Yes. Some cracked steps can be repaired using compatible
+                    patching materials and appropriate masonry techniques when
+                    the underlying stone remains structurally sound. However,
+                    severely damaged or unstable steps may require partial or
+                    complete replacement. A professional assessment helps
+                    determine the safest option.
+                  </AccordionContent>
+                </AccordionItem>
+
+                <AccordionItem value="faq-5" className="px-6">
+                  <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline">
+                    5. Do Brooklyn brownstone stoops require historic
+                    preservation approval?
+                  </AccordionTrigger>
+
+                  <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
+                    Some do. If a property is individually landmarked or located
+                    within a designated historic district, exterior stoop
+                    restoration or reconstruction may require NYC Landmarks
+                    Preservation Commission approval. Requirements depend on the
+                    property&apos;s designation and proposed work. Confirm the
+                    applicable requirements before beginning construction.
+                  </AccordionContent>
+                </AccordionItem>
+
+                <AccordionItem value="faq-6" className="px-6">
+                  <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline">
+                    6. What materials are best for brownstone stoop restoration?
+                  </AccordionTrigger>
+
+                  <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
+                    Material selection depends on the original stoop
+                    construction and the extent of deterioration.
+                    Brownstone-compatible repair materials, bluestone, cast
+                    stone, and appropriate masonry mortar may be suitable for
+                    different applications. The replacement materials should
+                    complement the original architectural appearance and meet
+                    project requirements.
+                  </AccordionContent>
+                </AccordionItem>
+
+                <AccordionItem value="faq-7" className="px-6">
+                  <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline">
+                    7. How can I prevent future brownstone stoop damage?
+                  </AccordionTrigger>
+
+                  <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
+                    Regular inspections, proper drainage, timely mortar repairs,
+                    and addressing water infiltration can help reduce future
+                    deterioration. Avoid using inappropriate cleaning methods or
+                    incompatible repair materials. Professional maintenance is
+                    particularly useful for older brownstone properties exposed
+                    to seasonal weather changes.
+                  </AccordionContent>
+                </AccordionItem>
+              </Accordion>
+            </div>
+          </>
+        ),
+      },
+
+      {
+        title: "Brownstone Stoop Restoration by Infinity Construction NYC",
+        paragraph: (
+          <>
+            <p>
+              Infinity Construction NYC provides brownstone and limestone stoop
+              restoration, masonry repair, resurfacing, and reconstruction
+              services throughout Brooklyn and other New York City boroughs.
+            </p>
+
+            <p className="mt-4">
+              Whether your property has cracked steps, deteriorating brownstone
+              surfaces, damaged masonry walls, or more extensive stoop
+              deterioration, the company evaluates restoration requirements and
+              recommends an appropriate approach based on the property&apos;s
+              condition.
+            </p>
+
+            <p className="mt-4">
+              Its restoration services also include facade repair, brick
+              pointing, waterproofing, concrete work, and other exterior masonry
+              improvements.
+            </p>
+
+            <p className="mt-4">
+              Homeowners can explore the company&apos;s{" "}
+              <Link
+                href="/brownstone-facade-restoration"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary hover:underline"
+              >
+                brownstone facade restoration services
+              </Link>{" "}
+              and review its completed restoration projects to learn more about
+              its work.
+            </p>
+
+            <p className="mt-4">
+              If you are considering repairing or rebuilding your Brooklyn
+              brownstone stoop, contact Infinity Construction NYC to discuss
+              your project and request an estimate.
+            </p>
+
+            <p className="mt-4">
+              Phone:{" "}
+              <a
+                href="tel:347-939-5779"
+                className="text-primary hover:underline"
+              >
+                347-939-5779
+              </a>
+            </p>
+
+            <p className="mt-2">
+              Email:{" "}
+              <a
+                href="mailto:Infinityconstructionnyc@gmail.com"
+                className="text-primary hover:underline"
+              >
+                Infinityconstructionnyc@gmail.com
+              </a>
+            </p>
+          </>
+        ),
+      },
+
+      {
+        title: "Conclusion",
+        paragraph: (
+          <>
+            <p>
+              Understanding brownstone stoop restoration cost in Brooklyn helps
+              homeowners make informed decisions about repairing or rebuilding
+              their historic entryways. While minor cracks and surface
+              deterioration may only require targeted repairs, extensive masonry
+              damage, unstable steps, and deteriorated supporting walls may
+              require more comprehensive reconstruction.
+            </p>
+
+            <p className="mt-4">
+              The best approach is to evaluate the existing structure, identify
+              the cause of deterioration, select compatible materials, and
+              consider any applicable historic preservation requirements before
+              starting construction.
+            </p>
+
+            <p className="mt-4">
+              Infinity Construction NYC provides brownstone stoop restoration,
+              masonry repair, and exterior restoration services throughout
+              Brooklyn and NYC. Contact the team at{" "}
+              <a
+                href="tel:347-939-5779"
+                className="text-primary hover:underline"
+              >
+                347-939-5779
+              </a>{" "}
+              to discuss your project and request an estimate.
+            </p>
+          </>
+        ),
+      },
+    ],
+  },
+
   {
     keywords:
       "how to repair brownstone facade, brownstone facade repair, brownstone wall repair, brownstone exterior restoration, repair crumbling brownstone, brownstone facade restoration NYC, brownstone masonry repair, NYC brownstone restoration",
@@ -51,6 +1015,8 @@ export const BlogsData: Blog[] = [
           <Link
             href="/brownstone-facade-restoration"
             className="text-primary hover:underline"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             professional brownstone facade restoration
           </Link>{" "}
@@ -143,7 +1109,8 @@ export const BlogsData: Blog[] = [
                     href="#restore-your-brownstone-facade-with-infinity-construction-nyc"
                     className="text-primary hover:underline"
                   >
-                    9. Restore Your Brownstone Facade with Infinity Construction NYC
+                    9. Restore Your Brownstone Facade with Infinity Construction
+                    NYC
                   </a>
                 </li>
                 <li>
@@ -252,9 +1219,9 @@ export const BlogsData: Blog[] = [
                 <p className="mt-1 text-slate-800">
                   A professional contractor examines the entire exterior to
                   identify loose stone, cracks, moisture damage, deteriorated
-                  mortar, and structural concerns. The inspection helps determine
-                  whether localized repairs or more extensive restoration are
-                  necessary.
+                  mortar, and structural concerns. The inspection helps
+                  determine whether localized repairs or more extensive
+                  restoration are necessary.
                 </p>
               </div>
 
@@ -265,8 +1232,8 @@ export const BlogsData: Blog[] = [
                 <p className="mt-1 text-slate-800">
                   Loose stone fragments and deteriorated repair materials are
                   carefully removed without unnecessarily damaging original
-                  masonry. Aggressive grinding and inappropriate cleaning methods
-                  should be avoided.
+                  masonry. Aggressive grinding and inappropriate cleaning
+                  methods should be avoided.
                 </p>
               </div>
 
@@ -275,9 +1242,9 @@ export const BlogsData: Blog[] = [
                   Step 3: Repair or Replace Damaged Sections
                 </h4>
                 <p className="mt-1 text-slate-800">
-                  Depending on the condition, contractors may use compatible stone
-                  patching materials, carefully matched replacement stone, or
-                  localized resurfacing techniques.
+                  Depending on the condition, contractors may use compatible
+                  stone patching materials, carefully matched replacement stone,
+                  or localized resurfacing techniques.
                 </p>
               </div>
 
@@ -298,9 +1265,9 @@ export const BlogsData: Blog[] = [
                   Step 5: Restore the Original Appearance
                 </h4>
                 <p className="mt-1 text-slate-800">
-                  Specialists match the brownstone&apos;s original color, texture,
-                  profile, and architectural detailing. Decorative elements may
-                  require skilled hand-finishing.
+                  Specialists match the brownstone&apos;s original color,
+                  texture, profile, and architectural detailing. Decorative
+                  elements may require skilled hand-finishing.
                 </p>
               </div>
 
@@ -327,9 +1294,7 @@ export const BlogsData: Blog[] = [
         title: "Benefits of Professional Brownstone Exterior Restoration",
         paragraph: (
           <>
-            <p>
-              Professional restoration offers several long-term advantages:
-            </p>
+            <p>Professional restoration offers several long-term advantages:</p>
             <ul className="mt-3 list-disc space-y-2 pl-6 text-slate-800">
               <li>
                 <strong>Preserves historic character:</strong> Maintains
@@ -463,8 +1428,8 @@ export const BlogsData: Blog[] = [
             </p>
             <p className="mt-4">
               For landmarked buildings and properties in designated historic
-              districts, owners should check permit requirements before beginning
-              exterior work.
+              districts, owners should check permit requirements before
+              beginning exterior work.
             </p>
             <p className="mt-4 font-semibold text-gray-900">
               A qualified contractor should offer:
@@ -504,16 +1469,19 @@ export const BlogsData: Blog[] = [
                 Never apply impermeable waterproof coatings without assessing
                 moisture conditions.
               </li>
-              <li>Repair minor defects before they develop into extensive damage.</li>
+              <li>
+                Repair minor defects before they develop into extensive damage.
+              </li>
               <li>
                 Hire experienced specialists for decorative stonework and
                 structural concerns.
               </li>
             </ul>
             <p className="mt-4 bg-blue-50 border-l-4 border-blue-500 p-4 text-blue-900 rounded-r-lg">
-              <strong>Expert recommendation:</strong> Always investigate the source
-              of moisture before repairing the visible damage. A beautiful patch
-              will not last if water continues entering the wall.
+              <strong>Expert recommendation:</strong> Always investigate the
+              source of moisture before repairing the visible damage. A
+              beautiful patch will not last if water continues entering the
+              wall.
             </p>
           </>
         ),
@@ -545,11 +1513,11 @@ export const BlogsData: Blog[] = [
                   </AccordionTrigger>
                   <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
                     Yes. Depending on the damage, specialists can remove
-                    deteriorated material and restore the surface using compatible
-                    patching compounds, stone repairs, or localized resurfacing.
-                    Severely damaged sections may require replacement. The repair
-                    method should preserve sound original material wherever
-                    possible.
+                    deteriorated material and restore the surface using
+                    compatible patching compounds, stone repairs, or localized
+                    resurfacing. Severely damaged sections may require
+                    replacement. The repair method should preserve sound
+                    original material wherever possible.
                   </AccordionContent>
                 </AccordionItem>
 
@@ -568,13 +1536,14 @@ export const BlogsData: Blog[] = [
 
                 <AccordionItem value="faq-4" className="px-6">
                   <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline">
-                    4. Do I need a permit for brownstone facade restoration in NYC?
+                    4. Do I need a permit for brownstone facade restoration in
+                    NYC?
                   </AccordionTrigger>
                   <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
                     Possibly. Properties in designated historic districts and
                     individual landmarks may require approval from the NYC
-                    Landmarks Preservation Commission. Requirements depend on the
-                    proposed work. Owners should confirm applicable LPC and
+                    Landmarks Preservation Commission. Requirements depend on
+                    the proposed work. Owners should confirm applicable LPC and
                     Department of Buildings requirements before proceeding.
                   </AccordionContent>
                 </AccordionItem>
@@ -607,16 +1576,18 @@ export const BlogsData: Blog[] = [
               <Link
                 href="/brownstone-facade-restoration"
                 className="text-primary hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 brownstone facade restoration
               </Link>{" "}
-              services throughout Brooklyn, Manhattan, Queens, and the Bronx. The
-              company specializes in historic masonry preservation, sandstone
-              repairs, facade resurfacing, mortar repointing, waterproofing,
-              lintel repairs, and decorative stone restoration. Its approach
-              combines traditional masonry craftsmanship with modern
-              restoration techniques to address deterioration while preserving
-              architectural character.
+              services throughout Brooklyn, Manhattan, Queens, and the Bronx.
+              The company specializes in historic masonry preservation,
+              sandstone repairs, facade resurfacing, mortar repointing,
+              waterproofing, lintel repairs, and decorative stone restoration.
+              Its approach combines traditional masonry craftsmanship with
+              modern restoration techniques to address deterioration while
+              preserving architectural character.
             </p>
             <p className="mt-4">
               Whether your property needs localized brownstone wall repair or a
@@ -626,6 +1597,8 @@ export const BlogsData: Blog[] = [
               <Link
                 href="/brownstone-restoration"
                 className="text-primary hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 brownstone restoration services
               </Link>{" "}
@@ -675,8 +1648,7 @@ export const BlogsData: Blog[] = [
     metadescription:
       "Discover masonry facade restoration and waterproofing in NYC. Protect your building from water leaks, damaged brickwork, and costly repairs.",
 
-    title:
-      "Who Does Masonry Facade Restoration and Waterproofing in New York?",
+    title: "Who Does Masonry Facade Restoration and Waterproofing in New York?",
 
     description: (
       <>
@@ -695,11 +1667,10 @@ export const BlogsData: Blog[] = [
         </p>
 
         <p className="mt-4">
-          New York City&apos;s buildings face demanding weather conditions,
-          from heavy rainfall and humid summers to freezing winter
-          temperatures. Professional facade maintenance helps preserve
-          structural integrity, improve exterior appearance, and reduce the risk
-          of expensive repairs.
+          New York City&apos;s buildings face demanding weather conditions, from
+          heavy rainfall and humid summers to freezing winter temperatures.
+          Professional facade maintenance helps preserve structural integrity,
+          improve exterior appearance, and reduce the risk of expensive repairs.
         </p>
       </>
     ),
@@ -788,7 +1759,8 @@ export const BlogsData: Blog[] = [
                     href="#why-choose-infinity-construction-nyc-for-masonry-restoration"
                     className="text-primary hover:underline"
                   >
-                    9. Why Choose Infinity Construction NYC for Masonry Restoration?
+                    9. Why Choose Infinity Construction NYC for Masonry
+                    Restoration?
                   </a>
                 </li>
                 <li>
@@ -879,10 +1851,10 @@ export const BlogsData: Blog[] = [
               </li>
             </ol>
             <p className="mt-4">
-              The exact process depends on the building&apos;s age,
-              construction materials, exposure, and condition. Historic masonry
-              may require specialized materials and techniques to preserve its
-              original character.
+              The exact process depends on the building&apos;s age, construction
+              materials, exposure, and condition. Historic masonry may require
+              specialized materials and techniques to preserve its original
+              character.
             </p>
           </>
         ),
@@ -970,8 +1942,8 @@ export const BlogsData: Blog[] = [
                 damage decorative surfaces, stoops, and architectural details.
               </li>
               <li>
-                <strong>Failing sealants:</strong> Aging seals around windows and
-                other openings may allow water into the building envelope.
+                <strong>Failing sealants:</strong> Aging seals around windows
+                and other openings may allow water into the building envelope.
               </li>
             </ul>
             <p className="mt-4 bg-amber-50 border-l-4 border-amber-500 p-4 text-amber-900 rounded-r-lg">
@@ -1013,7 +1985,8 @@ export const BlogsData: Blog[] = [
                       Building height
                     </td>
                     <td className="border border-gray-300 p-3 text-slate-700">
-                      May require specialized access equipment or sidewalk protection
+                      May require specialized access equipment or sidewalk
+                      protection
                     </td>
                   </tr>
                   <tr>
@@ -1029,7 +2002,8 @@ export const BlogsData: Blog[] = [
                       Masonry type
                     </td>
                     <td className="border border-gray-300 p-3 text-slate-700">
-                      Brick, brownstone, limestone, and historic masonry require different methods
+                      Brick, brownstone, limestone, and historic masonry require
+                      different methods
                     </td>
                   </tr>
                   <tr>
@@ -1037,7 +2011,8 @@ export const BlogsData: Blog[] = [
                       Waterproofing scope
                     </td>
                     <td className="border border-gray-300 p-3 text-slate-700">
-                      Sealants, flashing repairs, and larger remedial systems have different costs
+                      Sealants, flashing repairs, and larger remedial systems
+                      have different costs
                     </td>
                   </tr>
                   <tr>
@@ -1083,17 +2058,17 @@ export const BlogsData: Blog[] = [
               For example, applying an unsuitable hard mortar to older, softer
               brick can accelerate damage rather than solve it. Similarly, using
               an incompatible waterproof coating may trap moisture in some
-              masonry assemblies. The correct treatment depends on the wall&apos;s
-              construction and condition.
+              masonry assemblies. The correct treatment depends on the
+              wall&apos;s construction and condition.
             </p>
             <p className="mt-4">
-              For buildings taller than six stories, New York City&apos;s
-              Facade Inspection &amp; Safety Program (FISP) generally requires
-              exterior wall inspections every five years by a qualified
-              exterior wall inspector, with reports filed as required. A
-              restoration contractor can perform repair work, but the formal
-              inspection and compliance report must be handled by the
-              appropriately qualified professional.
+              For buildings taller than six stories, New York City&apos;s Facade
+              Inspection &amp; Safety Program (FISP) generally requires exterior
+              wall inspections every five years by a qualified exterior wall
+              inspector, with reports filed as required. A restoration
+              contractor can perform repair work, but the formal inspection and
+              compliance report must be handled by the appropriately qualified
+              professional.
             </p>
           </>
         ),
@@ -1198,7 +2173,8 @@ export const BlogsData: Blog[] = [
 
                 <AccordionItem value="faq-4" className="px-6">
                   <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline">
-                    4. What is the difference between repointing and waterproofing?
+                    4. What is the difference between repointing and
+                    waterproofing?
                   </AccordionTrigger>
                   <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
                     Repointing removes deteriorated mortar from masonry joints
@@ -1229,7 +2205,8 @@ export const BlogsData: Blog[] = [
 
                 <AccordionItem value="faq-6" className="px-6">
                   <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline">
-                    6. Which areas of New York City does Infinity Construction NYC serve?
+                    6. Which areas of New York City does Infinity Construction
+                    NYC serve?
                   </AccordionTrigger>
                   <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
                     Infinity Construction NYC states that it serves Brooklyn,
@@ -1253,10 +2230,7 @@ export const BlogsData: Blog[] = [
           <>
             <p>
               Infinity Construction NYC provides{" "}
-              <Link
-                href="/services"
-                className="text-primary hover:underline"
-              >
+              <Link href="/services" className="text-primary hover:underline">
                 masonry and facade restoration services
               </Link>{" "}
               for residential and commercial properties across New York City.
@@ -1275,10 +2249,7 @@ export const BlogsData: Blog[] = [
             </p>
             <p className="mt-4">
               Explore the company&apos;s{" "}
-              <Link
-                href="/services"
-                className="text-primary hover:underline"
-              >
+              <Link href="/services" className="text-primary hover:underline">
                 restoration services
               </Link>{" "}
               to learn more. To discuss your property&apos;s needs, call{" "}
@@ -1308,8 +2279,8 @@ export const BlogsData: Blog[] = [
             </p>
             <p className="mt-4">
               Infinity Construction NYC offers masonry restoration, facade
-              repair, brick repointing, and waterproofing services across NYC. If
-              your property shows signs of deterioration or recurring leaks,{" "}
+              repair, brick repointing, and waterproofing services across NYC.
+              If your property shows signs of deterioration or recurring leaks,{" "}
               <Link
                 href="/contact"
                 className="text-primary hover:underline font-semibold"
@@ -1340,8 +2311,8 @@ export const BlogsData: Blog[] = [
         <p>
           Brownstone facade repair in Brooklyn is essential when you notice
           crumbling stone, cracks, loose masonry, water stains, or deteriorating
-          mortar on your building’s exterior. Addressing these problems early can
-          help prevent costly structural damage, protect your property’s
+          mortar on your building’s exterior. Addressing these problems early
+          can help prevent costly structural damage, protect your property’s
           historic character, and maintain its long-term value.
         </p>
 
@@ -1441,12 +2412,13 @@ export const BlogsData: Blog[] = [
         paragraph: (
           <>
             <p>
-              Brownstone facade restoration involves repairing and preserving the
-              exterior of buildings constructed with brownstone, a reddish-brown
-              sandstone commonly used in New York City row houses during the
-              19th century. Restoration may include patching deteriorated stone,
-              replacing damaged mortar, addressing water infiltration, repairing
-              lintels, and restoring decorative architectural details.
+              Brownstone facade restoration involves repairing and preserving
+              the exterior of buildings constructed with brownstone, a
+              reddish-brown sandstone commonly used in New York City row houses
+              during the 19th century. Restoration may include patching
+              deteriorated stone, replacing damaged mortar, addressing water
+              infiltration, repairing lintels, and restoring decorative
+              architectural details.
             </p>
             <p className="mt-4">
               Unlike a simple cosmetic renovation, professional restoration
@@ -1465,9 +2437,9 @@ export const BlogsData: Blog[] = [
               1. Crumbling, Flaking, or Powdery Stone
             </h3>
             <p>
-              Brownstone that flakes, sheds sand, or crumbles when touched may be
-              deteriorating because of moisture penetration, weather exposure,
-              or incompatible previous repairs.
+              Brownstone that flakes, sheds sand, or crumbles when touched may
+              be deteriorating because of moisture penetration, weather
+              exposure, or incompatible previous repairs.
             </p>
             <p className="mt-2">
               For example, a stoop with visibly eroding edges or a facade with
@@ -1519,10 +2491,10 @@ export const BlogsData: Blog[] = [
               facade.
             </p>
             <p className="mt-2">
-              Common sources include leaking gutters, defective flashing,
-              failed sealants, and deteriorated masonry joints. Simply cleaning
-              the stains may not solve the problem. Identifying and correcting
-              the water source is essential to prevent recurring damage.
+              Common sources include leaking gutters, defective flashing, failed
+              sealants, and deteriorated masonry joints. Simply cleaning the
+              stains may not solve the problem. Identifying and correcting the
+              water source is essential to prevent recurring damage.
             </p>
 
             <h3 className="text-xl font-bold mt-6 mb-2">
@@ -1583,16 +2555,17 @@ export const BlogsData: Blog[] = [
             </p>
             <ol className="mt-4 list-decimal space-y-2 pl-6">
               <li>
-                <strong>Facade inspection:</strong> Examine stone, mortar joints,
-                openings, decorative elements, and potential water entry points.
+                <strong>Facade inspection:</strong> Examine stone, mortar
+                joints, openings, decorative elements, and potential water entry
+                points.
               </li>
               <li>
                 <strong>Condition assessment:</strong> Identify deterioration,
                 prioritize safety concerns, and determine the likely causes.
               </li>
               <li>
-                <strong>Repair planning:</strong> Select compatible materials and
-                establish the appropriate repair scope.
+                <strong>Repair planning:</strong> Select compatible materials
+                and establish the appropriate repair scope.
               </li>
               <li>
                 <strong>Restoration work:</strong> Complete necessary masonry
@@ -1600,15 +2573,15 @@ export const BlogsData: Blog[] = [
                 waterproofing measures.
               </li>
               <li>
-                <strong>Final inspection and maintenance planning:</strong> Review
-                completed work and recommend measures to reduce future
+                <strong>Final inspection and maintenance planning:</strong>{" "}
+                Review completed work and recommend measures to reduce future
                 deterioration.
               </li>
             </ol>
             <p className="mt-4">
-              For older New York City buildings, additional requirements may apply
-              depending on the property’s location, landmark status, building
-              classification, and proposed work.
+              For older New York City buildings, additional requirements may
+              apply depending on the property’s location, landmark status,
+              building classification, and proposed work.
             </p>
           </>
         ),
@@ -1643,7 +2616,8 @@ export const BlogsData: Blog[] = [
                       Damage severity
                     </td>
                     <td className="border border-gray-300 p-3 text-slate-700">
-                      Localized patching differs from extensive stone replacement.
+                      Localized patching differs from extensive stone
+                      replacement.
                     </td>
                   </tr>
                   <tr>
@@ -1651,7 +2625,8 @@ export const BlogsData: Blog[] = [
                       Building height and access
                     </td>
                     <td className="border border-gray-300 p-3 text-slate-700">
-                      Scaffolding and safety measures increase project complexity.
+                      Scaffolding and safety measures increase project
+                      complexity.
                     </td>
                   </tr>
                   <tr>
@@ -1732,7 +2707,8 @@ export const BlogsData: Blog[] = [
               <Accordion type="single" collapsible className="w-full">
                 <AccordionItem value="faq-1" className="px-6">
                   <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline">
-                    1. How do I know if my Brooklyn brownstone needs facade restoration?
+                    1. How do I know if my Brooklyn brownstone needs facade
+                    restoration?
                   </AccordionTrigger>
                   <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
                     Look for crumbling stone, widening cracks, missing mortar,
@@ -1790,7 +2766,8 @@ export const BlogsData: Blog[] = [
 
                 <AccordionItem value="faq-5" className="px-6">
                   <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline">
-                    5. Is brownstone facade restoration required in New York City?
+                    5. Is brownstone facade restoration required in New York
+                    City?
                   </AccordionTrigger>
                   <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
                     Certain facade inspections, maintenance measures, and
@@ -1805,7 +2782,8 @@ export const BlogsData: Blog[] = [
 
                 <AccordionItem value="faq-6" className="px-6">
                   <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline">
-                    6. Can water damage be repaired without fixing the entire facade?
+                    6. Can water damage be repaired without fixing the entire
+                    facade?
                   </AccordionTrigger>
                   <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
                     Often, yes. If deterioration is localized, targeted stone
@@ -1819,7 +2797,8 @@ export const BlogsData: Blog[] = [
 
                 <AccordionItem value="faq-7" className="px-6">
                   <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline">
-                    7. Do brownstones in Manhattan, Queens, and The Bronx need the same repairs as Brooklyn properties?
+                    7. Do brownstones in Manhattan, Queens, and The Bronx need
+                    the same repairs as Brooklyn properties?
                   </AccordionTrigger>
                   <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
                     The basic restoration principles are similar, but each
@@ -1845,12 +2824,12 @@ export const BlogsData: Blog[] = [
               <Link href="/" className="text-primary hover:underline">
                 Infinity Construction NYC
               </Link>{" "}
-              provides a point of contact for property owners seeking
-              brownstone facade repair and restoration services in New York
-              City. For buildings in Brooklyn, Manhattan, Queens, and The Bronx,
-              the right repair plan should account for the existing masonry,
-              visible deterioration, water-management issues, and architectural
-              details that give each property its character.
+              provides a point of contact for property owners seeking brownstone
+              facade repair and restoration services in New York City. For
+              buildings in Brooklyn, Manhattan, Queens, and The Bronx, the right
+              repair plan should account for the existing masonry, visible
+              deterioration, water-management issues, and architectural details
+              that give each property its character.
             </p>
             <p className="mt-4">
               Before committing to a project, ask for a clear assessment of the
@@ -1871,10 +2850,7 @@ export const BlogsData: Blog[] = [
                 brownstone facade restoration page
               </Link>{" "}
               to learn more about available services and{" "}
-              <Link
-                href="/contact"
-                className="text-primary hover:underline"
-              >
+              <Link href="/contact" className="text-primary hover:underline">
                 contact the company
               </Link>{" "}
               to discuss your property and request a consultation or estimate.
@@ -1942,10 +2918,11 @@ export const BlogsData: Blog[] = [
         <p className="mt-4">
           Current NYC restoration pricing published by local restoration
           contractors places full brownstone facade repointing commonly in the
-          $15,000 to $50,000 range, while broader low-rise facade restoration can
-          reach approximately $30,000 to $150,000 or more depending on the scope.
-          For an accurate price, however, a contractor needs to inspect the
-          actual facade rather than relying on a generic square-foot estimate.
+          $15,000 to $50,000 range, while broader low-rise facade restoration
+          can reach approximately $30,000 to $150,000 or more depending on the
+          scope. For an accurate price, however, a contractor needs to inspect
+          the actual facade rather than relying on a generic square-foot
+          estimate.
         </p>
       </>
     ),
@@ -2037,10 +3014,7 @@ export const BlogsData: Blog[] = [
                   </a>
                 </li>
                 <li>
-                  <a
-                    href="#faqs"
-                    className="text-primary hover:underline"
-                  >
+                  <a href="#faqs" className="text-primary hover:underline">
                     10. Frequently Asked Questions
                   </a>
                 </li>
@@ -2153,21 +3127,21 @@ export const BlogsData: Blog[] = [
               rowhouse can be substantially less expensive to restore than a
               wider or taller building with extensive architectural details.
               Access also matters because contractors may need scaffolding,
-              sidewalk protection, lifts or other equipment to safely reach upper
-              portions of the facade.
+              sidewalk protection, lifts or other equipment to safely reach
+              upper portions of the facade.
             </p>
 
             <h3 className="text-xl font-bold mt-5 mb-2 text-gray-900">
               Brownstone Condition and Damage
             </h3>
             <p>
-              Condition is often the biggest cost variable. Surface discoloration
-              and small cracks are relatively different problems from deep
-              spalling, loose material, deteriorated mortar, water infiltration
-              or structural movement. NYC&apos;s Landmarks Preservation
-              Commission specifically recognizes that brownstone is susceptible
-              to deterioration and allows qualified restoration work involving
-              appropriate repair and resurfacing methods.
+              Condition is often the biggest cost variable. Surface
+              discoloration and small cracks are relatively different problems
+              from deep spalling, loose material, deteriorated mortar, water
+              infiltration or structural movement. NYC&apos;s Landmarks
+              Preservation Commission specifically recognizes that brownstone is
+              susceptible to deterioration and allows qualified restoration work
+              involving appropriate repair and resurfacing methods.
             </p>
 
             <h3 className="text-xl font-bold mt-5 mb-2 text-gray-900">
@@ -2197,10 +3171,10 @@ export const BlogsData: Blog[] = [
               Localized patching can be an economical way to address
               deteriorated sections before the damage spreads. More extensive
               resurfacing becomes more expensive because the contractor must
-              carefully prepare the existing surface and reproduce the appropriate
-              appearance. Importantly, the LPC notes that an entire brownstone
-              facade should not normally be resurfaced unless the historic
-              brownstone is in extremely poor condition.
+              carefully prepare the existing surface and reproduce the
+              appropriate appearance. Importantly, the LPC notes that an entire
+              brownstone facade should not normally be resurfaced unless the
+              historic brownstone is in extremely poor condition.
             </p>
 
             <h3 className="text-xl font-bold mt-5 mb-2 text-gray-900">
@@ -2260,10 +3234,10 @@ export const BlogsData: Blog[] = [
               Not every repair automatically requires the same level of review.
               The LPC&apos;s Permit for Minor Work process covers certain
               restoration and maintenance activities, including brownstone
-              resurfacing and masonry cleaning, when the proposed work qualifies.
-              Complete applications for eligible minor work can often be reviewed
-              within approximately 10 business days, although incomplete
-              applications may take longer.
+              resurfacing and masonry cleaning, when the proposed work
+              qualifies. Complete applications for eligible minor work can often
+              be reviewed within approximately 10 business days, although
+              incomplete applications may take longer.
             </p>
           </>
         ),
@@ -2317,8 +3291,9 @@ export const BlogsData: Blog[] = [
               Regular inspections can help property owners identify
               deterioration before extensive material replacement becomes
               necessary. A professional assessment should look beyond the most
-              obvious damaged area and consider the relationship between masonry,
-              mortar, windows, lintels, parapets, stoops and waterproofing.
+              obvious damaged area and consider the relationship between
+              masonry, mortar, windows, lintels, parapets, stoops and
+              waterproofing.
             </p>
           </>
         ),
@@ -2329,8 +3304,8 @@ export const BlogsData: Blog[] = [
         paragraph: (
           <>
             <p>
-              Do not wait until pieces of the facade become loose or water begins
-              entering the building. Signs such as crumbling brownstone,
+              Do not wait until pieces of the facade become loose or water
+              begins entering the building. Signs such as crumbling brownstone,
               spalling, cracks, missing mortar, rust staining, damaged
               decorative details, interior moisture and deteriorating stoop
               surfaces deserve professional attention.
@@ -2351,8 +3326,8 @@ export const BlogsData: Blog[] = [
         paragraph: (
           <>
             <p>
-              The best way to establish your actual 2026 restoration budget is to
-              arrange an on-site inspection. A professional contractor should
+              The best way to establish your actual 2026 restoration budget is
+              to arrange an on-site inspection. A professional contractor should
               identify the damaged areas, explain the recommended repair method,
               separate necessary structural work from cosmetic improvements, and
               provide a written scope rather than giving you one unexplained
@@ -2402,12 +3377,12 @@ export const BlogsData: Blog[] = [
             </p>
 
             <p className="mt-4">
-              The smartest approach is not to choose a contractor based solely on
-              the lowest number. Instead, get a detailed inspection and written
-              scope that explains what is damaged, what needs to be repaired,
-              which materials will be used and whether LPC or DOB requirements
-              apply. That gives you a much clearer picture of the real
-              investment required to protect your NYC brownstone.
+              The smartest approach is not to choose a contractor based solely
+              on the lowest number. Instead, get a detailed inspection and
+              written scope that explains what is damaged, what needs to be
+              repaired, which materials will be used and whether LPC or DOB
+              requirements apply. That gives you a much clearer picture of the
+              real investment required to protect your NYC brownstone.
             </p>
           </>
         ),
@@ -2437,10 +3412,10 @@ export const BlogsData: Blog[] = [
                     How much does brownstone repointing cost in NYC?
                   </AccordionTrigger>
                   <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
-                    Published 2026 NYC pricing commonly places masonry repointing
-                    around $10 to $30 per square foot, with total project pricing
-                    depending on facade size, accessibility, mortar requirements
-                    and deterioration.
+                    Published 2026 NYC pricing commonly places masonry
+                    repointing around $10 to $30 per square foot, with total
+                    project pricing depending on facade size, accessibility,
+                    mortar requirements and deterioration.
                   </AccordionContent>
                 </AccordionItem>
 
@@ -2479,9 +3454,9 @@ export const BlogsData: Blog[] = [
                     <Link href="/" className="text-primary hover:underline">
                       Infinity Construction NYC
                     </Link>{" "}
-                    serves Brooklyn, Manhattan, Queens and The Bronx and provides
-                    brownstone facade, masonry, stoop and exterior restoration
-                    services.
+                    serves Brooklyn, Manhattan, Queens and The Bronx and
+                    provides brownstone facade, masonry, stoop and exterior
+                    restoration services.
                   </AccordionContent>
                 </AccordionItem>
               </Accordion>
@@ -2500,38 +3475,33 @@ export const BlogsData: Blog[] = [
     metadescription:
       "Learn how to choose a trusted brownstone restoration contractor in NYC for facade repair, historic restoration, waterproofing, masonry work, and preservation.",
 
-    title:
-      "How to Choose a Brownstone Restoration Contractor in NYC",
+    title: "How to Choose a Brownstone Restoration Contractor in NYC",
 
     description: (
       <>
         <p>
-          New York City&apos;s brownstones are among the most iconic and historically
-          significant properties in neighborhoods such as Brooklyn Heights,
-          Park Slope, Fort Greene, Bed-Stuy, Harlem, and the Upper West Side.
-          When deterioration appears, choosing the right{" "}
-          <Link
-            href="/brownstone-restoration"
-            className="text-primary"
-          >
+          New York City&apos;s brownstones are among the most iconic and
+          historically significant properties in neighborhoods such as Brooklyn
+          Heights, Park Slope, Fort Greene, Bed-Stuy, Harlem, and the Upper West
+          Side. When deterioration appears, choosing the right{" "}
+          <Link href="/brownstone-restoration" className="text-primary">
             brownstone restoration contractor in NYC
           </Link>{" "}
           becomes one of the most important decisions a property owner can make.
         </p>
 
         <p className="mt-4">
-          This guide explains what to look for in a contractor, questions to ask,
-          warning signs to avoid, and how experienced restoration specialists help
-          preserve historic architecture while improving long-term building
-          performance.
+          This guide explains what to look for in a contractor, questions to
+          ask, warning signs to avoid, and how experienced restoration
+          specialists help preserve historic architecture while improving
+          long-term building performance.
         </p>
       </>
     ),
 
     image: "/blog/brownstone-restoration-nyc.webp",
 
-    metatitle:
-      "How to Choose a Brownstone Restoration Contractor in NYC",
+    metatitle: "How to Choose a Brownstone Restoration Contractor in NYC",
 
     sections: [
       {
@@ -2643,10 +3613,7 @@ export const BlogsData: Blog[] = [
                 </li>
 
                 <li>
-                  <a
-                    href="#faq"
-                    className="text-primary hover:underline"
-                  >
+                  <a href="#faq" className="text-primary hover:underline">
                     12. Frequently Asked Questions
                   </a>
                 </li>
@@ -2672,16 +3639,16 @@ export const BlogsData: Blog[] = [
             <p>
               Brownstone restoration is the process of repairing, preserving,
               and when necessary rebuilding deteriorated portions of a historic
-              brownstone property. Unlike cosmetic repairs, restoration focuses on
-              maintaining architectural integrity while addressing the underlying
-              causes of deterioration.
+              brownstone property. Unlike cosmetic repairs, restoration focuses
+              on maintaining architectural integrity while addressing the
+              underlying causes of deterioration.
             </p>
 
             <p className="mt-4">
-              Depending on the building&apos;s condition, restoration may include
-              facade repair, resurfacing, stoop restoration, masonry repairs,
-              brick pointing, waterproofing, cornice restoration, crack repair,
-              limestone restoration, and historic detailing.
+              Depending on the building&apos;s condition, restoration may
+              include facade repair, resurfacing, stoop restoration, masonry
+              repairs, brick pointing, waterproofing, cornice restoration, crack
+              repair, limestone restoration, and historic detailing.
             </p>
 
             <p className="mt-4">
@@ -2696,8 +3663,7 @@ export const BlogsData: Blog[] = [
       },
 
       {
-        title:
-          "Why Choosing the Right NYC Brownstone Contractor Matters",
+        title: "Why Choosing the Right NYC Brownstone Contractor Matters",
         paragraph: (
           <>
             <p>
@@ -2712,21 +3678,21 @@ export const BlogsData: Blog[] = [
               accelerate deterioration rather than solve it. A qualified
               contractor should understand brownstone characteristics, mortar
               compatibility, water infiltration, masonry behavior, facade
-              restoration techniques, and NYC-specific construction requirements.
+              restoration techniques, and NYC-specific construction
+              requirements.
             </p>
 
             <p className="mt-4">
-              The objective should not simply be improving appearance. Successful
-              restoration protects historic character while enhancing structural
-              performance and weather resistance for years to come.
+              The objective should not simply be improving appearance.
+              Successful restoration protects historic character while enhancing
+              structural performance and weather resistance for years to come.
             </p>
           </>
         ),
       },
 
       {
-        title:
-          "Look for Specific Brownstone Restoration Experience",
+        title: "Look for Specific Brownstone Restoration Experience",
         paragraph: (
           <>
             <p>
@@ -2755,16 +3721,15 @@ export const BlogsData: Blog[] = [
 
             <p className="mt-4">
               Contractors who regularly work on historic masonry properties are
-              typically better equipped to identify underlying problems and apply
-              restoration methods that preserve original materials whenever
-              possible.
+              typically better equipped to identify underlying problems and
+              apply restoration methods that preserve original materials
+              whenever possible.
             </p>
           </>
         ),
       },
       {
-        title:
-          "Check Whether the Contractor Understands Historic Preservation",
+        title: "Check Whether the Contractor Understands Historic Preservation",
         paragraph: (
           <>
             <p>
@@ -2795,7 +3760,8 @@ export const BlogsData: Blog[] = [
 
             <p className="mt-4">
               Experience with historic restoration can help avoid unnecessary
-              alterations that compromise a building&apos;s architectural character.
+              alterations that compromise a building&apos;s architectural
+              character.
             </p>
           </>
         ),
@@ -2806,14 +3772,14 @@ export const BlogsData: Blog[] = [
         paragraph: (
           <>
             <p>
-              A successful restoration project begins with a detailed inspection.
-              Homeowners should be cautious if a contractor provides pricing
-              without first evaluating the property&apos;s condition.
+              A successful restoration project begins with a detailed
+              inspection. Homeowners should be cautious if a contractor provides
+              pricing without first evaluating the property&apos;s condition.
             </p>
 
             <p className="mt-4">
-              A proper inspection should focus on identifying both visible damage
-              and the underlying causes of deterioration.
+              A proper inspection should focus on identifying both visible
+              damage and the underlying causes of deterioration.
             </p>
 
             <ul className="list-disc list-inside mt-4 space-y-1">
@@ -2865,9 +3831,9 @@ export const BlogsData: Blog[] = [
             </ul>
 
             <p className="mt-4">
-              Materials that perform well on modern buildings may not be suitable
-              for historic masonry structures. Compatibility helps preserve both
-              appearance and long-term durability.
+              Materials that perform well on modern buildings may not be
+              suitable for historic masonry structures. Compatibility helps
+              preserve both appearance and long-term durability.
             </p>
           </>
         ),
@@ -2879,8 +3845,8 @@ export const BlogsData: Blog[] = [
           <>
             <p>
               Brownstone facades can experience various forms of deterioration,
-              including cracks, surface flaking, missing sections, discoloration,
-              water damage, and previous repair failures.
+              including cracks, surface flaking, missing sections,
+              discoloration, water damage, and previous repair failures.
             </p>
 
             <p className="mt-4">
@@ -2892,8 +3858,8 @@ export const BlogsData: Blog[] = [
             <p className="mt-4">
               Depending on the condition of the facade, restoration may involve
               carefully removing deteriorated material, preparing the substrate,
-              rebuilding damaged architectural profiles, and matching surrounding
-              textures and finishes.
+              rebuilding damaged architectural profiles, and matching
+              surrounding textures and finishes.
             </p>
 
             <p className="mt-4">
@@ -2911,14 +3877,15 @@ export const BlogsData: Blog[] = [
           <>
             <p>
               Many brownstone owners focus on visible stone deterioration while
-              overlooking the condition of mortar joints. However, failing mortar
-              can become a major source of water infiltration and masonry damage.
+              overlooking the condition of mortar joints. However, failing
+              mortar can become a major source of water infiltration and masonry
+              damage.
             </p>
 
             <p className="mt-4">
               Brick pointing, often referred to as repointing, involves removing
-              deteriorated mortar and replacing it with new mortar designed to be
-              compatible with the existing masonry.
+              deteriorated mortar and replacing it with new mortar designed to
+              be compatible with the existing masonry.
             </p>
 
             <ul className="list-disc list-inside mt-4 space-y-1">
@@ -2947,9 +3914,7 @@ export const BlogsData: Blog[] = [
               to recurring restoration problems if not addressed properly.
             </p>
 
-            <p className="mt-4">
-              Water commonly enters buildings through:
-            </p>
+            <p className="mt-4">Water commonly enters buildings through:</p>
 
             <ul className="list-disc list-inside mt-4 space-y-1">
               <li>Facade cracks</li>
@@ -2964,8 +3929,8 @@ export const BlogsData: Blog[] = [
 
             <p className="mt-4">
               Restoration and waterproofing often work together. Homeowners
-              should ask contractors where water is entering the building and how
-              repairs will prevent future moisture infiltration.
+              should ask contractors where water is entering the building and
+              how repairs will prevent future moisture infiltration.
             </p>
           </>
         ),
@@ -3010,8 +3975,8 @@ export const BlogsData: Blog[] = [
 
             <p className="mt-4">
               Ask to see examples involving brownstone facades, historic stoops,
-              limestone restoration, masonry repairs, waterproofing projects, and
-              other restoration work similar to your property.
+              limestone restoration, masonry repairs, waterproofing projects,
+              and other restoration work similar to your property.
             </p>
 
             <p className="mt-4">
@@ -3033,9 +3998,7 @@ export const BlogsData: Blog[] = [
               contractors more accurately.
             </p>
 
-            <p className="mt-4">
-              Estimates should clearly explain:
-            </p>
+            <p className="mt-4">Estimates should clearly explain:</p>
 
             <ul className="list-disc list-inside mt-4 space-y-1">
               <li>Inspection findings</li>
@@ -3069,9 +4032,9 @@ export const BlogsData: Blog[] = [
             </p>
 
             <p className="mt-4">
-              In many situations, retaining as much original material as possible
-              is the preferred approach. Preservation helps maintain historic
-              authenticity while reducing unnecessary demolition.
+              In many situations, retaining as much original material as
+              possible is the preferred approach. Preservation helps maintain
+              historic authenticity while reducing unnecessary demolition.
             </p>
 
             <p className="mt-4">
@@ -3081,8 +4044,8 @@ export const BlogsData: Blog[] = [
             </p>
 
             <p className="mt-4">
-              Contractors who immediately recommend replacing large portions of a
-              facade without discussing preservation alternatives may not be
+              Contractors who immediately recommend replacing large portions of
+              a facade without discussing preservation alternatives may not be
               approaching the project from a restoration perspective.
             </p>
           </>
@@ -3102,8 +4065,8 @@ export const BlogsData: Blog[] = [
 
             <p className="mt-4">
               Water often enters small cracks and pores within masonry surfaces.
-              When temperatures fall below freezing, trapped moisture expands and
-              can accelerate deterioration.
+              When temperatures fall below freezing, trapped moisture expands
+              and can accelerate deterioration.
             </p>
 
             <ul className="list-disc list-inside mt-4 space-y-1">
@@ -3140,9 +4103,7 @@ export const BlogsData: Blog[] = [
               exterior work.
             </p>
 
-            <p className="mt-4">
-              Contractors should be able to explain:
-            </p>
+            <p className="mt-4">Contractors should be able to explain:</p>
 
             <ol className="list-decimal list-inside mt-3 space-y-1">
               <li>Whether the property is landmarked</li>
@@ -3170,9 +4131,7 @@ export const BlogsData: Blog[] = [
               contractor&apos;s performance.
             </p>
 
-            <p className="mt-4">
-              Detailed reviews often provide insight into:
-            </p>
+            <p className="mt-4">Detailed reviews often provide insight into:</p>
 
             <ul className="list-disc list-inside mt-4 space-y-1">
               <li>Communication</li>
@@ -3209,9 +4168,7 @@ export const BlogsData: Blog[] = [
               made.
             </p>
 
-            <p className="mt-4">
-              Contractors should be able to explain:
-            </p>
+            <p className="mt-4">Contractors should be able to explain:</p>
 
             <ul className="list-disc list-inside mt-4 space-y-1">
               <li>Inspection findings</li>
@@ -3259,9 +4216,9 @@ export const BlogsData: Blog[] = [
             </ul>
 
             <p className="mt-4">
-              Contractors capable of addressing multiple exterior issues can help
-              ensure that restoration efforts work together as part of a complete
-              building protection strategy.
+              Contractors capable of addressing multiple exterior issues can
+              help ensure that restoration efforts work together as part of a
+              complete building protection strategy.
             </p>
           </>
         ),
@@ -3281,13 +4238,11 @@ export const BlogsData: Blog[] = [
             </h3>
 
             <p>
-              Prices that appear significantly lower than competitors may indicate
-              that important work has been omitted from the proposal.
+              Prices that appear significantly lower than competitors may
+              indicate that important work has been omitted from the proposal.
             </p>
 
-            <h3 className="text-xl font-bold mt-5 mb-2">
-              No Written Proposal
-            </h3>
+            <h3 className="text-xl font-bold mt-5 mb-2">No Written Proposal</h3>
 
             <p>
               Verbal promises should never replace a detailed written scope of
@@ -3343,7 +4298,9 @@ export const BlogsData: Blog[] = [
             </p>
 
             <ol className="list-decimal list-inside mt-4 space-y-2">
-              <li>How many brownstone restoration projects have you completed?</li>
+              <li>
+                How many brownstone restoration projects have you completed?
+              </li>
               <li>Have you worked on landmarked properties?</li>
               <li>Are you familiar with historic preservation requirements?</li>
               <li>What is causing the current deterioration?</li>
@@ -3373,8 +4330,8 @@ export const BlogsData: Blog[] = [
           <>
             <p>
               The terms restoration and renovation are sometimes used
-              interchangeably, but they often represent different approaches to a
-              project.
+              interchangeably, but they often represent different approaches to
+              a project.
             </p>
 
             <p className="mt-4">
@@ -3386,15 +4343,15 @@ export const BlogsData: Blog[] = [
 
             <p className="mt-4">
               Renovation typically involves updating or modifying a building to
-              meet new functional or aesthetic goals. While renovation may include
-              repairs, it does not always prioritize preservation of historic
-              materials or architectural details.
+              meet new functional or aesthetic goals. While renovation may
+              include repairs, it does not always prioritize preservation of
+              historic materials or architectural details.
             </p>
 
             <p className="mt-4">
               For historic NYC brownstones, homeowners seeking to preserve
-              architectural character should work with contractors experienced in
-              brownstone restoration rather than relying solely on general
+              architectural character should work with contractors experienced
+              in brownstone restoration rather than relying solely on general
               renovation companies.
             </p>
           </>
@@ -3406,8 +4363,8 @@ export const BlogsData: Blog[] = [
         paragraph: (
           <>
             <p>
-              There is no universal price for brownstone restoration because every
-              building presents unique conditions and repair requirements.
+              There is no universal price for brownstone restoration because
+              every building presents unique conditions and repair requirements.
             </p>
 
             <p className="mt-4">
@@ -3432,10 +4389,10 @@ export const BlogsData: Blog[] = [
             </ul>
 
             <p className="mt-4">
-              Small localized repairs can cost significantly less than a complete
-              facade restoration. The best way to understand project costs is to
-              schedule a professional inspection and obtain a detailed written
-              estimate.
+              Small localized repairs can cost significantly less than a
+              complete facade restoration. The best way to understand project
+              costs is to schedule a professional inspection and obtain a
+              detailed written estimate.
             </p>
           </>
         ),
@@ -3461,21 +4418,26 @@ export const BlogsData: Blog[] = [
 
             <p className="mt-4">
               Our team understands the relationship between historic appearance,
-              masonry performance, moisture management, and long-term durability.
-              We focus on practical restoration solutions designed to preserve
-              architectural character while addressing the root causes of
-              deterioration.
+              masonry performance, moisture management, and long-term
+              durability. We focus on practical restoration solutions designed
+              to preserve architectural character while addressing the root
+              causes of deterioration.
             </p>
 
             <p className="mt-4">
               Whether your property requires facade restoration, waterproofing,
               brick pointing, cornice repair, stoop restoration, or broader
-              masonry work, we provide solutions tailored to the specific needs of
-              historic NYC buildings.
+              masonry work, we provide solutions tailored to the specific needs
+              of historic NYC buildings.
             </p>
 
             <p className="mt-4">
-              You can learn more about the company&apos;s restoration services at <Link href="/" className="text-primary hover:underline">Infinity Construction NYC</Link>.
+              You can learn more about the company&apos;s restoration services
+              at{" "}
+              <Link href="/" className="text-primary hover:underline">
+                Infinity Construction NYC
+              </Link>
+              .
             </p>
           </>
         ),
@@ -3487,21 +4449,21 @@ export const BlogsData: Blog[] = [
           <>
             <div className="mt-2 rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-sm">
               <Accordion type="single" collapsible className="w-full">
-
                 <AccordionItem value="item-1" className="px-6">
                   <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline">
                     How do I know if my brownstone needs restoration?
                   </AccordionTrigger>
                   <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
-                    Common warning signs include cracks, crumbling stone, spalling,
-                    deteriorated mortar joints, water stains, loose masonry,
-                    damaged stoops, and recurring moisture problems.
+                    Common warning signs include cracks, crumbling stone,
+                    spalling, deteriorated mortar joints, water stains, loose
+                    masonry, damaged stoops, and recurring moisture problems.
                   </AccordionContent>
                 </AccordionItem>
 
                 <AccordionItem value="item-2" className="px-6">
                   <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline">
-                    Is brownstone restoration different from regular masonry repair?
+                    Is brownstone restoration different from regular masonry
+                    repair?
                   </AccordionTrigger>
                   <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
                     Yes. Brownstone restoration focuses on preserving historic
@@ -3516,9 +4478,9 @@ export const BlogsData: Blog[] = [
                     Do brownstone properties need waterproofing?
                   </AccordionTrigger>
                   <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
-                    Waterproofing is often an important part of protecting historic
-                    masonry because moisture infiltration is one of the leading
-                    causes of deterioration.
+                    Waterproofing is often an important part of protecting
+                    historic masonry because moisture infiltration is one of the
+                    leading causes of deterioration.
                   </AccordionContent>
                 </AccordionItem>
 
@@ -3539,8 +4501,8 @@ export const BlogsData: Blog[] = [
                   </AccordionTrigger>
                   <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
                     The answer depends on the extent of deterioration. Whenever
-                    practical, preserving and repairing original material is often
-                    preferred over complete replacement.
+                    practical, preserving and repairing original material is
+                    often preferred over complete replacement.
                   </AccordionContent>
                 </AccordionItem>
 
@@ -3551,23 +4513,22 @@ export const BlogsData: Blog[] = [
                   <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
                     Compare restoration experience, licensing, insurance,
                     portfolios, communication quality, material recommendations,
-                    permitting knowledge, and written estimates rather than making
-                    decisions based solely on price.
+                    permitting knowledge, and written estimates rather than
+                    making decisions based solely on price.
                   </AccordionContent>
                 </AccordionItem>
 
                 <AccordionItem value="item-7" className="px-6 border-b-0">
                   <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline">
-                    Can a brownstone restoration contractor also perform masonry and
-                    brick pointing work?
+                    Can a brownstone restoration contractor also perform masonry
+                    and brick pointing work?
                   </AccordionTrigger>
                   <AccordionContent className="text-base leading-7 text-gray-600 pb-6">
-                    Yes. Many restoration projects involve related masonry services
-                    such as brick pointing, mortar repair, waterproofing, and
-                    facade stabilization.
+                    Yes. Many restoration projects involve related masonry
+                    services such as brick pointing, mortar repair,
+                    waterproofing, and facade stabilization.
                   </AccordionContent>
                 </AccordionItem>
-
               </Accordion>
             </div>
           </>
@@ -3579,10 +4540,13 @@ export const BlogsData: Blog[] = [
         paragraph: (
           <>
             <p>
-              Choosing the right <Link href="/" className="text-primary hover:underline">brownstone restoration contractor in NYC</Link> is about
-              more than finding someone who can repair visible damage. Historic
-              brownstones require a deep understanding of masonry behavior,
-              traditional materials, moisture management, preservation
+              Choosing the right{" "}
+              <Link href="/" className="text-primary hover:underline">
+                brownstone restoration contractor in NYC
+              </Link>{" "}
+              is about more than finding someone who can repair visible damage.
+              Historic brownstones require a deep understanding of masonry
+              behavior, traditional materials, moisture management, preservation
               requirements, and long-term building performance.
             </p>
 
@@ -3594,47 +4558,56 @@ export const BlogsData: Blog[] = [
             </p>
 
             <p className="mt-4">
-              Whether your property requires brownstone facade restoration, brick
-              pointing, waterproofing, masonry repair, stoop restoration, or
-              broader historic preservation work, selecting an experienced
-              restoration specialist is one of the most important investments you
-              can make in protecting your building for the future.
+              Whether your property requires brownstone facade restoration,
+              brick pointing, waterproofing, masonry repair, stoop restoration,
+              or broader historic preservation work, selecting an experienced
+              restoration specialist is one of the most important investments
+              you can make in protecting your building for the future.
             </p>
 
             <p className="mt-4">
               A professional evaluation can help identify existing issues early,
-              reduce long-term repair costs, and preserve the historic beauty that
-              makes New York City&apos;s brownstones so distinctive.
+              reduce long-term repair costs, and preserve the historic beauty
+              that makes New York City&apos;s brownstones so distinctive.
             </p>
           </>
         ),
       },
-
     ],
   },
 
   {
     keywords:
       "brownstone facade repair Brooklyn, brownstone repair Brooklyn NYC, brownstone facade restoration Brooklyn, brownstone restoration Brooklyn, brownstone repair contractors Brooklyn, brownstone facade repair NYC, historic brownstone restoration Brooklyn, brownstone masonry repair Brooklyn, brownstone facade cracks, crumbling brownstone, brownstone spalling, brownstone water damage, brownstone facade deterioration, brownstone stoop repair, brownstone lintel repair, brownstone cornice repair, brownstone facade inspection, brownstone restoration company Brooklyn, historic facade repair Brooklyn",
-    title: "Brownstone Facade Repair in Brooklyn, NYC: Common Problems and Expert Solutions",
+    title:
+      "Brownstone Facade Repair in Brooklyn, NYC: Common Problems and Expert Solutions",
     slug: "brownstone-facade-repair-brooklyn-nyc",
     description: (
       <>
         <p>
-          Brooklyn&apos;s historic brownstones are known for their distinctive facades, elegant stoops, and timeless architectural character. But decades of exposure to rain, snow, temperature changes, moisture, and pollution can cause serious masonry deterioration.{" "}
+          Brooklyn&apos;s historic brownstones are known for their distinctive
+          facades, elegant stoops, and timeless architectural character. But
+          decades of exposure to rain, snow, temperature changes, moisture, and
+          pollution can cause serious masonry deterioration.{" "}
           <Link href="/brownstone-facade-restoration" className="text-primary">
             Brownstone facade repair in Brooklyn
           </Link>{" "}
-          helps address cracks, crumbling stone, water damage, deteriorated mortar, and other problems before they become more expensive or difficult to repair.
+          helps address cracks, crumbling stone, water damage, deteriorated
+          mortar, and other problems before they become more expensive or
+          difficult to repair.
         </p>
         <p className="mt-4">
-          Whether your property is in Park Slope, Fort Greene, Brooklyn Heights, Bed-Stuy, Cobble Hill, or Boerum Hill, understanding the warning signs and available repair solutions can help protect your home&apos;s historic character and long-term value.
+          Whether your property is in Park Slope, Fort Greene, Brooklyn Heights,
+          Bed-Stuy, Cobble Hill, or Boerum Hill, understanding the warning signs
+          and available repair solutions can help protect your home&apos;s
+          historic character and long-term value.
         </p>
       </>
     ),
     image: "/blog/blog/brownstone-facade-repair-brooklyn-nyc.webp",
     metatitle: "Brownstone Facade Repair in Brooklyn, NYC | Expert Solutions",
-    metadescription: "Discover common brownstone facade problems in Brooklyn, NYC, plus expert repair, restoration, waterproofing, and masonry solutions.",
+    metadescription:
+      "Discover common brownstone facade problems in Brooklyn, NYC, plus expert repair, restoration, waterproofing, and masonry solutions.",
     sections: [
       {
         title: "Table of contents",
@@ -3658,7 +4631,8 @@ export const BlogsData: Blog[] = [
                     href="#what-are-the-most-common-brownstone-facade-problems-in-brooklyn"
                     className="text-primary hover:underline"
                   >
-                    2. What Are the Most Common Brownstone Facade Problems in Brooklyn?
+                    2. What Are the Most Common Brownstone Facade Problems in
+                    Brooklyn?
                   </a>
                 </li>
                 <li>
@@ -3706,7 +4680,8 @@ export const BlogsData: Blog[] = [
                     href="#how-can-brooklyn-homeowners-prevent-brownstone-deterioration"
                     className="text-primary hover:underline"
                   >
-                    8. How Can Brooklyn Homeowners Prevent Brownstone Deterioration?
+                    8. How Can Brooklyn Homeowners Prevent Brownstone
+                    Deterioration?
                   </a>
                 </li>
                 <li>
@@ -3730,7 +4705,8 @@ export const BlogsData: Blog[] = [
                     href="#brownstone-facade-repair-in-brooklyn-by-infinity-construction-nyc"
                     className="text-primary hover:underline"
                   >
-                    11. Brownstone Facade Repair in Brooklyn by Infinity Construction NYC
+                    11. Brownstone Facade Repair in Brooklyn by Infinity
+                    Construction NYC
                   </a>
                 </li>
                 <li>
@@ -3751,44 +4727,83 @@ export const BlogsData: Blog[] = [
         paragraph: (
           <>
             <p>
-              Brownstone facade repair is the process of repairing deteriorated sandstone and related masonry while preserving as much of the original facade as possible. Depending on the condition, restoration may involve patching damaged areas, repairing cracks, repointing mortar joints, replacing severely damaged stone, restoring architectural details, and addressing water intrusion.
+              Brownstone facade repair is the process of repairing deteriorated
+              sandstone and related masonry while preserving as much of the
+              original facade as possible. Depending on the condition,
+              restoration may involve patching damaged areas, repairing cracks,
+              repointing mortar joints, replacing severely damaged stone,
+              restoring architectural details, and addressing water intrusion.
             </p>
             <p className="mt-4">
-              The goal is not simply to make the facade look better. A proper brownstone facade restoration in Brooklyn should also address the causes of deterioration and help prevent the same problems from returning.
+              The goal is not simply to make the facade look better. A proper
+              brownstone facade restoration in Brooklyn should also address the
+              causes of deterioration and help prevent the same problems from
+              returning.
             </p>
           </>
         ),
       },
       {
-        title: "What Are the Most Common Brownstone Facade Problems in Brooklyn?",
+        title:
+          "What Are the Most Common Brownstone Facade Problems in Brooklyn?",
         paragraph: (
           <>
             <p>
-              Brooklyn brownstones can develop several types of facade damage over time. Some problems are cosmetic, while others can indicate more serious deterioration.
+              Brooklyn brownstones can develop several types of facade damage
+              over time. Some problems are cosmetic, while others can indicate
+              more serious deterioration.
             </p>
-            <h3 className="text-xl font-bold mt-4 mb-2">Brownstone Facade Cracks</h3>
+            <h3 className="text-xl font-bold mt-4 mb-2">
+              Brownstone Facade Cracks
+            </h3>
             <p>
-              Cracks can develop because of moisture, weathering, building movement, aging materials, or previous improper repairs. Small cracks should not automatically be ignored because water can enter through damaged areas and accelerate deterioration.
+              Cracks can develop because of moisture, weathering, building
+              movement, aging materials, or previous improper repairs. Small
+              cracks should not automatically be ignored because water can enter
+              through damaged areas and accelerate deterioration.
             </p>
-            <h3 className="text-xl font-bold mt-4 mb-2">Crumbling Brownstone and Spalling</h3>
+            <h3 className="text-xl font-bold mt-4 mb-2">
+              Crumbling Brownstone and Spalling
+            </h3>
             <p>
-              Crumbling or flaking brownstone is one of the most recognizable signs that repair is needed. Spalling occurs when portions of the stone surface break away, often because moisture penetrates the material and contributes to deterioration.
+              Crumbling or flaking brownstone is one of the most recognizable
+              signs that repair is needed. Spalling occurs when portions of the
+              stone surface break away, often because moisture penetrates the
+              material and contributes to deterioration.
             </p>
-            <h3 className="text-xl font-bold mt-4 mb-2">Brownstone Water Damage</h3>
+            <h3 className="text-xl font-bold mt-4 mb-2">
+              Brownstone Water Damage
+            </h3>
             <p>
-              Water is one of the biggest enemies of historic masonry. Failed joints, damaged flashing, clogged drainage systems, roof problems, and facade cracks can allow water to enter the building envelope.
+              Water is one of the biggest enemies of historic masonry. Failed
+              joints, damaged flashing, clogged drainage systems, roof problems,
+              and facade cracks can allow water to enter the building envelope.
             </p>
-            <h3 className="text-xl font-bold mt-4 mb-2">Brownstone Mortar Deterioration</h3>
+            <h3 className="text-xl font-bold mt-4 mb-2">
+              Brownstone Mortar Deterioration
+            </h3>
             <p>
-              Old mortar joints can weaken and deteriorate. When joints fail, water can penetrate deeper into the masonry. Proper brownstone masonry repointing can restore deteriorated joints while helping protect surrounding materials.
+              Old mortar joints can weaken and deteriorate. When joints fail,
+              water can penetrate deeper into the masonry. Proper brownstone
+              masonry repointing can restore deteriorated joints while helping
+              protect surrounding materials.
             </p>
-            <h3 className="text-xl font-bold mt-4 mb-2">Damaged Brownstone Stoops</h3>
+            <h3 className="text-xl font-bold mt-4 mb-2">
+              Damaged Brownstone Stoops
+            </h3>
             <p>
-              Brownstone stoops experience constant exposure to weather and foot traffic. Cracks, erosion, loose sections, and surface deterioration can affect both appearance and safety.
+              Brownstone stoops experience constant exposure to weather and foot
+              traffic. Cracks, erosion, loose sections, and surface
+              deterioration can affect both appearance and safety.
             </p>
-            <h3 className="text-xl font-bold mt-4 mb-2">Lintel and Cornice Damage</h3>
+            <h3 className="text-xl font-bold mt-4 mb-2">
+              Lintel and Cornice Damage
+            </h3>
             <p>
-              Lintels and cornices are important architectural and structural components. Corrosion, cracking, water infiltration, and masonry deterioration can cause these elements to weaken and require professional repair.
+              Lintels and cornices are important architectural and structural
+              components. Corrosion, cracking, water infiltration, and masonry
+              deterioration can cause these elements to weaken and require
+              professional repair.
             </p>
           </>
         ),
@@ -3798,23 +4813,51 @@ export const BlogsData: Blog[] = [
         paragraph: (
           <>
             <p>
-              Professional brownstone repair begins with identifying the cause of the damage. Simply filling a crack or applying a surface coating may not solve the underlying problem.
+              Professional brownstone repair begins with identifying the cause
+              of the damage. Simply filling a crack or applying a surface
+              coating may not solve the underlying problem.
             </p>
-            <p className="mt-4">
-              A typical repair process may include:
-            </p>
+            <p className="mt-4">A typical repair process may include:</p>
             <ul className="list-disc list-inside mt-2 space-y-1">
-              <li><strong>Facade inspection:</strong> The contractor examines visible cracks, loose masonry, mortar joints, discoloration, water damage, and architectural details.</li>
-              <li><strong>Cause identification:</strong> The source of deterioration is evaluated, including moisture intrusion, weather exposure, movement, or incompatible previous repairs.</li>
-              <li><strong>Surface preparation:</strong> Loose and unsound material is carefully removed.</li>
-              <li><strong>Brownstone patching:</strong> Appropriate repair materials are used to restore localized areas where the original stone remains suitable for preservation.</li>
-              <li><strong>Stone replacement:</strong> Severely deteriorated sections may need to be carefully replaced.</li>
-              <li><strong>Masonry repointing:</strong> Failed mortar joints are repaired using materials appropriate for the historic masonry.</li>
-              <li><strong>Water management:</strong> Sources of moisture intrusion are addressed to reduce future deterioration.</li>
-              <li><strong>Finishing and detailing:</strong> Repaired areas are shaped and finished to complement the existing facade.</li>
+              <li>
+                <strong>Facade inspection:</strong> The contractor examines
+                visible cracks, loose masonry, mortar joints, discoloration,
+                water damage, and architectural details.
+              </li>
+              <li>
+                <strong>Cause identification:</strong> The source of
+                deterioration is evaluated, including moisture intrusion,
+                weather exposure, movement, or incompatible previous repairs.
+              </li>
+              <li>
+                <strong>Surface preparation:</strong> Loose and unsound material
+                is carefully removed.
+              </li>
+              <li>
+                <strong>Brownstone patching:</strong> Appropriate repair
+                materials are used to restore localized areas where the original
+                stone remains suitable for preservation.
+              </li>
+              <li>
+                <strong>Stone replacement:</strong> Severely deteriorated
+                sections may need to be carefully replaced.
+              </li>
+              <li>
+                <strong>Masonry repointing:</strong> Failed mortar joints are
+                repaired using materials appropriate for the historic masonry.
+              </li>
+              <li>
+                <strong>Water management:</strong> Sources of moisture intrusion
+                are addressed to reduce future deterioration.
+              </li>
+              <li>
+                <strong>Finishing and detailing:</strong> Repaired areas are
+                shaped and finished to complement the existing facade.
+              </li>
             </ul>
             <p className="mt-4">
-              The appropriate method depends on the age, condition, construction, and architectural details of each property.
+              The appropriate method depends on the age, condition,
+              construction, and architectural details of each property.
             </p>
           </>
         ),
@@ -3824,13 +4867,21 @@ export const BlogsData: Blog[] = [
         paragraph: (
           <>
             <p>
-              In many situations, yes. Historic brownstone restoration in Brooklyn often focuses on preserving original material rather than replacing the entire facade.
+              In many situations, yes. Historic brownstone restoration in
+              Brooklyn often focuses on preserving original material rather than
+              replacing the entire facade.
             </p>
             <p className="mt-4">
-              Localized deterioration may be suitable for patching and restoration. However, when brownstone has become severely deteriorated, unstable, or structurally compromised, stone replacement may be necessary.
+              Localized deterioration may be suitable for patching and
+              restoration. However, when brownstone has become severely
+              deteriorated, unstable, or structurally compromised, stone
+              replacement may be necessary.
             </p>
             <p className="mt-4">
-              An experienced contractor should evaluate the existing material before recommending extensive replacement. Preserving sound original brownstone can help maintain the authentic appearance and historic character of the property.
+              An experienced contractor should evaluate the existing material
+              before recommending extensive replacement. Preserving sound
+              original brownstone can help maintain the authentic appearance and
+              historic character of the property.
             </p>
           </>
         ),
@@ -3840,11 +4891,10 @@ export const BlogsData: Blog[] = [
         paragraph: (
           <>
             <p>
-              There is no fixed price for brownstone repair in Brooklyn NYC because every facade has different conditions.
+              There is no fixed price for brownstone repair in Brooklyn NYC
+              because every facade has different conditions.
             </p>
-            <p className="mt-4">
-              The overall cost can depend on:
-            </p>
+            <p className="mt-4">The overall cost can depend on:</p>
             <ul className="list-disc list-inside mt-2 space-y-1">
               <li>Size and height of the facade</li>
               <li>Extent of stone deterioration</li>
@@ -3858,8 +4908,13 @@ export const BlogsData: Blog[] = [
               <li>Permits and landmark-related requirements</li>
             </ul>
             <p className="mt-4">
-              A small localized repair can cost considerably less than a complete facade restoration. The most reliable way to determine the cost is to schedule a professional{" "}
-              <Link href="/brownstone-facade-restoration" className="text-primary font-medium hover:underline">
+              A small localized repair can cost considerably less than a
+              complete facade restoration. The most reliable way to determine
+              the cost is to schedule a professional{" "}
+              <Link
+                href="/brownstone-facade-restoration"
+                className="text-primary font-medium hover:underline"
+              >
                 brownstone facade inspection
               </Link>{" "}
               and receive a detailed scope of work.
@@ -3872,7 +4927,8 @@ export const BlogsData: Blog[] = [
         paragraph: (
           <>
             <p>
-              Homeowners should consider professional inspection when they notice:
+              Homeowners should consider professional inspection when they
+              notice:
             </p>
             <ul className="list-disc list-inside mt-2 space-y-1">
               <li>New or widening facade cracks</li>
@@ -3886,7 +4942,8 @@ export const BlogsData: Blog[] = [
               <li>Areas where previous repairs are failing</li>
             </ul>
             <p className="mt-4">
-              If masonry appears loose or unstable, it is especially important to have the condition evaluated promptly.
+              If masonry appears loose or unstable, it is especially important
+              to have the condition evaluated promptly.
             </p>
           </>
         ),
@@ -3896,10 +4953,17 @@ export const BlogsData: Blog[] = [
         paragraph: (
           <>
             <p>
-              Certain exterior repairs may require permits or approvals, particularly when a property is located within an NYC historic district or is an individually designated landmark. Requirements depend on the type and scope of work.
+              Certain exterior repairs may require permits or approvals,
+              particularly when a property is located within an NYC historic
+              district or is an individually designated landmark. Requirements
+              depend on the type and scope of work.
             </p>
             <p className="mt-4">
-              Before beginning significant exterior work, property owners should determine whether approval from the NYC Department of Buildings or Landmarks Preservation Commission is required. A professional contractor familiar with NYC facade work can help homeowners understand the applicable requirements.
+              Before beginning significant exterior work, property owners should
+              determine whether approval from the NYC Department of Buildings or
+              Landmarks Preservation Commission is required. A professional
+              contractor familiar with NYC facade work can help homeowners
+              understand the applicable requirements.
             </p>
           </>
         ),
@@ -3909,13 +4973,20 @@ export const BlogsData: Blog[] = [
         paragraph: (
           <>
             <p>
-              Regular maintenance can help extend the life of a brownstone facade. Homeowners should monitor cracks, inspect areas around windows and doors, maintain drainage systems, address leaks promptly, and avoid allowing small masonry problems to remain unresolved for years.
+              Regular maintenance can help extend the life of a brownstone
+              facade. Homeowners should monitor cracks, inspect areas around
+              windows and doors, maintain drainage systems, address leaks
+              promptly, and avoid allowing small masonry problems to remain
+              unresolved for years.
             </p>
             <p className="mt-4">
-              Water management is particularly important. Even a carefully restored facade can deteriorate again if the source of moisture intrusion is not corrected.
+              Water management is particularly important. Even a carefully
+              restored facade can deteriorate again if the source of moisture
+              intrusion is not corrected.
             </p>
             <p className="mt-4">
-              For older properties, periodic professional inspections can help identify problems that are difficult to see from street level.
+              For older properties, periodic professional inspections can help
+              identify problems that are difficult to see from street level.
             </p>
           </>
         ),
@@ -3925,13 +4996,21 @@ export const BlogsData: Blog[] = [
         paragraph: (
           <>
             <p>
-              Historic masonry requires specialized knowledge. Brownstone is not treated exactly like modern concrete or brick, and inappropriate materials or repair techniques can sometimes cause additional deterioration.
+              Historic masonry requires specialized knowledge. Brownstone is not
+              treated exactly like modern concrete or brick, and inappropriate
+              materials or repair techniques can sometimes cause additional
+              deterioration.
             </p>
             <p className="mt-4">
-              Professional brownstone repair contractors in Brooklyn understand the importance of compatible materials, careful surface preparation, masonry repointing, water management, and preservation of historic architectural details.
+              Professional brownstone repair contractors in Brooklyn understand
+              the importance of compatible materials, careful surface
+              preparation, masonry repointing, water management, and
+              preservation of historic architectural details.
             </p>
             <p className="mt-4">
-              A qualified contractor can also help determine whether a facade requires simple maintenance, localized repair, stabilization, or more extensive restoration.
+              A qualified contractor can also help determine whether a facade
+              requires simple maintenance, localized repair, stabilization, or
+              more extensive restoration.
             </p>
           </>
         ),
@@ -3942,39 +5021,77 @@ export const BlogsData: Blog[] = [
           <>
             <div className="space-y-6">
               <div>
-                <h4 className="font-semibold text-lg text-gray-900">How do I know if my brownstone facade needs repair?</h4>
+                <h4 className="font-semibold text-lg text-gray-900">
+                  How do I know if my brownstone facade needs repair?
+                </h4>
                 <p className="text-gray-700 mt-1">
-                  Look for cracks, crumbling stone, loose masonry, deteriorated mortar, water stains, discoloration, damaged stoops, or recurring moisture. Even if damage appears minor, an inspection can determine whether the problem is superficial or connected to deeper deterioration.
+                  Look for cracks, crumbling stone, loose masonry, deteriorated
+                  mortar, water stains, discoloration, damaged stoops, or
+                  recurring moisture. Even if damage appears minor, an
+                  inspection can determine whether the problem is superficial or
+                  connected to deeper deterioration.
                 </p>
               </div>
               <div>
-                <h4 className="font-semibold text-lg text-gray-900">How do Brooklyn homeowners fix crumbling brownstone?</h4>
+                <h4 className="font-semibold text-lg text-gray-900">
+                  How do Brooklyn homeowners fix crumbling brownstone?
+                </h4>
                 <p className="text-gray-700 mt-1">
-                  The repair depends on the condition of the stone. Professionals may remove loose material and use compatible patching materials for localized damage. Severely deteriorated sections may require stone replacement. The underlying source of moisture or deterioration should also be addressed.
+                  The repair depends on the condition of the stone.
+                  Professionals may remove loose material and use compatible
+                  patching materials for localized damage. Severely deteriorated
+                  sections may require stone replacement. The underlying source
+                  of moisture or deterioration should also be addressed.
                 </p>
               </div>
               <div>
-                <h4 className="font-semibold text-lg text-gray-900">How long does brownstone facade repair take?</h4>
+                <h4 className="font-semibold text-lg text-gray-900">
+                  How long does brownstone facade repair take?
+                </h4>
                 <p className="text-gray-700 mt-1">
-                  The timeline depends on the size and condition of the facade and the extent of repairs. Smaller projects may be completed relatively quickly, while extensive restoration involving scaffolding, stone replacement, architectural details, or approvals can take significantly longer.
+                  The timeline depends on the size and condition of the facade
+                  and the extent of repairs. Smaller projects may be completed
+                  relatively quickly, while extensive restoration involving
+                  scaffolding, stone replacement, architectural details, or
+                  approvals can take significantly longer.
                 </p>
               </div>
               <div>
-                <h4 className="font-semibold text-lg text-gray-900">What is the difference between brownstone repair and restoration?</h4>
+                <h4 className="font-semibold text-lg text-gray-900">
+                  What is the difference between brownstone repair and
+                  restoration?
+                </h4>
                 <p className="text-gray-700 mt-1">
-                  Repair generally focuses on correcting specific areas of damage, while restoration is a broader process intended to preserve and return historic architectural elements to an appropriate condition. A restoration project may include multiple repair techniques across the facade.
+                  Repair generally focuses on correcting specific areas of
+                  damage, while restoration is a broader process intended to
+                  preserve and return historic architectural elements to an
+                  appropriate condition. A restoration project may include
+                  multiple repair techniques across the facade.
                 </p>
               </div>
               <div>
-                <h4 className="font-semibold text-lg text-gray-900">What causes brownstone to deteriorate?</h4>
+                <h4 className="font-semibold text-lg text-gray-900">
+                  What causes brownstone to deteriorate?
+                </h4>
                 <p className="text-gray-700 mt-1">
-                  Common causes include prolonged moisture exposure, freeze-thaw cycles, weathering, failing mortar joints, poor drainage, facade leaks, and inappropriate previous repairs. Identifying the cause is essential because repairing visible damage alone may not prevent continued deterioration.
+                  Common causes include prolonged moisture exposure, freeze-thaw
+                  cycles, weathering, failing mortar joints, poor drainage,
+                  facade leaks, and inappropriate previous repairs. Identifying
+                  the cause is essential because repairing visible damage alone
+                  may not prevent continued deterioration.
                 </p>
               </div>
               <div>
-                <h4 className="font-semibold text-lg text-gray-900">What are the signs that a Brooklyn brownstone needs immediate attention?</h4>
+                <h4 className="font-semibold text-lg text-gray-900">
+                  What are the signs that a Brooklyn brownstone needs immediate
+                  attention?
+                </h4>
                 <p className="text-gray-700 mt-1">
-                  Loose or falling masonry, rapidly expanding cracks, significant crumbling, water entering the building, damaged lintels, or unstable stoop components deserve prompt professional evaluation. These conditions can worsen and may create safety concerns if left untreated.
+                  Loose or falling masonry, rapidly expanding cracks,
+                  significant crumbling, water entering the building, damaged
+                  lintels, or unstable stoop components deserve prompt
+                  professional evaluation. These conditions can worsen and may
+                  create safety concerns if left untreated.
                 </p>
               </div>
             </div>
@@ -3982,17 +5099,31 @@ export const BlogsData: Blog[] = [
         ),
       },
       {
-        title: "Brownstone Facade Repair in Brooklyn by Infinity Construction NYC",
+        title:
+          "Brownstone Facade Repair in Brooklyn by Infinity Construction NYC",
         paragraph: (
           <>
             <p>
-              Infinity Construction NYC provides professional masonry and exterior restoration services for brownstone properties throughout Brooklyn and the surrounding NYC area. Our team understands that historic facades require careful attention to existing materials, architectural details, moisture problems, and the specific condition of each property.
+              Infinity Construction NYC provides professional masonry and
+              exterior restoration services for brownstone properties throughout
+              Brooklyn and the surrounding NYC area. Our team understands that
+              historic facades require careful attention to existing materials,
+              architectural details, moisture problems, and the specific
+              condition of each property.
             </p>
             <p className="mt-4">
-              From brownstone facade repair in Brooklyn and brownstone patching to masonry repointing, stoop restoration, stone replacement, waterproofing, and other exterior masonry services, we focus on practical solutions designed to restore damaged areas while preserving the character of the property.
+              From brownstone facade repair in Brooklyn and brownstone patching
+              to masonry repointing, stoop restoration, stone replacement,
+              waterproofing, and other exterior masonry services, we focus on
+              practical solutions designed to restore damaged areas while
+              preserving the character of the property.
             </p>
             <p className="mt-4">
-              If you have noticed cracking, crumbling brownstone, water damage, or deteriorating masonry, don&apos;t wait until a small problem becomes a major restoration project. Contact Infinity Construction NYC to schedule a consultation and discuss the right repair solution for your brownstone facade.
+              If you have noticed cracking, crumbling brownstone, water damage,
+              or deteriorating masonry, don&apos;t wait until a small problem
+              becomes a major restoration project. Contact Infinity Construction
+              NYC to schedule a consultation and discuss the right repair
+              solution for your brownstone facade.
             </p>
           </>
         ),
@@ -4002,17 +5133,29 @@ export const BlogsData: Blog[] = [
         paragraph: (
           <>
             <p>
-              A Brooklyn brownstone facade can last for generations when it receives appropriate care and timely repairs. Cracks, spalling, water damage, deteriorated mortar, damaged stoops, and failing architectural details should be evaluated before deterioration spreads.
+              A Brooklyn brownstone facade can last for generations when it
+              receives appropriate care and timely repairs. Cracks, spalling,
+              water damage, deteriorated mortar, damaged stoops, and failing
+              architectural details should be evaluated before deterioration
+              spreads.
             </p>
             <p className="mt-4">
               The best approach to{" "}
-              <Link href="/brownstone-facade-restoration" className="text-primary font-medium hover:underline">
+              <Link
+                href="/brownstone-facade-restoration"
+                className="text-primary font-medium hover:underline"
+              >
                 brownstone restoration in Brooklyn
               </Link>{" "}
-              is to identify the cause of the problem, use appropriate repair techniques, manage moisture, and preserve original architectural materials whenever practical.
+              is to identify the cause of the problem, use appropriate repair
+              techniques, manage moisture, and preserve original architectural
+              materials whenever practical.
             </p>
             <p className="mt-4">
-              Whether your property needs a small brownstone patch, masonry repointing, stone replacement, or more extensive facade restoration, professional evaluation is the first step toward protecting your building for years to come.
+              Whether your property needs a small brownstone patch, masonry
+              repointing, stone replacement, or more extensive facade
+              restoration, professional evaluation is the first step toward
+              protecting your building for years to come.
             </p>
           </>
         ),
@@ -4570,8 +5713,7 @@ export const BlogsData: Blog[] = [
             </p>
             <p>
               When property owners need reliable{" "}
-              <strong>Stucco Repair Brooklyn NY</strong>
-              {" "} services, choosing a
+              <strong>Stucco Repair Brooklyn NY</strong> services, choosing a
               contractor familiar with New York City&apos;s unique building
               types is important. Infinity Construction NYC provides stucco
               repair, stucco installation, stucco restoration, EIFS repair,
@@ -4601,14 +5743,10 @@ export const BlogsData: Blog[] = [
             </p>
             <p>
               If you notice signs of damage, consulting a qualified professional
-              for{" "}
-              <strong>
-                Stucco Repair Brooklyn NY
-              </strong>
-              {" "}
-              can help determine the most effective solution. Early action,
-              proper repairs, and ongoing maintenance are the keys to preserving
-              the appearance and performance of your building&apos;s exterior.
+              for <strong>Stucco Repair Brooklyn NY</strong> can help determine
+              the most effective solution. Early action, proper repairs, and
+              ongoing maintenance are the keys to preserving the appearance and
+              performance of your building&apos;s exterior.
             </p>
           </>
         ),

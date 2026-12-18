@@ -13,6 +13,10 @@ export function BlogsOverview() {
 
   const plans = [
     {
+      name: "Brownstone Stoop Restoration Cost in Brooklyn",
+      path: "/blog/brownstone-stoop-restoration-cost-brooklyn",
+    },
+    {
       name: "How to Repair a Brownstone Facade: Common Problems, Restoration Methods and Expert Tips",
       path: "/blog/how-to-repair-brownstone-facade",
     },
@@ -30,17 +34,17 @@ export function BlogsOverview() {
     },
     {
       name: "How to Choose a Brownstone Restoration Contractor in NYC",
-      path: "/blog/how-to-choose-brownstone-restoration-contractor-nyc"
+      path: "/blog/how-to-choose-brownstone-restoration-contractor-nyc",
     },
     {
       name: "Brownstone Facade Repair in Brooklyn, NYC: Common Problems and Expert Solutions",
-      path: "/blog/brownstone-facade-repair-brooklyn-nyc"
+      path: "/blog/brownstone-facade-repair-brooklyn-nyc",
     },
     {
       name: "Stucco Repair Brooklyn NY (2026): Complete Guide to Costs, Common Problems & Expert Solutions",
       path: "/blog/stucco-repair-brooklyn-ny-guide",
     },
-     {
+    {
       name: "Complete Guide to Historical Landmark Restoration",
       path: "/blog/brownstone-facade-repair-waterproofing-manhattan-guide-2026",
     },

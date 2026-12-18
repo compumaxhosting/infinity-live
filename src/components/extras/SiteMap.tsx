@@ -217,6 +217,10 @@ const SiteMap = () => {
       name: "Blog - How to Repair a Brownstone Facade: Common Problems, Restoration Methods and Expert Tips",
       url: "/blog/how-to-repair-brownstone-facade",
     },
+    {
+      name: "Blog - How to Repair a Brownstone Facade: Common Problems, Restoration Methods and Expert Tips",
+      url: "/blog/brownstone-stoop-restoration-cost-brooklyn",
+    },
   ];
 
   return (
