@@ -15,7 +15,7 @@ const CarouselContent: React.FC<CarouselContentProps> = ({
       className="absolute inset-0 flex items-center justify-center z-20"
       style={{ fontFamily: "var(--font-forum)" }}
     >
-      <div className="text-white py-6 text-center flex flex-col justify-center items-center min-h-[400px]">
+      <div className="text-white py-6 text-center flex flex-col justify-center items-center min-h-full">
         {/* Dynamic Text */}
         <p
           className="reference-display-title hidden sm:block text-2xl md:text-4xl lg:text-5xl md:pb-2"

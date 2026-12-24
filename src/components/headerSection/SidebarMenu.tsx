@@ -37,10 +37,10 @@ function SidebarMenu() {
 
   return (
     <div>
-      <div className="xl:hidden absolute right-0 top-0 sm:right-4 md:h-full flex items-center">
+      <div className="xl:hidden absolute right-0 top-0 h-full sm:right-4 flex items-center">
         <button
           onClick={toggleSheet}
-          className="dark:text-gray-300 text-gray-200 bg-secondary p-4"
+          className="bg-white p-4 text-secondary"
         >
           <Menu className="w-8 h-8" />
           <span className="sr-only">Open menu</span>

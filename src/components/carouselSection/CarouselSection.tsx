@@ -66,7 +66,7 @@ const CarouselSection: React.FC = () => {
           {(slides as Slide[]).map((slide, index) => (
             <div
               key={slide.id}
-              className="relative flex-[0_0_100%] w-full h-[440px] sm:h-screen overflow-hidden"
+              className="relative flex-[0_0_100%] w-full h-[470px] sm:h-screen overflow-hidden"
               itemProp="itemListElement"
               itemScope
               itemType="https://schema.org/ListItem"
