@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     siteName: "Infinity Construction NYC",
     images: [
       {
-        url: "YOUR-IMAGE-URL-HERE",
+        url: "https://www.infinityconstructionnyc.com/historical-landmark/construction-queen.webp",
         alt: "Historical landmark restoration and facade repair in Manhattan NY",
       },
     ],
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
       "Historical Landmark Restoration Manhattan NY | Infinity Construction NYC",
     description:
       "Historical landmark restoration in Manhattan for brownstone, limestone, masonry, facades, stoops, waterproofing, and historic exterior restoration.",
-    images: ["YOUR-IMAGE-URL-HERE"],
+    images: "https://www.infinityconstructionnyc.com/historical-landmark/construction-queen.webp",
   },
 
   other: {
