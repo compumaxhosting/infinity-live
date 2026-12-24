@@ -5,12 +5,22 @@ import ServiceLinks from "@/components/ServiceLinks";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
+import { Merriweather } from "next/font/google";
+
+const merriweather = Merriweather({
+  subsets: ["latin"],
+  weight: ["300", "400", "700", "900"],
+  variable: "--font-merriweather",
+  display: "swap",
+});
 
 const page = () => {
   return (
     <div>
       <HeaderSpecial />
-      <div className="container mx-auto p-4 pt-28 2xl:pt-36 border-b px-6 md:px-12 lg:px-48">
+      <div
+        className={`${merriweather.className} brownstone-reference-page container mx-auto border-b p-4 px-6 pt-28 md:px-12 lg:px-48 2xl:pt-36`}
+      >
         <h1 className="text-center text-2xl md:text-5xl text-black mb-8">
           Top-Rated Brownstone Restoration Experts in NYC – Quality
           Craftsmanship You Can Trust
@@ -27,7 +37,7 @@ const page = () => {
 
             <Link
               href="/contact"
-              className="inline-block bg-primary hover:bg-primary/80 text-white font-bold py-3 px-8 rounded-lg transition duration-300"
+              className="inline-block bg-primary hover:bg-primary/95 text-white font-bold py-3 px-8 rounded-lg transition duration-300"
             >
               Request a Quote
             </Link>

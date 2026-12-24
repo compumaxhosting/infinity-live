@@ -8,7 +8,7 @@ const HiddenPageContent = () => {
   return (
     <>
       <section
-        className="flex justify-center items-center bg-white dark:bg-slate-950 p-6 pt-24 sm:pt-12 lg:pt-4 pb-6 sm:pb-20"
+        className="brownstone-reference-page flex justify-center items-center bg-white dark:bg-slate-950 p-6 pt-24 sm:pt-12 lg:pt-4 pb-6 sm:pb-20"
         itemScope
         itemType="https://schema.org/LocalBusiness"
       >
@@ -52,7 +52,7 @@ const HiddenPageContent = () => {
 
               <Link
                 href="/contact"
-                className="inline-block bg-primary hover:bg-primary/80 text-white font-bold py-3 px-8 rounded-lg transition duration-300"
+                className="inline-block bg-primary hover:bg-primary/95 text-white font-bold py-3 px-8 rounded-lg transition duration-300"
               >
                 Request a Quote
               </Link>

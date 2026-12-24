@@ -3,25 +3,36 @@ import PhoneCall from "@/components/PhoneCall";
 import Image from "next/image";
 import ConstructionRestorationNav from "../extras/ConstructionRestorationNav";
 import Link from "next/link";
+import { Merriweather } from "next/font/google";
+
+const merriweather = Merriweather({
+  subsets: ["latin"],
+  weight: ["300", "400", "700", "900"],
+  variable: "--font-merriweather",
+  display: "swap",
+});
 
 const sectionHeadingClass =
-  "mb-4 text-xl text-orange-600 dark:text-orange-400 sm:text-2xl";
+  "mb-4 text-[clamp(28px,2.2vw,30px)] font-normal leading-tight tracking-[0.2px] text-[#14233b] lg:text-[clamp(26px,1.8vw,29px)] dark:text-white";
 
 const subheadingClass =
-  "mb-3 text-lg text-slate-900 dark:text-white sm:text-xl";
+  "mb-3 text-[clamp(19px,2.2vw,27px)] font-normal leading-[1.4] text-[#14233b] lg:text-[clamp(19px,1.8vw,24px)] dark:text-white";
 
 const paragraphClass =
-  "mb-5 text-base leading-relaxed text-slate-700 dark:text-slate-300 sm:text-lg text-justify";
+  "mb-5 break-words text-[15px] font-normal leading-[1.85] tracking-[0.15px] text-slate-700 sm:text-base dark:text-slate-300";
 
 const ConstructionRestorationBrooklyn = () => {
   return (
-    <>
-      <main className="border-b p-4 dark:bg-slate-950">
-        <article className="container mx-auto max-w-5xl space-y-10 pb-14 pt-24 sm:pt-36">
+    <div className={merriweather.className}>
+      <main
+        className="mx-auto w-full max-w-[1440px] border-b border-gray-200 px-4 pb-12 text-slate-800 sm:px-6 sm:pb-14 md:px-8 lg:px-12 lg:pb-16 xl:px-16 dark:bg-slate-950"
+        style={{ fontOpticalSizing: "auto" }}
+      >
+        <article className="mx-auto max-w-full space-y-10 pb-14 pt-28 sm:pt-36">
           <header className="border-b border-slate-300 pb-8 dark:border-slate-700">
             <div className="relative mb-8 overflow-hidden rounded-2xl border border-slate-200 bg-accent px-6 py-10 shadow-md dark:border-slate-700 dark:bg-slate-900 sm:px-10 sm:py-12">
               <div className="relative z-10 mx-auto max-w-4xl text-center">
-                <h1 className="mt-2 mb-6 text-center text-3xl font-forum text-black dark:text-white md:text-4xl">
+                <h1 className="mt-2 mb-6 text-center text-[clamp(35px,5.4vw,76px)] font-normal leading-[1.12] text-[#14233b] dark:text-white lg:text-[clamp(34px,4.2vw,62px)]">
                   Construction & Restoration Services in Brooklyn, NY
                 </h1>
 
@@ -30,7 +41,7 @@ const ConstructionRestorationBrooklyn = () => {
                 </div>
 
                 <div className="mt-2 border-t border-orange-100 pt-7 dark:border-gray-700">
-                  <p className="mb-4 text-xl font-bold text-orange-600 dark:text-orange-500 sm:text-2xl">
+                  <p className="mb-4 text-[15px] font-bold leading-[1.85] tracking-[0.15px] text-orange-600 dark:text-orange-500 sm:text-base">
                     Call{" "}
                     <a
                       href="tel:3479395779"
@@ -43,7 +54,7 @@ const ConstructionRestorationBrooklyn = () => {
 
                   <Link
                     href="/contact"
-                    className="inline-block rounded-lg bg-primary px-8 py-3 font-bold text-white shadow-sm transition-all duration-300 hover:bg-primary/80 hover:shadow-md"
+                    className="inline-block rounded-lg bg-primary px-8 py-3 font-bold text-white shadow-sm transition-all duration-300 hover:bg-primary/95 hover:shadow-md"
                   >
                     Request a Quote
                   </Link>
@@ -202,7 +213,7 @@ const ConstructionRestorationBrooklyn = () => {
               Why Brooklyn Property Owners Choose Infinity Construction NYC
             </h2>
 
-            <ul className="mb-5 list-disc space-y-3 pl-6 text-base leading-relaxed text-slate-700 dark:text-slate-300 sm:text-lg">
+            <ul className="mb-5 list-disc space-y-3 pl-6 text-[15px] leading-[1.85] tracking-[0.15px] text-slate-700 dark:text-slate-300 sm:text-base">
               <li>Serving NYC since 2001</li>
               <li>Licensed and insured</li>
               <li>Brownstone, limestone and masonry restoration experience</li>
@@ -297,7 +308,7 @@ const ConstructionRestorationBrooklyn = () => {
 
       <Footer />
       <PhoneCall />
-    </>
+    </div>
   );
 };
 

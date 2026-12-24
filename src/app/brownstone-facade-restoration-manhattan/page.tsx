@@ -3,10 +3,10 @@ import BrownstoneFacadeRestorationManhattan from "@/components/service-areas/bro
 
 const BrownstoneFacadeRestorationManhattanPage = () => {
 	return (
-		<>
+		<div className="brownstone-reference-page">
 			<HeaderSpecial />
 			<BrownstoneFacadeRestorationManhattan />
-		</>
+		</div>
 	);
 };
 

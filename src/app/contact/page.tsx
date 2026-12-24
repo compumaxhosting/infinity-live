@@ -6,13 +6,21 @@ import Footer from "@/components/Footer";
 import HeaderSpecial from "@/components/headerSection/HeaderSpecial";
 import PhoneCall from "@/components/PhoneCall";
 import ServicesForm from "@/components/servicesSection/ServicesForm";
+import { Merriweather } from "next/font/google";
+
+const merriweather = Merriweather({
+  subsets: ["latin"],
+  weight: ["300", "400", "700", "900"],
+  variable: "--font-merriweather",
+  display: "swap",
+});
 
 const Page = () => {
   return (
-    <>
+    <div>
       <HeaderSpecial />
 
-      <main className="pt-32 sm:pt-24 2xl:pt-28">
+      <main className={`${merriweather.className} reference-page pt-28 sm:pt-36 lg:pt-40`}>
         <section className="bg-accent dark:bg-gray-900 py-12 border-b">
           <div className="text-center mb-8">
             <h1
@@ -72,7 +80,7 @@ const Page = () => {
 
       <Footer />
       <PhoneCall />
-    </>
+    </div>
   );
 };
 

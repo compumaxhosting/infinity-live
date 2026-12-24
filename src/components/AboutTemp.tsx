@@ -1,12 +1,20 @@
 "use client";
 import Link from "next/link";
 import React from "react";
+import { Merriweather } from "next/font/google";
+
+const merriweather = Merriweather({
+  subsets: ["latin"],
+  weight: ["300", "400", "700", "900"],
+  variable: "--font-merriweather",
+  display: "swap",
+});
 
 const AboutTemp = () => {
   return (
     <>
       <section
-        className="flex justify-center items-center bg-white dark:bg-slate-950 p-6 pt-24 sm:pt-12 lg:pt-4 pb-6 sm:pb-20"
+        className={`${merriweather.className} reference-typography flex justify-center items-center bg-white p-6 pt-24 pb-6 dark:bg-slate-950 sm:pt-12 sm:pb-20 lg:pt-4`}
         itemScope
         itemType="https://schema.org/LocalBusiness"
       >
@@ -71,7 +79,7 @@ const AboutTemp = () => {
           </p>
           <div className="flex justify-center sm:justify-start sm:px-20 mt-2">
             <button
-              className="bg-primary hover:bg-primary/80 text-white font-semibold py-3 px-6 rounded-lg transition duration-300"
+              className="bg-primary hover:bg-primary/95 text-white font-semibold py-3 px-6 rounded-lg transition duration-300"
               onClick={() => (window.location.href = "/contact")}
             >
               Contact Us

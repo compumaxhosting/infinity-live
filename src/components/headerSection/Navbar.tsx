@@ -2,26 +2,23 @@
 
 import { Phone } from "lucide-react";
 import Link from "next/link";
-import React, { useEffect, useState } from "react";
+import React, { useSyncExternalStore } from "react";
 import { specialityData } from "@/data/ourServicesData";
 import { ChevronDown } from "lucide-react";
 
+const subscribeToScroll = (onStoreChange: () => void) => {
+  window.addEventListener("scroll", onStoreChange);
+  return () => window.removeEventListener("scroll", onStoreChange);
+};
+const getScrollSnapshot = () => window.scrollY > 20;
+const getServerScrollSnapshot = () => false;
+
 const Navbar = () => {
-  const [scrolled, setScrolled] = useState(false);
-
-  // Update scrolled state based on scroll position
-  const updateScrolledState = () => {
-    setScrolled(window.scrollY > 20);
-  };
-
-  // Initialize and listen to scroll event
-  useEffect(() => {
-    updateScrolledState();
-    window.addEventListener("scroll", updateScrolledState);
-    return () => {
-      window.removeEventListener("scroll", updateScrolledState);
-    };
-  }, []);
+  const scrolled = useSyncExternalStore(
+    subscribeToScroll,
+    getScrollSnapshot,
+    getServerScrollSnapshot,
+  );
 
   return (
     <div className="hidden xl:flex gap-6 justify-center items-center">

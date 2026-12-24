@@ -8,7 +8,7 @@ import NavbarSpecial from "./NavbarSpecial";
 
 const HeaderSpecial: React.FC = () => {
   return (
-    <header className="fixed inset-x-0 z-30 w-full bg-white shadow-lg transition-colors duration-300 dark:border dark:border-gray-800 dark:bg-slate-950">
+    <header className="site-header fixed inset-x-0 z-30 w-full bg-white shadow-lg transition-colors duration-300 dark:border dark:border-gray-800 dark:bg-slate-950">
       {/* Mobile = column;  ≥ sm = row */}
       <div className="container mx-auto flex flex-col gap-2 px-4 py-2 sm:flex-row sm:items-center sm:justify-between">
         {/* ─── Logo + Brand ──────────────────────────────────────────────── */}

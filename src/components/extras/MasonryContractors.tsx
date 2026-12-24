@@ -26,7 +26,7 @@ export default function MasonryContractors() {
 
               <Link
                 href="/contact"
-                className="inline-block bg-primary hover:bg-primary/80 text-white font-bold py-3 px-8 rounded-lg shadow-sm hover:shadow-md transition-all duration-300"
+                className="inline-block bg-primary hover:bg-primary/95 text-white font-bold py-3 px-8 rounded-lg shadow-sm hover:shadow-md transition-all duration-300"
               >
                 Request a Quote
               </Link>

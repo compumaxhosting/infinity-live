@@ -6,6 +6,14 @@ import Link from "next/link";
 import PhoneCall from "@/components/PhoneCall";
 import { Phone, Mail, Globe } from "lucide-react";
 import ServiceLinks from "@/components/ServiceLinks";
+import { Merriweather } from "next/font/google";
+
+const merriweather = Merriweather({
+  subsets: ["latin"],
+  weight: ["300", "400", "700", "900"],
+  variable: "--font-merriweather",
+  display: "swap",
+});
 
 const contactPhone = "347 939 5779";
 const contactPhoneHref = "tel:+13479395779";
@@ -13,45 +21,57 @@ const contactPhoneHref = "tel:+13479395779";
 const BrickPointingWaterproofingPage = () => {
   return (
     <>
-      <div itemScope itemType="https://schema.org/Service">
+      <div
+        className={merriweather.className}
+        itemScope
+        itemType="https://schema.org/Service"
+      >
         <HeaderSpecial />
         <main
-          className="container mx-auto p-4 pt-28 sm:pt-48 2xl:pt-36 border-b text-slate-800 px-4 md:px-12 lg:px-48"
-          style={{ fontFamily: "var(--font-forum)" }}
+          className="mx-auto w-full max-w-[1440px] border-b border-gray-200 px-4 pb-12 pt-28 text-slate-800 sm:px-6 sm:pt-36 md:px-8 lg:px-12 lg:pt-40 xl:px-16 [&_h1]:mb-5 [&_h1]:break-words [&_h1]:text-[clamp(35px,5.4vw,76px)] [&_h1]:font-normal [&_h1]:leading-[1.12] [&_h1]:text-[#14233b] [&_h1]:lg:text-[clamp(34px,4.2vw,62px)] [&_h2]:mb-4 [&_h2]:text-[clamp(28px,2.2vw,30px)] [&_h2]:font-normal [&_h2]:leading-tight [&_h2]:tracking-[0.2px] [&_h2]:text-[#14233b] [&_h2]:lg:text-[clamp(26px,1.8vw,29px)] [&_h3]:mb-3 [&_h3]:text-[clamp(19px,2.2vw,27px)] [&_h3]:font-normal [&_h3]:leading-[1.4] [&_h3]:text-[#14233b] [&_h3]:lg:text-[clamp(19px,1.8vw,24px)] [&_p:not(.hero-subtitle):not(.contact-heading)]:text-[15px] [&_p:not(.hero-subtitle):not(.contact-heading)]:font-normal [&_p:not(.hero-subtitle):not(.contact-heading)]:leading-[1.85] [&_p:not(.hero-subtitle):not(.contact-heading)]:tracking-[0.15px] [&_p:not(.hero-subtitle):not(.contact-heading)]:sm:text-base [&_li]:text-[15px] [&_li]:leading-[1.85] [&_li]:tracking-[0.15px] [&_li]:sm:text-base [&_section]:mb-12 [&_section]:sm:mb-14 [&_section]:lg:mb-16 [&_table]:min-w-[560px] [&_table]:border-collapse [&_details]:rounded-xl [&_details]:border-gray-300 [&_summary]:text-[clamp(15px,1.3vw,18px)] [&_summary]:font-normal [&_summary]:leading-[1.7]"
+          style={{ fontOpticalSizing: "auto" }}
         >
-          <section className="mb-10">
-            <h1
-              className="text-3xl sm:text-4xl lg:text-5xl text-gray-900 dark:text-white mb-6"
-              itemProp="name"
-            >
-              Expert Brick Pointing and Waterproofing in NYC
-            </h1>
+          <section className="mb-10 sm:mb-12 lg:mb-14">
+            <div className="grid grid-cols-1 items-center gap-7 lg:grid-cols-[minmax(0,1.35fr)_minmax(300px,0.65fr)] lg:gap-10 xl:gap-14">
+              <div className="min-w-0">
+                <p className="mb-4 inline-block max-w-full border-b-2 border-[#e5a078] pb-2 text-[clamp(12px,1.4vw,18px)] font-normal uppercase leading-relaxed tracking-[0.12em] text-[#c97945] sm:mb-5">
+                  NYC Brick Pointing &amp; Waterproofing Specialists
+                </p>
+                <h1
+                  className="break-words text-[clamp(35px,5.4vw,76px)] font-normal leading-[1.12] text-[#14233b] lg:text-[clamp(34px,4.2vw,62px)]"
+                  itemProp="name"
+                >
+                  Expert Brick Pointing and Waterproofing in NYC
+                </h1>
 
-            <p className="text-xl sm:text-2xl mb-4 text-orange-600">
-              Restoring Structural Integrity and Curb Appeal Across the Five
-              Boroughs
-            </p>
-          </section>
+                <p className="hero-subtitle mb-4 break-words text-[clamp(24px,3.5vw,45px)] font-normal leading-[1.25] text-[#dc7942] lg:text-[clamp(24px,2.8vw,38px)]">
+                  Restoring Structural Integrity and Curb Appeal Across the Five
+                  Boroughs
+                </p>
+              </div>
 
-          <section
-            className="mb-10"
-            itemScope
-            itemType="https://schema.org/LocalBusiness"
-          >
-            <div className="max-w-3xl rounded-lg border border-gray-200 mx-auto p-6 text-center">
-              <p className="text-lg md:text-xl mb-4 text-orange-600">
-                Call{" "}
-                <a href={contactPhoneHref} className="underline">
-                  {contactPhone}
-                </a>{" "}
-                for immediate help with brick pointing and waterproofing in NYC.
-              </p>
-              <Link
-                href="/contact"
-                className="inline-block bg-primary hover:bg-primary/80 text-white font-semibold py-3 px-8 rounded-lg transition duration-300"
+              <section
+                className="min-w-0"
+                itemScope
+                itemType="https://schema.org/LocalBusiness"
               >
-                Request a Quote
-              </Link>
+                <div className="mx-auto max-w-3xl rounded-2xl border border-[#e2d4c5] bg-[#fff9ed] p-5 text-center shadow-sm sm:p-7 lg:p-6 xl:p-8">
+                  <p className="mb-4 text-orange-600">
+                    Call{" "}
+                    <a href={contactPhoneHref} className="underline">
+                      {contactPhone}
+                    </a>{" "}
+                    for immediate help with brick pointing and waterproofing in
+                    NYC.
+                  </p>
+                  <Link
+                    href="/contact"
+                    className="inline-block bg-primary hover:bg-primary/95 text-white font-semibold py-3 px-8 rounded-lg transition duration-300"
+                  >
+                    Request a Quote
+                  </Link>
+                </div>
+              </section>
             </div>
           </section>
 
@@ -114,9 +134,10 @@ const BrickPointingWaterproofingPage = () => {
               itemProp="hasOfferCatalog"
               itemScope
               itemType="https://schema.org/OfferCatalog"
-              className="space-y-6"
+              className="grid grid-cols-1 gap-4 sm:gap-5 md:grid-cols-2 lg:gap-6"
             >
               <div
+                className="min-w-0 rounded-xl border border-gray-200 bg-white p-4 sm:p-5 lg:p-6"
                 itemProp="itemListElement"
                 itemScope
                 itemType="https://schema.org/Offer"
@@ -133,6 +154,7 @@ const BrickPointingWaterproofingPage = () => {
               </div>
 
               <div
+                className="min-w-0 rounded-xl border border-gray-200 bg-white p-4 sm:p-5 lg:p-6"
                 itemProp="itemListElement"
                 itemScope
                 itemType="https://schema.org/Offer"
@@ -150,6 +172,7 @@ const BrickPointingWaterproofingPage = () => {
               </div>
 
               <div
+                className="min-w-0 rounded-xl border border-gray-200 bg-white p-4 sm:p-5 lg:p-6 md:col-span-2"
                 itemProp="itemListElement"
                 itemScope
                 itemType="https://schema.org/Offer"
@@ -319,9 +342,9 @@ const BrickPointingWaterproofingPage = () => {
             </p>
           </section>
 <ServiceLinks />
-          <section className="mt-12 mb-10 px-4">
-            <div className="max-w-2xl mx-auto text-center">
-              <p className="text-xl sm:text-2xl mb-4 text-orange-600">
+          <section className="mb-12 rounded-2xl border border-[#e2d4c5] bg-[#fff9ed] px-5 py-8 sm:px-8 sm:py-10">
+            <div className="mx-auto max-w-2xl text-center">
+              <p className="contact-heading mb-4 text-[clamp(23px,2.3vw,32px)] font-normal leading-[1.3] text-[#14233b] lg:text-[clamp(22px,1.9vw,28px)]">
                 Start Your Project with a Free Consultation
               </p>
 
@@ -360,7 +383,7 @@ const BrickPointingWaterproofingPage = () => {
 
               <Link
                 href="/contact"
-                className="inline-block bg-primary hover:bg-primary/80 text-white font-semibold py-3 px-8 rounded-lg transition duration-300 mb-4"
+                className="inline-block bg-primary hover:bg-primary/95 text-white font-semibold py-3 px-8 rounded-lg transition duration-300 mb-4"
               >
                 Request a Quote
               </Link>

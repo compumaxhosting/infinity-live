@@ -28,16 +28,10 @@ const HistoricalLandmarkNav = () => {
           {" "}
           <div className="flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-5">
             {" "}
-            <h2
-              id="brownstone-location-heading"
-              className="whitespace-nowrap text-center text-lg font-semibold tracking-wide text-gray-700 sm:text-left sm:text-xl"
-            >
-              {" "}
-              Areas We Serve{" "}
-            </h2>{" "}
+
             <nav
               aria-label="Brownstone facade restoration locations"
-              className="grid w-full grid-cols-2 items-center justify-center gap-2 sm:flex sm:w-auto sm:flex-wrap"
+              className="grid w-full grid-cols-2 items-center justify-center gap-2 sm:flex sm:w-auto sm:flex-wrap font-bold"
             >
               {" "}
               {locations.map((location, index) => {
@@ -47,14 +41,14 @@ const HistoricalLandmarkNav = () => {
                     key={location.href}
                     href={location.href}
                     aria-current={isActive ? "page" : undefined}
-                    className={`inline-flex min-h-10 w-full items-center justify-center rounded-lg border px-3 py-2 text-sm font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 sm:w-auto sm:px-4 ${
+                    className={`inline-flex min-h-10 w-full items-center justify-center rounded-lg border px-3 py-2 text-md font-bold transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 sm:w-auto sm:px-4 ${
                       index === locations.length - 1
                         ? "col-span-2 justify-self-center sm:col-span-1 sm:justify-self-auto"
                         : ""
                     } ${
                       isActive
                         ? "border-primary bg-primary text-white shadow-sm"
-                        : "border-gray-200 bg-gray-50 text-gray-700 hover:border-primary hover:bg-white hover:text-primary dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200 dark:hover:border-primary"
+                        : "border-gray-200 bg-gray-50 text-black hover:border-primary hover:bg-white hover:text-primary dark:border-black dark:bg-gray-800 dark:text-gray-200 dark:hover:border-primary"
                     }`}
                   >
                     {" "}

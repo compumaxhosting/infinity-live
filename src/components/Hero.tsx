@@ -8,11 +8,11 @@ const HeroSection = () => {
     <section className="flex justify-center items-center bg-white dark:bg-slate-950 p-6 pt-0 pb-6 sm:pb-20 dark:border-b">
       <div className="max-w-7xl w-full">
         {/* Top Heading */}
-        <p className="text-4xl sm:text-5xl md:text-6xl text-black dark:text-white font-forum text-center py-10 sm:py-12 md:py-14 md:pb-6">
+        <p className="reference-display-title text-4xl sm:text-5xl md:text-6xl text-black dark:text-white font-forum text-center py-10 sm:py-12 md:py-14 md:pb-6">
           Infinity Construction NYC
         </p>
 
-        <p className="text-xl md:text-2xl text-[#0a6dad] dark:text-[#4dd0e1] mb-6 text-center">
+        <p className="reference-display-subtitle text-xl md:text-2xl text-[#0a6dad] dark:text-[#4dd0e1] mb-6 text-center">
           Brownstone & Facade Restoration Specialists in New York City
         </p>
 

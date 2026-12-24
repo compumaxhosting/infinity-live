@@ -8,7 +8,7 @@ import React from "react";
 
 const page = () => {
   return (
-    <div>
+    <div className="brownstone-reference-page">
       <HeaderSpecial />
       <div className="bg-accent dark:bg-slate-950 border-b p-4">
         <div className="container mx-auto grid grid-cols-1 lg:grid-cols-1 gap-8 pt-44 sm:pt-44 2xl:pt-36 pb-14">
@@ -25,7 +25,7 @@ const page = () => {
 
               <Link
                 href="/contact"
-                className="inline-block bg-primary hover:bg-primary/80 text-white font-bold py-3 px-8 rounded-lg transition duration-300"
+                className="inline-block bg-primary hover:bg-primary/95 text-white font-bold py-3 px-8 rounded-lg transition duration-300"
               >
                 Request a Quote
               </Link>

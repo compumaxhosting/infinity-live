@@ -3,12 +3,20 @@ import HeaderSpecial from "@/components/headerSection/HeaderSpecial";
 import PhoneCall from "@/components/PhoneCall";
 import Project from "@/components/Project";
 import React from "react";
+import { Merriweather } from "next/font/google";
+
+const merriweather = Merriweather({
+  subsets: ["latin"],
+  weight: ["300", "400", "700", "900"],
+  variable: "--font-merriweather",
+  display: "swap",
+});
 
 const page = () => {
   return (
     <div>
       <HeaderSpecial />
-      <div className="pt-32 sm:pt-14 2xl:pt-24">
+      <div className={`${merriweather.className} reference-page pt-28 sm:pt-36 lg:pt-40`}>
         <Project />
       </div>
       <Footer />

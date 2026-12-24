@@ -2,6 +2,14 @@ import Footer from "@/components/Footer";
 import PhoneCall from "@/components/PhoneCall";
 import HistoricalLandmarkNav from "../extras/HistoricalLandmarkNav";
 import Image from "next/image";
+import { Merriweather } from "next/font/google";
+
+const merriweather = Merriweather({
+  subsets: ["latin"],
+  weight: ["300", "400", "700", "900"],
+  variable: "--font-merriweather",
+  display: "swap",
+});
 
 const sectionHeadingClass =
 	"mb-4 text-xl text-orange-600 dark:text-orange-400 sm:text-2xl";
@@ -13,7 +21,9 @@ const questionClass =
 const HistoricalLandmarkRestorationBronx = () => {
 	return (
     <>
-      <main className="border-b bg-accent p-4 dark:bg-slate-950">
+      <main
+        className={`${merriweather.className} brownstone-reference-page border-b bg-accent p-4 dark:bg-slate-950`}
+      >
         <article className="container mx-auto max-w-5xl space-y-10 pb-14 pt-32 sm:pt-44">
           <HistoricalLandmarkNav />
           <header className="border-b border-slate-300 pb-8 dark:border-slate-700">

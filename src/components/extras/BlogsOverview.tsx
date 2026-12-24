@@ -1,14 +1,22 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X } from "lucide-react";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
 
+const subscribeToHydration = () => () => {};
+const getHydratedSnapshot = () => true;
+const getServerHydrationSnapshot = () => false;
+
 export function BlogsOverview() {
   const [isOpen, setIsOpen] = useState(false);
-  const [isMounted, setIsMounted] = useState(false);
+  const isMounted = useSyncExternalStore(
+    subscribeToHydration,
+    getHydratedSnapshot,
+    getServerHydrationSnapshot,
+  );
   const pathname = usePathname();
 
   const plans = [
@@ -194,10 +202,6 @@ export function BlogsOverview() {
       path: "/blog/how-to-restore-brownstone-facade",
     },
   ];
-
-  useEffect(() => {
-    setIsMounted(true);
-  }, []);
 
   const buttonTopPosition = isMounted
     ? pathname === "/"

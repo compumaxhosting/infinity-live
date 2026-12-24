@@ -3,10 +3,10 @@ import HeaderSpecial from "@/components/headerSection/HeaderSpecial";
 
 const BrownstoneFacadeRestorationQueensPage = () => {
 	return (
-		<>
+		<div className="brownstone-reference-page">
 			<HeaderSpecial />
 			<BrownstoneFacadeRestorationQueens />
-		</>
+		</div>
 	);
 };
 

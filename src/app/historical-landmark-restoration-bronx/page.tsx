@@ -3,10 +3,10 @@ import HistoricalLandmarkRestorationBronx from "@/components/service-areas/histo
 
 const page = () => {
   return (
-    <>
+    <div className="brownstone-reference-page">
       <HeaderSpecial />
       <HistoricalLandmarkRestorationBronx />
-    </>
+    </div>
   );
 };
 

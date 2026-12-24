@@ -224,7 +224,7 @@ const SiteMap = () => {
   ];
 
   return (
-    <div className="max-w-[900px] mx-auto px-6 pt-32 md:pt-12 pb-16">
+    <div className="brownstone-reference-page max-w-[900px] mx-auto px-6 pt-32 md:pt-12 pb-16">
       <h1 className="text-3xl md:text-4xl font-semibold mb-6 text-black">
         Sitemap
       </h1>

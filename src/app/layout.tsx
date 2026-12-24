@@ -1,5 +1,5 @@
 import "./globals.css";
-import { Inter, Be_Vietnam_Pro } from "next/font/google";
+import { Inter, Be_Vietnam_Pro, Merriweather } from "next/font/google";
 import type { Metadata } from "next";
 import Script from "next/script";
 
@@ -13,6 +13,13 @@ const bevietnam = Be_Vietnam_Pro({
   subsets: ["latin"],
   weight: ["400", "500", "700"],
   variable: "--font-bevietnam",
+});
+
+const merriweather = Merriweather({
+  subsets: ["latin"],
+  weight: ["300", "400", "700", "900"],
+  variable: "--font-merriweather",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -122,7 +129,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${bevietnam.variable}`}
+      className={`${inter.variable} ${bevietnam.variable} ${merriweather.variable}`}
       suppressHydrationWarning
     >
       <head>

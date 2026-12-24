@@ -7,7 +7,7 @@ import HiddenPageContent from "@/components/HiddenPageContent";
 const Page = () => {
   return (
     <>
-      <div>
+      <div className="brownstone-reference-page">
         <HeaderSpecial />
         <div className="pt-5 sm:pt-14 2xl:pt-24" />
         <HiddenPageContent /> 

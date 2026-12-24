@@ -1,20 +1,21 @@
 "use client";
 
 import Link from "next/link";
-import React, { useEffect, useState } from "react";
+import React, { useSyncExternalStore } from "react";
+
+const subscribeToHydration = () => () => {};
+const getClipPathSnapshot = () =>
+  window.innerWidth >= 1280
+    ? "polygon(80px 0, 100% 0, 100% calc(100% - 80px), calc(100% - 80px) 100%, 0 100%, 0 80px)"
+    : "none";
+const getServerClipPathSnapshot = () => "none";
 
 const ServicesAbout: React.FC = () => {
-  const [clipPath, setClipPath] = useState<string>("none");
-
-  useEffect(() => {
-    if (typeof window !== "undefined") {
-      setClipPath(
-        window.innerWidth >= 1280
-          ? "polygon(80px 0, 100% 0, 100% calc(100% - 80px), calc(100% - 80px) 100%, 0 100%, 0 80px)"
-          : "none"
-      );
-    }
-  }, []); // Empty dependency array ensures this runs once when the component mounts
+  const clipPath = useSyncExternalStore(
+    subscribeToHydration,
+    getClipPathSnapshot,
+    getServerClipPathSnapshot,
+  );
   return (
     <div
       className="flex flex-col w-full h-full p-6 lg:p-14 lg:px-20 bg-secondary/80 text-white relative"

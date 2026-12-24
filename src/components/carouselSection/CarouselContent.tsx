@@ -18,7 +18,7 @@ const CarouselContent: React.FC<CarouselContentProps> = ({
       <div className="text-white py-6 text-center flex flex-col justify-center items-center min-h-[400px]">
         {/* Dynamic Text */}
         <p
-          className="hidden sm:block text-2xl md:text-4xl lg:text-5xl md:pb-2"
+          className="reference-display-title hidden sm:block text-2xl md:text-4xl lg:text-5xl md:pb-2"
           style={{ textShadow: "0px 0px 10px black" }}
         >
           {title}

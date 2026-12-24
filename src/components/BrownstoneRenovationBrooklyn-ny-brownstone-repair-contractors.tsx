@@ -1,10 +1,20 @@
 import Link from "next/link";
 import React from "react";
 import ServiceLinks from "./ServiceLinks";
+import { Merriweather } from "next/font/google";
+
+const merriweather = Merriweather({
+  subsets: ["latin"],
+  weight: ["300", "400", "700", "900"],
+  variable: "--font-merriweather",
+  display: "swap",
+});
 
 const BrownstoneRenovationBrooklynNyBrownstoneRepairContractors = () => {
   return (
-    <section className="flex justify-center items-center bg-white dark:bg-slate-950 p-6 pt-0 pb-6 sm:pb-20">
+    <section
+      className={`${merriweather.className} brownstone-reference-page flex justify-center items-center bg-white p-6 pt-0 pb-6 dark:bg-slate-950 sm:pb-20`}
+    >
       <div className="max-w-7xl w-full">
         {/* Main Heading */}
         <h1 className="text-3xl sm:text-4xl 2xl:text-6xl text-black dark:text-white font-forum text-left py-10 sm:py-12 md:py-14 md:pb-6  mx-auto sm:px-20 ">
@@ -22,18 +32,18 @@ const BrownstoneRenovationBrooklynNyBrownstoneRepairContractors = () => {
 
             <Link
               href="/contact"
-              className="inline-block bg-primary hover:bg-primary/80 text-white font-bold py-3 px-8 rounded-lg transition duration-300"
+              className="inline-block bg-primary hover:bg-primary/95 text-white font-bold py-3 px-8 rounded-lg transition duration-300"
             >
               Request a Quote
             </Link>
           </div>
         </section>
-        <p className="pt-6 text-xl md:text-2xl leading-7 text-slate-800 dark:text-slate-300 mx-auto sm:px-20 text-center md:text-justify">
+        <p className="reference-subheading pt-6 text-xl md:text-2xl leading-7 text-slate-800 dark:text-slate-300 mx-auto sm:px-20 text-center md:text-justify">
           <strong>Trusted Experts in Preserving Historic Buildings</strong>
         </p>
 
         {/* Description Section */}
-        <p className="pt-6 text-xl md:text-2xl leading-7 text-slate-800 dark:text-slate-300 mx-auto sm:px-20 text-center md:text-justify">
+        <p className="reference-subheading pt-6 text-xl md:text-2xl leading-7 text-slate-800 dark:text-slate-300 mx-auto sm:px-20 text-center md:text-justify">
           <strong>
             Why Choose Infinity Construction NYC for Brownstone Restoration in
             New York City?
@@ -57,7 +67,7 @@ const BrownstoneRenovationBrooklynNyBrownstoneRepairContractors = () => {
         </p>
 
         {/* Services Section Title */}
-        <p className="mt-10 text-2xl md:text-4xl font-semibold text-slate-800 dark:text-slate-300 leading-7 mx-auto sm:px-20 text-center md:text-justify">
+        <p className="reference-heading mt-10 text-2xl md:text-4xl font-semibold text-slate-800 dark:text-slate-300 leading-7 mx-auto sm:px-20 text-center md:text-justify">
           Our Specialized Brownstone & Historic Restoration Services
         </p>
 

@@ -1,35 +1,36 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useSyncExternalStore } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import SidebarMenu from "./SidebarMenu";
 import Navbar from "./Navbar";
 
+const subscribeToScroll = (onStoreChange: () => void) => {
+  window.addEventListener("scroll", onStoreChange);
+  return () => window.removeEventListener("scroll", onStoreChange);
+};
+const getScrollSnapshot = () => window.scrollY > 20;
+const getServerScrollSnapshot = () => false;
+
 const Header: React.FC = () => {
-  const [scrolled, setScrolled] = useState(false);
-
-  const updateScrolledState = () => {
-    setScrolled(window.scrollY > 20);
-  };
-
-  useEffect(() => {
-    updateScrolledState();
-    window.addEventListener("scroll", updateScrolledState);
-    return () => window.removeEventListener("scroll", updateScrolledState);
-  }, []);
+  const scrolled = useSyncExternalStore(
+    subscribeToScroll,
+    getScrollSnapshot,
+    getServerScrollSnapshot,
+  );
 
   return (
     <header
-      className={`fixed top-0 w-full transition-colors duration-300 z-30 ${
-        scrolled ? "bg-white dark:bg-slate-950 shadow-lg" : "bg-transparent"
+      className={`fixed top-0 z-30 w-full bg-white transition-shadow duration-300 ${
+        scrolled ? "shadow-lg" : "shadow-none"
       }`}
       itemScope
       itemType="https://schema.org/LocalBusiness"
     >
-      <div className="container mx-auto flex flex-wrap justify-between items-center">
+      <div className="container mx-auto flex flex-wrap items-center justify-between">
         {/* Left: Logo + Text */}
-        <div className="flex items-center gap-2 flex-shrink-0">
+        <div className="flex flex-shrink-0 items-center gap-2">
           <Link href="/" aria-label="Infinity Construction NYC Home">
             <Image
               src="/infinity_logo_new.webp"
@@ -37,25 +38,22 @@ const Header: React.FC = () => {
               width={120}
               height={40}
               priority
-              className="w-20 xs:w-24 sm:w-28 2xl:w-32 cursor-pointer"
+              className="w-20 cursor-pointer xs:w-24 sm:w-28 2xl:w-32"
             />
           </Link>
 
-          {/* Company name & slogan */}
-          <div className="flex flex-col justify-center truncate min-w-0">
+          {/* Company Name & Slogan */}
+          <div className="flex min-w-0 flex-col justify-center truncate">
             <p
-              className={`text-sm xs:text-base sm:text-xl font-semibold leading-tight truncate ${
-                scrolled ? "text-stone-950 dark:text-white" : "text-white"
-              }`}
+              className="truncate text-sm font-semibold leading-tight text-stone-950 xs:text-base sm:text-xl"
               style={{ fontFamily: "var(--font-forum)" }}
               itemProp="name"
             >
               Infinity Construction NYC
             </p>
+
             <p
-              className={`text-xs xs:text-sm sm:text-lg leading-tight truncate ${
-                scrolled ? "text-stone-900 dark:text-gray-300" : "text-white"
-              }`}
+              className="truncate text-xs leading-tight text-stone-700 xs:text-sm sm:text-lg"
               style={{ fontFamily: "var(--font-forum)" }}
               itemProp="slogan"
             >
@@ -64,8 +62,8 @@ const Header: React.FC = () => {
           </div>
         </div>
 
-        {/* Right: Desktop Navbar / Mobile Menu / Phone / Theme Toggle */}
-        <div className="flex items-center gap-2 xs:gap-3 mt-2 xs:mt-0">
+        {/* Right: Desktop Navbar / Mobile Menu */}
+        <div className="mt-2 flex items-center gap-2 xs:mt-0 xs:gap-3">
           {/* Desktop Navbar */}
           <nav className="hidden xl:block">
             <Navbar />
@@ -75,7 +73,6 @@ const Header: React.FC = () => {
           <div className="flex xl:hidden">
             <SidebarMenu aria-label="Mobile menu" />
           </div>
-
         </div>
       </div>
     </header>

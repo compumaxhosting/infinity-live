@@ -1,7 +1,6 @@
 import OurServices from "../components/servicesSection/OurServices";
 import CarouselSection from "../components/carouselSection/CarouselSection";
 import Footer from "../components/Footer";
-import HeaderTwo from "../components/headerSection/HeaderTwo";
 import HeroSection from "../components/Hero";
 import MapComponent from "../components/MapComponent";
 import ServicesSection from "@/components/ContactSection";
@@ -14,13 +13,22 @@ import FaqHomeSection from "@/components/FaqHomeSection";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import RestorationProcess from "@/components/RestorationProcess";
 import ServiceAreas from "@/components/ServiceAreas";
+import { Merriweather } from "next/font/google";
+import HeaderSpecial from "@/components/headerSection/HeaderSpecial";
+
+const merriweather = Merriweather({
+  subsets: ["latin"],
+  weight: ["300", "400", "700", "900"],
+  variable: "--font-merriweather",
+  display: "swap",
+});
 
 export default function Home() {
   return (
     <>
       {/* Page Sections */}
-      <HeaderTwo />
-      <main>
+      <HeaderSpecial />
+      <main className={`${merriweather.className} reference-typography`}>
         <CarouselSection />
         <HeroSection />
         <OurServices />

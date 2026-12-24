@@ -7,6 +7,14 @@ import Footer from "@/components/Footer";
 import { BlogsData } from "@/data/BlogsData";
 import { BlogsOverview } from "@/components/extras/BlogsOverview";
 import PhoneCall from "@/components/PhoneCall";
+import { Merriweather } from "next/font/google";
+
+const merriweather = Merriweather({
+  subsets: ["latin"],
+  weight: ["300", "400", "700", "900"],
+  variable: "--font-merriweather",
+  display: "swap",
+});
 
 interface PageProps {
   params: Promise<{ slug: string }>; // <-- params is Promise now
@@ -28,7 +36,7 @@ export default async function BlogPage({ params }: PageProps) {
     <>
       <BlogsOverview />
       <HeaderSpecial />
-      <div className="pt-36 sm:pt-24 2xl:pt-32 border-b">
+      <div className={`${merriweather.className} reference-page border-b border-gray-200 pt-28 sm:pt-36 lg:pt-40`}>
         <section className="bg-white text-black">
           <section className="py-2">
             <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 items-center gap-8">
@@ -43,7 +51,7 @@ export default async function BlogPage({ params }: PageProps) {
                 <h1 className="mt-4 text-2xl md:text-4xl">
                   {blog.title}
                 </h1>
-                <div className="mt-4 text-xl md:text-2xl text-justify text-slate-800">
+                <div className="reference-copy mt-4 text-justify text-slate-800">
                   {blog.description}
                 </div>
               </div>
@@ -75,7 +83,7 @@ export default async function BlogPage({ params }: PageProps) {
                   <h2 className="text-2xl md:text-3xl text-gray-900 mb-3">
                     {section.title}
                   </h2>
-                  <div className="text-lg leading-7 text-slate-800 text-justify">
+                  <div className="reference-copy text-slate-800 text-justify">
                     {section.paragraph}
                   </div>
                 </article>

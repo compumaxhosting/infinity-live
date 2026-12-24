@@ -1,7 +1,11 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore, useState } from "react";
 import { Download, RefreshCw, ShieldCheck } from "lucide-react";
+
+const subscribeToHydration = () => () => {};
+const getHydratedSnapshot = () => true;
+const getServerHydrationSnapshot = () => false;
 
 const services = [
   {
@@ -61,19 +65,20 @@ export default function ServiceDownloadForm() {
     captcha: "",
   });
 
-  const [captcha, setCaptcha] = useState("");
+  const [captcha, setCaptcha] = useState(() =>
+    Math.floor(1000 + Math.random() * 9000).toString(),
+  );
   const [loading, setLoading] = useState(false);
   const [responseMessage, setResponseMessage] = useState<string | null>(null);
   const [responseType, setResponseType] = useState<
     "success" | "error" | null
   >(null);
 
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    setMounted(true);
-    generateCaptcha();
-  }, []);
+  const mounted = useSyncExternalStore(
+    subscribeToHydration,
+    getHydratedSnapshot,
+    getServerHydrationSnapshot,
+  );
 
   const generateCaptcha = () => {
     const newCaptcha = Math.floor(

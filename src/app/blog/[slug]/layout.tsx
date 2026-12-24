@@ -9,6 +9,19 @@ type LayoutProps = {
 
 const BASE_URL = "https://www.infinityconstructionnyc.com";
 
+const normalizeMetadataText = (value: unknown): string => {
+  if (typeof value !== "string") return "";
+
+  return value
+    .replace(/<[^>]*>/g, " ")
+    .replace(/&(?:amp|nbsp|quot|apos|lt|gt);/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+};
+
+const limitMetadataText = (value: string, maxLength: number): string =>
+  value.length <= maxLength ? value : `${value.slice(0, maxLength - 1).trim()}...`;
+
 export async function generateMetadata({
   params,
 }: {
@@ -35,8 +48,9 @@ export async function generateMetadata({
   }
 
   const safeDescription =
-    blog.metadescription ||
-    (typeof blog.description === "string" ? blog.description : "");
+    normalizeMetadataText(blog.metadescription) ||
+    normalizeMetadataText(blog.description) ||
+    limitMetadataText(normalizeMetadataText(blog.title), 160);
 
   const imageUrl = blog.image.startsWith("http")
     ? blog.image
@@ -53,9 +67,12 @@ export async function generateMetadata({
     ? "https://www.infinityconstructionnyc.com/blog/brownstone-facade-repair-waterproofing-manhattan-guide-2026"
     : `${BASE_URL}/blog/${blog.slug}`;
 
-  const pageTitle = isTargetBlog
-    ? "Brownstone Facade Repair & Waterproofing Manhattan | 2026 Guide"
-    : blog.metatitle || blog.title;
+  const pageTitle = limitMetadataText(
+    isTargetBlog
+      ? "Brownstone Facade Repair & Waterproofing Manhattan | 2026 Guide"
+      : normalizeMetadataText(blog.metatitle) || normalizeMetadataText(blog.title),
+    60,
+  );
 
   const pageDescription = isTargetBlog
     ? "Learn expert brownstone facade repair and waterproofing in Manhattan. Discover restoration tips, costs, inspections, and maintenance for NYC properties."

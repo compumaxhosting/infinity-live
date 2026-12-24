@@ -7,6 +7,14 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { Merriweather } from "next/font/google";
+
+const merriweather = Merriweather({
+  subsets: ["latin"],
+  weight: ["300", "400", "700", "900"],
+  variable: "--font-merriweather",
+  display: "swap",
+});
 
 const faqs = [
   {
@@ -188,7 +196,7 @@ const page = () => {
     <div>
       <HeaderSpecial />
 
-      <div className="pt-28 sm:pt-28 xl:pt-32 pb-14 bg-gray-50 dark:bg-gray-900 p-4">
+      <div className={`${merriweather.className} reference-page mx-auto max-w-[1440px] border-b border-gray-200 px-4 pb-14 pt-28 sm:px-6 sm:pt-36 md:px-8 lg:px-12 lg:pt-40 xl:px-16 bg-gray-50 dark:bg-gray-900`}>
         <h1 className="mt-2 text-3xl md:text-4xl text-black dark:text-white font-forum text-center mb-4">
           Frequently Asked Questions
         </h1>
@@ -201,7 +209,7 @@ const page = () => {
                   {faq.question}
                 </AccordionTrigger>
 
-                <AccordionContent className="mt-2 text-sm lg:text-lg text-gray-600 dark:text-gray-300">
+                <AccordionContent className="reference-copy mt-2 text-sm lg:text-lg text-gray-600 dark:text-gray-300">
                   {faq.answer}
                 </AccordionContent>
               </AccordionItem>

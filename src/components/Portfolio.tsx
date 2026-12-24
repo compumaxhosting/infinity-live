@@ -1,11 +1,22 @@
 "use client";
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Image from "next/image";
 
 const Portfolio = () => {
   const [currentImageIndex, setCurrentImageIndex] = useState<number | null>(
     null,
   );
+
+  useEffect(() => {
+    if (currentImageIndex === null) return;
+
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [currentImageIndex]);
 
   const projects = [
     {
@@ -108,12 +119,10 @@ const Portfolio = () => {
 
   const handleOpenImage = (index: number) => {
     setCurrentImageIndex(index);
-    document.body.style.overflow = "hidden";
   };
 
   const closeImage = () => {
     setCurrentImageIndex(null);
-    document.body.style.overflow = "auto";
   };
 
   const goToPrev = (e: React.MouseEvent) => {

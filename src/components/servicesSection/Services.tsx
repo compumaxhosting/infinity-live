@@ -9,7 +9,7 @@ import Link from "next/link";
 const Services = () => {
   return (
     <section
-      className="bg-gray-100 dark:bg-slate-950 py-8 sm:py-16"
+      className="brownstone-reference-page bg-gray-100 dark:bg-slate-950 py-8 sm:py-16"
       style={{ fontFamily: "var(--font-forum)" }}
       aria-labelledby="our-services-heading"
       itemScope

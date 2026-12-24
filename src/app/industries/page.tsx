@@ -6,7 +6,7 @@ import React from "react";
 
 const page = () => {
   return (
-    <div>
+    <div className="brownstone-reference-page">
       <HeaderSpecial />
       <div className="pt-28 sm:pt-36 pb-14 bg-gray-50 dark:bg-gray-900">
         <AreasOfExpertise />

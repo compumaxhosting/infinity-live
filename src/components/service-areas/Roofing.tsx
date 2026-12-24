@@ -21,7 +21,7 @@ const listClass =
 const Roofing = () => {
   return (
     <>
-      <main className="border-b p-4 dark:bg-slate-950">
+      <main className="brownstone-reference-page border-b p-4 dark:bg-slate-950">
         <article className="container mx-auto max-w-5xl space-y-4 pb-6 pt-24 sm:pt-36">
           <header className="border-b border-slate-300 pb-4 dark:border-slate-700">
             <div className="relative mb-4 overflow-hidden rounded-2xl border border-slate-200 bg-accent px-6 py-6 shadow-md dark:border-slate-700 dark:bg-slate-900 sm:px-10 sm:py-8">
@@ -49,7 +49,7 @@ const Roofing = () => {
 
                   <Link
                     href="/contact"
-                    className="inline-block rounded-lg bg-primary px-8 py-3 font-bold text-white shadow-sm transition-all duration-300 hover:bg-primary/80 hover:shadow-md"
+                    className="inline-block rounded-lg bg-primary px-8 py-3 font-bold text-white shadow-sm transition-all duration-300 hover:bg-primary/95 hover:shadow-md"
                   >
                     Request a Quote
                   </Link>
@@ -602,7 +602,7 @@ const Roofing = () => {
 
               <Link
                 href="/contact"
-                className="inline-block bg-primary hover:bg-primary/80 text-white font-semibold py-3 px-8 rounded-lg transition duration-300 mb-4"
+                className="inline-block bg-primary hover:bg-primary/95 text-white font-semibold py-3 px-8 rounded-lg transition duration-300 mb-4"
               >
                 Request a Quote
               </Link>

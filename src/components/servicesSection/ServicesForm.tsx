@@ -2,8 +2,12 @@
 
 import { Phone } from "lucide-react";
 import Link from "next/link";
-import React, { useState, useEffect } from "react";
+import React, { useState, useSyncExternalStore } from "react";
 import { Oval } from "react-loader-spinner";
+
+const subscribeToHydration = () => () => {};
+const getHydratedSnapshot = () => true;
+const getServerHydrationSnapshot = () => false;
 
 const ServicesForm: React.FC = () => {
   const [formData, setFormData] = useState({
@@ -21,17 +25,18 @@ const ServicesForm: React.FC = () => {
 
   const [loading, setLoading] = useState(false);
   const [responseMessage, setResponseMessage] = useState<string | null>(null);
-  const [mounted, setMounted] = useState(false);
+  const mounted = useSyncExternalStore(
+    subscribeToHydration,
+    getHydratedSnapshot,
+    getServerHydrationSnapshot,
+  );
 
   // Captcha states
-  const [captcha, setCaptcha] = useState<string>("");
+  const [captcha, setCaptcha] = useState(() =>
+    Math.floor(1000 + Math.random() * 9000).toString(),
+  );
   const [userCaptcha, setUserCaptcha] = useState<string>("");
   const [captchaError, setCaptchaError] = useState<string>("");
-
-  useEffect(() => {
-    setMounted(true);
-    generateCaptcha();
-  }, []);
 
   const generateCaptcha = () => {
     const num = Math.floor(1000 + Math.random() * 9000).toString();

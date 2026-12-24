@@ -6,7 +6,7 @@ import React from "react";
 
 const page = () => {
   return (
-    <div>
+    <div className="brownstone-reference-page">
       <HeaderSpecial />
       <div className="pt-16 xl:pt-24">
         <BrownstoneRenovationBrooklynNyBrownstoneRepairContractors />{" "}

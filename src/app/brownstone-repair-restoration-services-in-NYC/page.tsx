@@ -4,12 +4,22 @@ import PhoneCall from "@/components/PhoneCall";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
+import { Merriweather } from "next/font/google";
+
+const merriweather = Merriweather({
+  subsets: ["latin"],
+  weight: ["300", "400", "700", "900"],
+  variable: "--font-merriweather",
+  display: "swap",
+});
 
 const page = () => {
   return (
     <div>
       <HeaderSpecial />
-      <main className="container mx-auto pt-24 pb-12 text-base sm:text-lg leading-relaxed px-12">
+      <main
+        className={`${merriweather.className} brownstone-reference-page container mx-auto pt-24 pb-12 text-base leading-relaxed px-12 sm:text-lg`}
+      >
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-center text-tertiary mb-4 py-5">
           Brownstone Repair & Restoration Services in NYC
         </h1>
@@ -25,7 +35,7 @@ const page = () => {
 
             <Link
               href="/contact"
-              className="inline-block bg-primary hover:bg-primary/80 text-white font-bold py-3 px-8 rounded-lg transition duration-300"
+              className="inline-block bg-primary hover:bg-primary/95 text-white font-bold py-3 px-8 rounded-lg transition duration-300"
             >
               Request a Quote
             </Link>

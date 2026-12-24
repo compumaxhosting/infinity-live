@@ -3,6 +3,14 @@ import PhoneCall from "@/components/PhoneCall";
 import Image from "next/image";
 import Link from "next/link";
 import ConstructionRestorationNav from "../extras/ConstructionRestorationNav";
+import { Merriweather } from "next/font/google";
+
+const merriweather = Merriweather({
+  subsets: ["latin"],
+  weight: ["300", "400", "700", "900"],
+  variable: "--font-merriweather",
+  display: "swap",
+});
 
 const sectionHeadingClass =
   "mb-4 text-xl text-orange-600 dark:text-orange-400 sm:text-2xl";
@@ -16,7 +24,9 @@ const paragraphClass =
 const ConstructionRestorationBronx = () => {
   return (
     <>
-      <main className="border-b p-4 dark:bg-slate-950">
+      <main
+        className={`${merriweather.className} brownstone-reference-page border-b p-4 dark:bg-slate-950`}
+      >
         <article className="container mx-auto max-w-5xl space-y-10 pb-14 pt-24 sm:pt-36">
           <header className="border-b border-slate-300 pb-8 dark:border-slate-700">
             <section className="mb-8">
@@ -45,7 +55,7 @@ const ConstructionRestorationBronx = () => {
 
                     <Link
                       href="/contact"
-                      className="inline-block rounded-lg bg-primary px-8 py-3 font-bold text-white shadow-sm transition-all duration-300 hover:bg-primary/80 hover:shadow-md"
+                      className="inline-block rounded-lg bg-primary px-8 py-3 font-bold text-white shadow-sm transition-all duration-300 hover:bg-primary/95 hover:shadow-md"
                     >
                       Request a Quote
                     </Link>

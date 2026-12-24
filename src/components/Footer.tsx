@@ -1,4 +1,4 @@
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Phone, Mail, MapPin, ChevronDown } from "lucide-react";
 import { specialityData } from "@/data/ourServicesData";
 import Link from "next/link";
 import Image from "next/image";
@@ -42,12 +42,13 @@ const Footer = () => {
         })}
       </script>
 
-      {/* Decorative elements */}
+      {/* Decorative Elements */}
       <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary via-secondary to-accent"></div>
+
       <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-primary via-secondary to-accent opacity-30"></div>
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-4">
-        {/* 4 COLUMN GRID */}
+        {/* FOOTER COLUMNS */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2 xl:gap-4">
           {/* COLUMN 1 - COMPANY INFO */}
           <div className="space-y-6">
@@ -80,7 +81,9 @@ const Footer = () => {
                 brownstone and limestone restoration, brick pointing,
                 waterproofing, roofing, stucco, and concrete work.
               </p>
+
               <br />
+
               <p
                 className="mt-4 bg-yellow-400 inline p-2 lg:p-4 rounded-xl text-slate-800 text-sm font-semibold"
                 itemProp="description"
@@ -92,53 +95,118 @@ const Footer = () => {
 
           {/* COLUMN 2 - QUICK LINKS */}
           <div className="space-y-6">
-            <h3 className="mt-4 text-gray-100 text-lg leading-7">
-              Quick Links
-            </h3>
+            {/* MOBILE DROPDOWN - QUICK LINKS */}
+            <details className="group sm:hidden">
+              <summary className="relative mt-4 flex cursor-pointer list-none items-center justify-between overflow-hidden rounded-none border border-amber-200/50 bg-gradient-to-r from-white/15 via-white/10 to-white/5 px-5 py-4 text-lg font-semibold leading-7 text-white shadow-[0_4px_18px_rgba(0,0,0,0.10)] transition-all duration-300 hover:border-amber-200/80 hover:bg-white/20 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-yellow-300 [&::-webkit-details-marker]:hidden before:absolute before:bottom-3 before:left-0 before:top-3 before:w-1 before:rounded-r-full before:bg-yellow-300">
+                <span>Quick Links</span>
 
-            <ul className="space-y-3">
-              {[
-                { name: "Home", path: "/" },
-                { name: "About Us", path: "/about" },
-                { name: "Services", path: "/services" },
-                { name: "Contact", path: "/contact" },
-              ].map((link) => (
-                <li key={link.name}>
-                  <Link
-                    href={link.path}
-                    className="text-gray-100 hover:text-gray-300 transition-colors flex items-center gap-2 group"
-                    aria-label={link.name}
-                  >
-                    <span className="w-2 h-2 bg-primary rounded-full opacity-0 group-hover:opacity-100 transition-opacity"></span>
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-yellow-300/20 text-yellow-200 ring-1 ring-yellow-200/40 transition-all duration-300 group-open:rotate-180 group-open:bg-yellow-300 group-open:text-[#70451f]">
+                  <ChevronDown size={18} strokeWidth={2.5} aria-hidden="true" />
+                </span>
+              </summary>
 
-                    {link.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+              <ul className="hidden space-y-3 group-open:block">
+                {[
+                  { name: "Home", path: "/" },
+                  { name: "About Us", path: "/about" },
+                  { name: "Services", path: "/services" },
+                  { name: "Contact", path: "/contact" },
+                ].map((link) => (
+                  <li key={link.name}>
+                    <Link
+                      href={link.path}
+                      className="text-gray-100 hover:text-gray-300 transition-colors flex items-center gap-2 group"
+                      aria-label={link.name}
+                    >
+                      <span className="w-2 h-2 bg-primary rounded-full opacity-0 group-hover:opacity-100 transition-opacity"></span>
+
+                      {link.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </details>
+
+            {/* TABLET & DESKTOP - ORIGINAL QUICK LINKS */}
+            <div className="hidden sm:block">
+              <h3 className="mt-4 text-gray-100 text-lg leading-7">
+                Quick Links
+              </h3>
+
+              <ul className="space-y-3">
+                {[
+                  { name: "Home", path: "/" },
+                  { name: "About Us", path: "/about" },
+                  { name: "Services", path: "/services" },
+                  { name: "Contact", path: "/contact" },
+                ].map((link) => (
+                  <li key={link.name}>
+                    <Link
+                      href={link.path}
+                      className="text-gray-100 hover:text-gray-300 transition-colors flex items-center gap-2 group"
+                      aria-label={link.name}
+                    >
+                      <span className="w-2 h-2 bg-primary rounded-full opacity-0 group-hover:opacity-100 transition-opacity"></span>
+
+                      {link.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
 
           {/* COLUMN 3 - SERVICES */}
           <div className="space-y-6">
-            <h3 className="mt-4 text-gray-100 text-lg leading-7">
-              Our Services
-            </h3>
+            {/* MOBILE DROPDOWN - SERVICES */}
+            <details className="group sm:hidden">
+              <summary className="relative mt-4 flex cursor-pointer list-none items-center justify-between overflow-hidden rounded-none border border-amber-200/50 bg-gradient-to-r from-white/15 via-white/10 to-white/5 px-5 py-4 text-lg font-semibold leading-7 text-white shadow-[0_4px_18px_rgba(0,0,0,0.10)] transition-all duration-300 hover:border-amber-200/80 hover:bg-white/20 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-yellow-300 [&::-webkit-details-marker]:hidden before:absolute before:bottom-3 before:left-0 before:top-3 before:w-1 before:rounded-r-full before:bg-yellow-300">
+                <span>Our Services</span>
 
-            <ul className="space-y-3">
-              {specialityData.map((service) => (
-                <li key={service.path || service.id}>
-                  <Link
-                    href={service.path}
-                    className="text-gray-100 hover:text-gray-300 transition-colors flex items-center gap-2 group"
-                    aria-label={service.heading}
-                  >
-                    <span className="w-2 h-2 bg-primary rounded-full opacity-0 group-hover:opacity-100 transition-opacity"></span>
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-yellow-300/20 text-yellow-200 ring-1 ring-yellow-200/40 transition-all duration-300 group-open:rotate-180 group-open:bg-yellow-300 group-open:text-[#70451f]">
+                  <ChevronDown size={18} strokeWidth={2.5} aria-hidden="true" />
+                </span>
+              </summary>
 
-                    {service.heading}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+              <ul className="hidden space-y-3 group-open:block">
+                {specialityData.map((service) => (
+                  <li key={service.path || service.id}>
+                    <Link
+                      href={service.path}
+                      className="text-gray-100 hover:text-gray-300 transition-colors flex items-center gap-2 group"
+                      aria-label={service.heading}
+                    >
+                      <span className="w-2 h-2 bg-primary rounded-full opacity-0 group-hover:opacity-100 transition-opacity"></span>
+
+                      {service.heading}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </details>
+
+            {/* TABLET & DESKTOP - ORIGINAL SERVICES */}
+            <div className="hidden sm:block">
+              <h3 className="mt-4 text-gray-100 text-lg leading-7">
+                Our Services
+              </h3>
+
+              <ul className="space-y-3">
+                {specialityData.map((service) => (
+                  <li key={service.path || service.id}>
+                    <Link
+                      href={service.path}
+                      className="text-gray-100 hover:text-gray-300 transition-colors flex items-center gap-2 group"
+                      aria-label={service.heading}
+                    >
+                      <span className="w-2 h-2 bg-primary rounded-full opacity-0 group-hover:opacity-100 transition-opacity"></span>
+
+                      {service.heading}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
 
           {/* COLUMN 4 - LOCATIONS */}
@@ -203,10 +271,10 @@ const Footer = () => {
               </Link>
             </div>
           </div>
+
+          {/* COLUMN 5 - CONTACT US */}
           <div className="space-y-6">
-            <h3 className="mt-4 text-gray-100 text-lg leading-7">
-              Contact Us
-            </h3>
+            <h3 className="mt-4 text-gray-100 text-lg leading-7">Contact Us</h3>
 
             <div className="space-y-6">
               {/* PHONE */}

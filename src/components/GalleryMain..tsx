@@ -15,7 +15,7 @@ const GalleryMain: React.FC = () => {
   });
 
   const [selectedIndex, setSelectedIndex] = useState(0);
-  const [totalSlides, setTotalSlides] = useState(0);
+  const totalSlides = emblaApi?.scrollSnapList().length ?? 0;
 
   const onSelect = useCallback(() => {
     if (!emblaApi) return;
@@ -41,9 +41,6 @@ const GalleryMain: React.FC = () => {
 
     emblaApi.on("select", onSelect);
     emblaApi.on("reInit", onSelect);
-
-    setTotalSlides(emblaApi.scrollSnapList().length);
-    onSelect();
 
     return () => {
       emblaApi.off("select", onSelect);

@@ -6,7 +6,7 @@ import SiteMap from "@/components/extras/SiteMap";
 const Page = () => {
   return (
     <>
-      <div>
+      <div className="brownstone-reference-page">
         <HeaderSpecial />
         <div className="pt-5 sm:pt-14 2xl:pt-24" />
         <SiteMap />

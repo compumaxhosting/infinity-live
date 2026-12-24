@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useCallback, useEffect, useState } from "react";
+import React, { useCallback, useEffect } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import Image from "next/image";
@@ -17,25 +17,34 @@ interface Slide {
 
 const CarouselSection: React.FC = () => {
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true });
-  const [canScrollPrev, setCanScrollPrev] = useState(false);
-  const [canScrollNext, setCanScrollNext] = useState(false);
-  const [selectedIndex, setSelectedIndex] = useState(0);
 
-  const onSelect = useCallback(() => {
-    if (!emblaApi) return;
-    setCanScrollPrev(emblaApi.canScrollPrev());
-    setCanScrollNext(emblaApi.canScrollNext());
-    setSelectedIndex(emblaApi.selectedScrollSnap());
-  }, [emblaApi]);
+  const subscribeToSelection = useCallback(
+    (onStoreChange: () => void) => {
+      if (!emblaApi) return () => {};
+      emblaApi.on("select", onStoreChange);
+      return () => emblaApi.off("select", onStoreChange);
+    },
+    [emblaApi],
+  );
+  const getSelectionSnapshot = useCallback(
+    () =>
+      emblaApi
+        ? `${emblaApi.selectedScrollSnap()}:${emblaApi.canScrollPrev()}:${emblaApi.canScrollNext()}`
+        : "0:false:false",
+    [emblaApi],
+  );
+  const [selectedIndexValue, canScrollPrevValue, canScrollNextValue] =
+    React.useSyncExternalStore(
+      subscribeToSelection,
+      getSelectionSnapshot,
+      () => "0:false:false",
+    ).split(":");
+  const selectedIndex = Number(selectedIndexValue);
+  const canScrollPrev = canScrollPrevValue === "true";
+  const canScrollNext = canScrollNextValue === "true";
 
   const scrollPrev = useCallback(() => emblaApi?.scrollPrev(), [emblaApi]);
   const scrollNext = useCallback(() => emblaApi?.scrollNext(), [emblaApi]);
-
-  useEffect(() => {
-    if (!emblaApi) return;
-    emblaApi.on("select", onSelect);
-    onSelect();
-  }, [emblaApi, onSelect]);
 
   useEffect(() => {
     if (!emblaApi) return;

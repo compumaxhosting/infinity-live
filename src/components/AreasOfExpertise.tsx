@@ -21,7 +21,7 @@ const expertiseData = [
 
 const AreasOfExpertise = () => {
   return (
-    <div>
+    <div className="brownstone-reference-page">
       <div className="bg-gray-50 dark:bg-gray-900">
         {/* Section Heading */}
         <h1 className="text-center text-3xl lg:text-5xl mb-12 text-gray-800 dark:text-white">
@@ -39,7 +39,7 @@ const AreasOfExpertise = () => {
 
             <Link
               href="/contact"
-              className="inline-block bg-primary hover:bg-primary/80 text-white font-bold py-3 px-8 rounded-lg transition duration-300"
+              className="inline-block bg-primary hover:bg-primary/95 text-white font-bold py-3 px-8 rounded-lg transition duration-300"
             >
               Request a Quote
             </Link>

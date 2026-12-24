@@ -12,6 +12,185 @@
   font-family: var(--font-forum), serif;
 }
 
+.reference-page,
+.brownstone-reference-page {
+  font-family: var(--font-merriweather), var(--font-forum), serif;
+}
+
+.reference-page *,
+.brownstone-reference-page * {
+  font-family: inherit !important;
+}
+
+.site-header,
+.site-header * {
+  font-family: var(--font-forum), serif !important;
+}
+
+.reference-page h1,
+.brownstone-reference-page h1 {
+  font-size: clamp(35px, 5.4vw, 76px) !important;
+  font-weight: 400 !important;
+  line-height: 1.12 !important;
+  color: #14233b !important;
+}
+
+.reference-page h2,
+.brownstone-reference-page h2,
+.brownstone-reference-page .reference-heading {
+  font-size: clamp(28px, 2.2vw, 30px) !important;
+  font-weight: 400 !important;
+  line-height: 1.25 !important;
+  letter-spacing: 0.2px !important;
+  color: #14233b !important;
+}
+
+.reference-page h3,
+.brownstone-reference-page h3,
+.brownstone-reference-page h4,
+.brownstone-reference-page .reference-subheading {
+  font-size: clamp(19px, 2.2vw, 27px) !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+  color: #14233b !important;
+}
+
+.reference-page p,
+.reference-page .reference-copy,
+.reference-page [data-radix-accordion-content],
+.brownstone-reference-page p,
+.brownstone-reference-page li,
+.brownstone-reference-page .reference-copy {
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.85 !important;
+  letter-spacing: 0.15px !important;
+}
+
+.reference-page button[data-state] {
+  font-size: clamp(15px, 1.3vw, 18px) !important;
+  font-weight: 400 !important;
+  line-height: 1.7 !important;
+}
+
+.brownstone-reference-page button,
+.brownstone-reference-page a[class*="bg-"],
+.brownstone-reference-page a[class*="rounded"] {
+  font-family: var(--font-forum), serif !important;
+}
+
+.dark .reference-page h1,
+.dark .brownstone-reference-page h1,
+.dark .reference-page h2,
+.dark .brownstone-reference-page h2,
+.dark .reference-page h3,
+.dark .brownstone-reference-page h3,
+.dark .brownstone-reference-page h4,
+.dark .brownstone-reference-page .reference-heading,
+.dark .brownstone-reference-page .reference-subheading {
+  color: #fff !important;
+}
+
+@media (min-width: 640px) {
+  .reference-page p,
+  .reference-page .reference-copy,
+  .reference-page [data-radix-accordion-content],
+  .brownstone-reference-page p,
+  .brownstone-reference-page li,
+  .brownstone-reference-page .reference-copy,
+  .brownstone-reference-page .reference-heading,
+  .brownstone-reference-page .reference-subheading {
+    font-size: 16px !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .reference-page h1,
+  .brownstone-reference-page h1 {
+    font-size: clamp(34px, 4.2vw, 62px) !important;
+  }
+
+  .reference-page h2,
+  .brownstone-reference-page h2,
+  .brownstone-reference-page .reference-heading {
+    font-size: clamp(26px, 1.8vw, 29px) !important;
+  }
+
+  .reference-page h3,
+  .brownstone-reference-page h3,
+  .brownstone-reference-page h4,
+  .brownstone-reference-page .reference-subheading {
+    font-size: clamp(19px, 1.8vw, 24px) !important;
+  }
+}
+
+.reference-typography * {
+  font-family: inherit !important;
+}
+
+.reference-typography h1,
+.reference-typography .reference-display-title {
+  font-size: clamp(35px, 5.4vw, 76px) !important;
+  font-weight: 400 !important;
+  line-height: 1.12 !important;
+}
+
+.reference-typography h2,
+.reference-typography .reference-display-subtitle {
+  font-size: clamp(28px, 2.2vw, 30px) !important;
+  font-weight: 400 !important;
+  line-height: 1.25 !important;
+  letter-spacing: 0.2px !important;
+}
+
+.reference-typography h3,
+.reference-typography h4 {
+  font-size: clamp(19px, 2.2vw, 27px) !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+}
+
+.reference-typography p,
+.reference-typography li {
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.85 !important;
+  letter-spacing: 0.15px !important;
+}
+
+.reference-typography button,
+.reference-typography input,
+.reference-typography select,
+.reference-typography textarea,
+.reference-typography a[class*="bg-"],
+.reference-typography a[class*="rounded"] {
+  font-family: var(--font-forum), serif !important;
+}
+
+@media (min-width: 640px) {
+  .reference-typography p,
+  .reference-typography li {
+    font-size: 16px !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .reference-typography h1,
+  .reference-typography .reference-display-title {
+    font-size: clamp(34px, 4.2vw, 62px) !important;
+  }
+
+  .reference-typography h2,
+  .reference-typography .reference-display-subtitle {
+    font-size: clamp(26px, 1.8vw, 29px) !important;
+  }
+
+  .reference-typography h3,
+  .reference-typography h4 {
+    font-size: clamp(19px, 1.8vw, 24px) !important;
+  }
+}
+
 /* Apply globally */
 body {
   font-family: var(--font-forum), serif;
