@@ -2,7 +2,7 @@ import OurServices from "../components/servicesSection/OurServices";
 import CarouselSection from "../components/carouselSection/CarouselSection";
 import Footer from "../components/Footer";
 import HeroSection from "../components/Hero";
-import MapComponent from "../components/MapComponent";
+import DynamicMap from "@/components/DynamicMap";
 import ServicesSection from "@/components/ContactSection";
 import SocialLinks from "@/components/SocialLinks";
 import OurTestimonial from "@/components/OurTestimonial";
@@ -41,7 +41,7 @@ export default function Home() {
         <ServicesSection />
         <SocialLinks />
         <ContactScroll />
-        <MapComponent />
+        <DynamicMap />
       </main>
       <Footer />
       <PhoneCall />
