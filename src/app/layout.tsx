@@ -2,6 +2,7 @@ import "./globals.css";
 import { Inter, Be_Vietnam_Pro, Merriweather } from "next/font/google";
 import type { Metadata } from "next";
 import Script from "next/script";
+import WebVitals from "@/components/WebVitals";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -145,6 +146,7 @@ export default function RootLayout({
       </head>
 
       <body suppressHydrationWarning>
+        <WebVitals />
         {children}
 
         {/* Google Analytics */}
