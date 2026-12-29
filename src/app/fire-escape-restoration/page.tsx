@@ -1,11 +1,11 @@
 import Footer from "@/components/Footer";
 import HeaderSpecial from "@/components/headerSection/HeaderSpecial";
-import Image from "next/image";
 import React from "react";
 import Link from "next/link";
 import PhoneCall from "@/components/PhoneCall";
 import { Phone, Mail, Globe } from "lucide-react";
 import ServiceLinks from "@/components/ServiceLinks";
+import ServiceImageGallery from "@/components/ServiceImageGallery";
 import { Merriweather } from "next/font/google";
 
 const merriweather = Merriweather({
@@ -120,17 +120,17 @@ const FireEscapeRestorationPage = () => {
 
         <section className={sectionStyle}>
           <div className="grid grid-cols-1 items-start gap-7 lg:grid-cols-2 lg:gap-10">
-            <div className="relative overflow-hidden rounded-lg bg-gray-100 shadow-md">
-              <Image
-                src="/fire-escape/fire-escape-img-1.webp"
-                width={1400}
-                height={900}
-                alt="Certified fire escape restoration and metal repair service in NYC"
-                className="h-64 w-full object-cover transition duration-500 sm:h-72 lg:h-80"
-                itemProp="image"
-                priority
-              />
-            </div>
+            <ServiceImageGallery
+              showHeading={false}
+              fullWidth
+              className="mb-0"
+              images={[
+                {
+                  src: "/fire-escape/fire-escape-img-1.webp",
+                  alt: "Certified fire escape restoration and metal repair service in NYC",
+                },
+              ]}
+            />
 
             <div>
               <h2 className={`${headingStyle} mb-4`}>

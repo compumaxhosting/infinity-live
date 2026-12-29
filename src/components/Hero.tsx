@@ -12,16 +12,16 @@ const HeroSection = () => {
           Infinity Construction NYC
         </p>
 
-        <p className="reference-display-subtitle text-xl md:text-2xl text-[#0a6dad] dark:text-[#4dd0e1] mb-6 text-center">
+        <p className="reference-display-subtitle home-hero-subtitle text-xl md:text-2xl text-[#0a6dad] dark:text-[#4dd0e1] mb-6 text-center">
           Brownstone & Facade Restoration Specialists in New York City
         </p>
 
-        <h2 className="text-lg text-primary dark:text-[#90caf9] sm:mb-2 text-center">
+        <h2 className="home-hero-license text-lg text-primary dark:text-[#90caf9] sm:mb-2 text-center">
           Licensed & Insured.
         </h2>
 
         {/* SEO Heading */}
-        <h1 className="mt-2 text-3xl md:text-4xl text-black dark:text-white font-forum mb-6 text-center">
+        <h1 className="home-hero-seo mt-2 text-3xl md:text-4xl text-black dark:text-white font-forum mb-6 text-center">
           Infinity Construction NYC: Brownstone Restoration & Renovation Experts
         </h1>
 

@@ -1,11 +1,11 @@
 import Footer from "@/components/Footer";
 import HeaderSpecial from "@/components/headerSection/HeaderSpecial";
-import Image from "next/image";
 import React from "react";
 import PhoneCall from "@/components/PhoneCall";
 import Link from "next/link";
 import { Phone, Mail, Globe } from "lucide-react";
 import ServiceLinks from "@/components/ServiceLinks";
+import ServiceImageGallery from "@/components/ServiceImageGallery";
 import { Merriweather } from "next/font/google";
 
 const merriweather = Merriweather({
@@ -67,13 +67,26 @@ const Page = () => {
             </div>
 
             <div className="flex flex-col lg:flex-row items-start gap-10 mb-8">
-              <Image
-                src="/paving/paving-img-2.webp"
-                width={1400}
-                height={900}
-                alt="Expert paving crew installing decorative concrete and brick in Brooklyn, NYC"
-                className="w-full lg:w-1/2 rounded-lg h-[320px] md:h-[360px] object-cover"
-                itemProp="image"
+              <ServiceImageGallery
+                showHeading={false}
+                fullWidth
+                maxVisibleSlides={1}
+                imageItemProp="image"
+                className="!mb-0 w-full lg:w-1/2"
+                images={[
+                  {
+                    src: "/paving/paving-img-1.webp",
+                    alt: "Concrete driveway paving at an NYC property",
+                  },
+                  {
+                    src: "/paving/paving-img-2.webp",
+                    alt: "Decorative stone paving beside a Brooklyn brownstone",
+                  },
+                  {
+                    src: "/paving/paving-img-3.webp",
+                    alt: "Stone paver walkway installation at an NYC property",
+                  },
+                ]}
               />
 
               <p

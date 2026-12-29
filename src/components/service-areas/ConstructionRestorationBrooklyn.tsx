@@ -1,7 +1,7 @@
 import Footer from "@/components/Footer";
 import PhoneCall from "@/components/PhoneCall";
-import Image from "next/image";
 import ConstructionRestorationNav from "../extras/ConstructionRestorationNav";
+import ServiceImageGallery from "@/components/ServiceImageGallery";
 import Link from "next/link";
 import { Merriweather } from "next/font/google";
 
@@ -68,13 +68,18 @@ const ConstructionRestorationBrooklyn = () => {
             <div className="flex flex-col gap-8 sm:m-10 lg:flex-row lg:items-center">
               <div className="w-full lg:w-1/2">
                 <div className="relative overflow-hidden rounded-2xl border border-slate-200 shadow-xl dark:border-slate-700">
-                  <Image
-                    src="/historical-landmark/construction-brooklyn.webp"
-                    alt="Construction & Restoration Services in Brooklyn, NY"
-                    width={1600}
-                    height={900}
-                    priority
-                    className="h-auto w-full object-contain"
+                  <ServiceImageGallery
+                    showHeading={false}
+                    fullWidth
+                    maxVisibleSlides={1}
+                    preload
+                    className="mb-0"
+                    images={[
+                      {
+                        src: "/historical-landmark/construction-brooklyn.webp",
+                        alt: "Construction & Restoration Services in Brooklyn, NY",
+                      },
+                    ]}
                   />
                 </div>
               </div>

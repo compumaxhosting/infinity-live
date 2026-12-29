@@ -191,6 +191,18 @@
   }
 }
 
+.reference-typography .home-hero-subtitle {
+  font-size: clamp(19px, 1.8vw, 24px) !important;
+}
+
+.reference-typography .home-hero-license {
+  font-size: 17px !important;
+}
+
+.reference-typography .home-hero-seo {
+  font-size: clamp(24px, 3vw, 38px) !important;
+}
+
 /* Apply globally */
 body {
   font-family: var(--font-forum), serif;
@@ -299,7 +311,7 @@ body {
       .text-left,
       .text-right,
       .text-justify
-    ):not(.site-header *):not(nav *) {
+  ):not(.site-header *):not(.site-footer *):not(nav *) {
     text-align: center;
   }
 }

@@ -1,11 +1,11 @@
 import Footer from "@/components/Footer";
 import HeaderSpecial from "@/components/headerSection/HeaderSpecial";
-import Image from "next/image";
 import React from "react";
 import Link from "next/link";
 import PhoneCall from "@/components/PhoneCall";
 import { Phone, Mail, Globe } from "lucide-react";
 import ServiceLinks from "@/components/ServiceLinks";
+import ServiceImageGallery from "@/components/ServiceImageGallery";
 import { Merriweather } from "next/font/google";
 
 const merriweather = Merriweather({
@@ -65,19 +65,22 @@ const RoofRestorationPage = () => {
               </Link>
             </div>
 
-            <div className="flex flex-col lg:flex-row items-start gap-10 mb-8">
-              <Image
-                src="/roofing/roofing-img-2.webp"
-                width={1400}
-                height={900}
-                alt="Professional roof restoration and weatherproofing service in NYC"
-                className="w-full lg:w-1/2 rounded-lg h-[320px] md:h-[360px] object-cover"
-                itemProp="image"
-              />
-              <p
-                className="w-full lg:w-1/2 text-justify mb-6"
-                itemProp="description"
-              >
+            <ServiceImageGallery
+              title="Roof Restoration & Weatherproofing"
+              description="See how our weatherproofing work helps protect NYC properties."
+              showControls
+              images={[
+                {
+                  src: "/roofing/roofing-img-2.webp",
+                  alt: "Professional roof restoration and weatherproofing service in NYC",
+                },
+                {
+                  src: "/waterproofing/waterproofing.jpeg",
+                  alt: "Roof restoration and waterproofing project in New York City",
+                },
+              ]}
+            >
+              <p className="text-justify mb-6" itemProp="description">
                 Roof restoration and weatherproofing in NYC by{" "}
                 <Link href="/" className="text-orange-500">
                   Infinity Construction NYC
@@ -88,7 +91,7 @@ const RoofRestorationPage = () => {
                 durable, weather-resistant shield against New York&apos;s
                 intense seasonal elements.
               </p>
-            </div>
+            </ServiceImageGallery>
 
             <h2 className="text-xl sm:text-2xl mb-4 text-orange-600">
               Protect Your Property with Professional Roof Restoration

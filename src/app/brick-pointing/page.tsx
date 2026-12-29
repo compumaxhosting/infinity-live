@@ -6,6 +6,7 @@ import Link from "next/link";
 import PhoneCall from "@/components/PhoneCall";
 import { Phone, Mail, Globe } from "lucide-react";
 import ServiceLinks from "@/components/ServiceLinks";
+import ServiceImageGallery from "@/components/ServiceImageGallery";
 import { Merriweather } from "next/font/google";
 
 const merriweather = Merriweather({
@@ -74,36 +75,28 @@ const BrickPointingWaterproofingPage = () => {
               </section>
             </div>
           </section>
+          <ServiceImageGallery
+            title="Expert Brick Pointing & Waterproofing"
+            description="Brick pointing and waterproofing in NYC by Infinity Construction NYC involves removing decayed mortar and applying breathable sealants. Ideal for owners of aging masonry, this service prevents water infiltration and structural spalling, significantly extending the life of your building while maintaining its historical aesthetic."
+            showControls
+            images={[
+              {
+                src: "/brick-pointing/brick-pointing.jpeg",
+                alt: "Brick pointing and masonry restoration in New York City",
+              },
+              {
+                src: "/brick-pointing/brick-img-1.webp",
+                alt: "Masons repointing brick joints on an NYC brownstone facade",
+              },
+            ]}
+          />
 
           <section
             className="mb-10"
             itemScope
             itemType="https://schema.org/LocalBusiness"
           >
-            <div className="flex flex-col lg:flex-row items-start gap-10 mb-8">
-              <Image
-                width={1400}
-                height={900}
-                src="/brick-pointing/brick-img-1.webp"
-                alt="Expert masons laying and repointing brick joints on an NYC brownstone facade"
-                className="w-full lg:w-1/2 rounded-lg h-[320px] md:h-[360px] object-cover"
-                itemProp="image"
-              />
-              <p
-                className="w-full lg:w-1/2 text-justify mb-6"
-                itemProp="description"
-              >
-                Brick pointing and waterproofing in NYC by{" "}
-                <Link href="/" className="text-orange-500">
-                  Infinity Construction NYC
-                </Link>{" "}
-                involves removing decayed mortar and applying breathable
-                sealants. Ideal for owners of aging masonry, this service
-                prevents water infiltration and structural spalling,
-                significantly extending the life of your building while
-                maintaining its historical aesthetic.
-              </p>
-            </div>
+           
 
             <h2 className="text-xl sm:text-2xl mb-4 text-orange-600">
               Why Your NYC Brickwork Needs Professional Care
@@ -341,7 +334,7 @@ const BrickPointingWaterproofingPage = () => {
               masonry assessment.
             </p>
           </section>
-<ServiceLinks />
+          <ServiceLinks />
           <section className="mb-12 rounded-2xl border border-[#e2d4c5] bg-[#fff9ed] px-5 py-8 sm:px-8 sm:py-10">
             <div className="mx-auto max-w-2xl text-center">
               <p className="contact-heading mb-4 text-[clamp(23px,2.3vw,32px)] font-normal leading-[1.3] text-[#14233b] lg:text-[clamp(22px,1.9vw,28px)]">
